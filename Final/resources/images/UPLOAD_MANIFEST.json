@@ -1,0 +1,220 @@
+{
+  "content_images": 21,
+  "style_images": 4,
+  "image_files": 25,
+  "total_image_bytes": 7919433,
+  "source_metadata": [
+    {
+      "path": "Final/resources/images/manifest.json",
+      "sha": "7b5338d61cfb830b034cf4795fa5b58c0451cc4e",
+      "sha256": "e320a81542b9385fa653bac91a563dc5617de1f3a8a304b29865a9f8632be341"
+    },
+    {
+      "path": "Final/resources/images/ATTRIBUTION.md",
+      "sha": "4cfe1e34e8838291de6920cef612bd85b5faf1cf",
+      "sha256": "8ce6880808772b572752318f02d86b1b27e1284e321d8a163094980d959bb871"
+    }
+  ],
+  "files": [
+    {
+      "path": "Final/resources/images/content/pilot/beach/beach_01.jpg",
+      "local": "resources/images/content/pilot/beach/beach_01.jpg",
+      "bytes": 601996,
+      "sha": "b8ad5a6b14db154597ab3ea51e2fdcdf5df00069",
+      "sha256": "eba57961f1f52e871e832e074a9994a41352b36898a97df08edbefd12d6d03ff",
+      "id": "beach_01"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/beach/beach_02.jpg",
+      "local": "resources/images/content/evaluation/beach/beach_02.jpg",
+      "bytes": 302103,
+      "sha": "f1dc8de18ccdead370be3bce2ae6d73bc7118843",
+      "sha256": "1c1719e4eeab146d146f8bec7def6667ec6ff7644eb7aacc0b06fbfea8008dad",
+      "id": "beach_02"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/beach/beach_03.jpg",
+      "local": "resources/images/content/evaluation/beach/beach_03.jpg",
+      "bytes": 488643,
+      "sha": "04393e226ba561d70e62cdefba573aafe9a9e82d",
+      "sha256": "fb4b673297799e8761e2ed7912f8ea92bbd243854a6a2220356d45dc928fdc3e",
+      "id": "beach_03"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/beach/beach_04.jpg",
+      "local": "resources/images/content/evaluation/beach/beach_04.jpg",
+      "bytes": 211229,
+      "sha": "156a697b9916e0949f3afd8845d1bfa0fef81125",
+      "sha256": "7fe36a4618cecafce0c8399b7321f9b6b3593bac08abdf33fa477d92c8e73559",
+      "id": "beach_04"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/beach/beach_05.jpg",
+      "local": "resources/images/content/evaluation/beach/beach_05.jpg",
+      "bytes": 480650,
+      "sha": "33a7e538d5cf3a2b310fac85b93e1a9f30b69ed5",
+      "sha256": "eac2b6bcbc78bee1907a53b2021910edea0f8c3c93afd48b0f32c622f5d590cd",
+      "id": "beach_05"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/beach/beach_06.jpg",
+      "local": "resources/images/content/evaluation/beach/beach_06.jpg",
+      "bytes": 298851,
+      "sha": "6f2a8d0581bd3a7b4ee3af98ac1031310372ca0c",
+      "sha256": "8bf8857edc234fd9959c15ca4032abf0bed6882c2f2df50aea981e902bd2bf70",
+      "id": "beach_06"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/beach/beach_07.jpg",
+      "local": "resources/images/content/evaluation/beach/beach_07.jpg",
+      "bytes": 435902,
+      "sha": "c75029f4ccdcebda2d4535bfb4805342652ecd01",
+      "sha256": "ccfb943f67457347f307db61f8c05247faa3f5efd9ccf0ada4d1e661fbe57234",
+      "id": "beach_07"
+    },
+    {
+      "path": "Final/resources/images/content/pilot/mountain/mountain_01.jpg",
+      "local": "resources/images/content/pilot/mountain/mountain_01.jpg",
+      "bytes": 471341,
+      "sha": "a564221a577061f1b51d706733a32b6f3073b9a2",
+      "sha256": "b464693ece61aa1d428c54dffdaaf46b4b92cbfbdbeab976e4a003cf1f5201cb",
+      "id": "mountain_01"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/mountain/mountain_02.jpg",
+      "local": "resources/images/content/evaluation/mountain/mountain_02.jpg",
+      "bytes": 359717,
+      "sha": "0d037ad7822650117bf1ddf89c43b9303ef76c7b",
+      "sha256": "1d1bc2371c9ed3ea9b441d84d1d57669c0c1341bdde8ef7e742b2ecbb0a76775",
+      "id": "mountain_02"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/mountain/mountain_03.jpg",
+      "local": "resources/images/content/evaluation/mountain/mountain_03.jpg",
+      "bytes": 362080,
+      "sha": "d9583db320bcf05e81f01d1fd16f6634de130907",
+      "sha256": "4912b4f7dee9521184daab378ddf9b8a40c993d96caf882e219105d482c8531e",
+      "id": "mountain_03"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/mountain/mountain_04.jpg",
+      "local": "resources/images/content/evaluation/mountain/mountain_04.jpg",
+      "bytes": 445759,
+      "sha": "956d9c55eeeda4879c2077fd907df690b5d90558",
+      "sha256": "2277e8853ffbfe1b564a5925d089a0fed04858a841e7d1cd541de83e6ba63ca1",
+      "id": "mountain_04"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/mountain/mountain_05.jpg",
+      "local": "resources/images/content/evaluation/mountain/mountain_05.jpg",
+      "bytes": 260861,
+      "sha": "9d3bd154ce82ddf8751be3bb34261dbc55981407",
+      "sha256": "9a3421266c88532cc7b3a4864a1a6bf1639ebcde1e93865eab5ebaae3731194b",
+      "id": "mountain_05"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/mountain/mountain_06.jpg",
+      "local": "resources/images/content/evaluation/mountain/mountain_06.jpg",
+      "bytes": 363451,
+      "sha": "7c94b8f45bd6cc13126485207d6f4aa9899c3bcf",
+      "sha256": "7ca824a3ad4f04568621cc38172db0551763c17755484e0c305b0b956b946fbb",
+      "id": "mountain_06"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/mountain/mountain_07.jpg",
+      "local": "resources/images/content/evaluation/mountain/mountain_07.jpg",
+      "bytes": 492371,
+      "sha": "766698bd8ebcfec5f83103f09cc84c99ea06318e",
+      "sha256": "0f95f3f37f860718050a6e098427db690369b112187c4299f63590f4f7d12b64",
+      "id": "mountain_07"
+    },
+    {
+      "path": "Final/resources/images/content/pilot/downtown/downtown_01.jpg",
+      "local": "resources/images/content/pilot/downtown/downtown_01.jpg",
+      "bytes": 242016,
+      "sha": "b2baeb6a9827fd2a38f67fe7674320da904db046",
+      "sha256": "890481ae5e50559009be41dece290d5164453e66432eda3a65c057e9d3922816",
+      "id": "downtown_01"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/downtown/downtown_02.jpg",
+      "local": "resources/images/content/evaluation/downtown/downtown_02.jpg",
+      "bytes": 228874,
+      "sha": "ebf82fcc3498749b83c2adc67dc1782b659e7349",
+      "sha256": "ba62ef20ec2836f4ba7c9ef6977c3dad7c3edf4290d1a7e1654aa41bca6e6d8c",
+      "id": "downtown_02"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/downtown/downtown_03.jpg",
+      "local": "resources/images/content/evaluation/downtown/downtown_03.jpg",
+      "bytes": 55330,
+      "sha": "02f55a5ea7266357bf217429c640ed68c00b0038",
+      "sha256": "406cfa9ef4b1877ce2412715c04dabba04a126ad99691cdb607e5a6fe7b3e4dd",
+      "id": "downtown_03"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/downtown/downtown_04.jpg",
+      "local": "resources/images/content/evaluation/downtown/downtown_04.jpg",
+      "bytes": 267549,
+      "sha": "785aa938ef0278f607680ca9615d8cfef0bb5627",
+      "sha256": "8ae63f63070ccc5fff4436c778ed7b9525650b4343107afdd4552eff4aa3de46",
+      "id": "downtown_04"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/downtown/downtown_05.jpg",
+      "local": "resources/images/content/evaluation/downtown/downtown_05.jpg",
+      "bytes": 451901,
+      "sha": "afe6e8b0af05be8247aa449285a423291f14cd1b",
+      "sha256": "5264d83b2fb89a7180807035d7c51b45a74e4a1ed76dd3e7a4000095c7a30955",
+      "id": "downtown_05"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/downtown/downtown_06.jpg",
+      "local": "resources/images/content/evaluation/downtown/downtown_06.jpg",
+      "bytes": 239932,
+      "sha": "3435160d05dbe94e086c08a4e09b9bc46d96511f",
+      "sha256": "f99b1957564d29fc00c27c7ec717f552c401a99e9ef6f585aa0861cd4a5dce33",
+      "id": "downtown_06"
+    },
+    {
+      "path": "Final/resources/images/content/evaluation/downtown/downtown_07.jpg",
+      "local": "resources/images/content/evaluation/downtown/downtown_07.jpg",
+      "bytes": 230255,
+      "sha": "d19002c49f59c977c56fa71e72ea521f611db1f7",
+      "sha256": "a9f7a8a8d13a75407f0fd1fbd009bb47f8f9c295ed3d100d1406a5bf4b0dd8ea",
+      "id": "downtown_07"
+    },
+    {
+      "path": "Final/resources/images/styles/met_436535.jpg",
+      "local": "resources/images/styles/met_436535.jpg",
+      "bytes": 221383,
+      "sha": "4c16624d5edb03434c33e8955b074978c1858458",
+      "sha256": "af0e3486621c210b54932d055294051b5601aa3362af4b84ab97e2831f8163bc",
+      "id": "met_436535"
+    },
+    {
+      "path": "Final/resources/images/styles/met_45434.jpg",
+      "local": "resources/images/styles/met_45434.jpg",
+      "bytes": 166452,
+      "sha": "614adf15777574c43c9978bf5d9db02c2e3dcc5c",
+      "sha256": "b76ccf0710b8e4b32e778a45e5398a0cf4777994523116f994a0430f4ee6a841",
+      "id": "met_45434"
+    },
+    {
+      "path": "Final/resources/images/styles/met_437854.jpg",
+      "local": "resources/images/styles/met_437854.jpg",
+      "bytes": 100713,
+      "sha": "801dcd63827a549398c75150884dab5ab59fa028",
+      "sha256": "a66d679a68ce68b0919bd20183830f6aaaabdf86ebbc4671fed08647774a3ada",
+      "id": "met_437854"
+    },
+    {
+      "path": "Final/resources/images/styles/met_436121.jpg",
+      "local": "resources/images/styles/met_436121.jpg",
+      "bytes": 140074,
+      "sha": "4a8f129d4765c5fca1e3aa271d1e6b96812b38ca",
+      "sha256": "550fd72d1d630863d393cec1597ffdcfda650c64bb91ca0ce151735cd0989e21",
+      "id": "met_436121"
+    }
+  ]
+}
