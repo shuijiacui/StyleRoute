@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-30T04:15:19.016638+00:00",
+  "supplement_and_report_tests_passed": 8,
+  "lint": "passed",
+  "frozen_reference_source_and_weights": "unchanged at preflight",
+  "workflow_sha256": "5cd7b70c7a1c01c2ad99caf2e87f6024dbec976aa1fc1ae3e7a3297817de3687",
+  "initial_completed_searches": 6,
+  "initial_matched_complete_pairs": 2,
+  "pair_compatibility_checks": "Source/evaluator fingerprints, shared search settings, input/configuration JSON, exact baseline and region arrays",
+  "english_html_and_table_check": "passed",
+  "visual_qa": "combined/report/figures/scoring_ablation.png",
+  "reference_results_reused": true
+}

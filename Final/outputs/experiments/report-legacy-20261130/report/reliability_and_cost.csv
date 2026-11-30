@@ -1,0 +1,2 @@
+﻿method,run_count,delta_A_improved_rate,delta_A_degraded_rate,delta_A_unchanged_rate,delta_U_improved_rate,delta_U_degraded_rate,delta_U_unchanged_rate,delta_MUSIQ_improved_rate,delta_MUSIQ_degraded_rate,delta_MUSIQ_unchanged_rate,fallback_mean,final_feasible_mean,elapsed_s_mean,candidate_count_mean,candidate_feasible_fraction_mean
+cma_legacy,216,0.27314814814814814,0.12962962962962962,0.5972222222222222,0.3287037037037037,0.046296296296296294,0.625,0.25462962962962965,0.13425925925925927,0.6111111111111112,0.5740740740740741,1.0,4.056055555555556,80.0,0.8107638888888888

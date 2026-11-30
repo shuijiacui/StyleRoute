@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "pid": 28464,
+  "started_at": "2026-11-30T04:13:12.456224+00:00",
+  "expected_searches": 216,
+  "reference_root": "outputs/experiments/report-gpu-20261130",
+  "updated_at": "2026-11-30T04:44:23.226319+00:00",
+  "batch": 72,
+  "total_batches": 72,
+  "pair_id": "downtown_07__met_436121",
+  "completed_searches": 216,
+  "matched_complete_pairs": 72,
+  "finished_at": "2026-11-30T04:44:23.226319+00:00"
+}

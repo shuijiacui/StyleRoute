@@ -1,0 +1,16 @@
+{
+  "reference_root": "outputs/experiments/report-gpu-20261130",
+  "methods": [
+    "cma_legacy"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "budget": 80,
+  "expected_searches": 216,
+  "workflow_sha256": "5cd7b70c7a1c01c2ad99caf2e87f6024dbec976aa1fc1ae3e7a3297817de3687",
+  "reference_experiment_sha256": "6b7cf57faf09a1c00ca718b0234364e01235fc040d415c6437a819b49337eac3",
+  "comparison": "CMA-Landscape minus CMA-Legacy; common metrics; paired seed means"
+}

@@ -69,3 +69,7 @@ The curated dataset is small and non-random; pilot and evaluation share style re
 ## Image attribution and licenses
 
 See [image attributions](IMAGE_ATTRIBUTIONS.csv), the [original attribution record](provenance/snapshot/resources/images/ATTRIBUTION.md), and [third-party notices](THIRD_PARTY.md). Each source image retains its original license; there is no blanket CC0 license for the photo collection. Comparison sheets contain source images and derivatives.
+
+## CMA-Legacy supplement and five-method results
+
+The optional CMA-Legacy supplement is now complete: 216 additional searches on the same 72 evaluation pairs and three seeds. See the [final five-method summary](../report-legacy-20261130/README.md), [paired scoring-ablation table](../report-legacy-20261130/combined/report/scoring_ablation.csv), and [combined English HTML report](../report-legacy-20261130/combined/report/index.html). The original GPU study and pilot-budget results above remain the original experiment record.

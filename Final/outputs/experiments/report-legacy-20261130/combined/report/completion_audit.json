@@ -1,0 +1,18 @@
+{
+  "audited_at": "2026-11-30T04:46:12.505754+00:00",
+  "finished_at": "2026-11-30T04:44:23.226319+00:00",
+  "legacy_searches": 216,
+  "combined_searches_including_reference": 864,
+  "matched_complete_pairs": 72,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "all_outputs_evaluated": true,
+  "missing_referenced_artifacts": 0,
+  "main_chart_sets_png_and_pdf": 7,
+  "comparison_images": 9,
+  "pipeline_error_log_bytes": 0,
+  "reference_results_reused": true
+}

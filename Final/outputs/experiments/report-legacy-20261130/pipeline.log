@@ -1,0 +1,578 @@
+Loading pretrained model MUSIQ from D:\AI\Intro to AI\project\resources\weights\musiq_ava_ckpt-e8d3f067.pth
+[BATCH 1/72] beach_02__met_436535 seeds=[0, 1, 2]
+[evaluation/beach_02__met_436535/cma_legacy/seed0] no_improvement J=0.999928 candidates=80 6.42s
+[evaluation/beach_02__met_436535/cma_legacy/seed1] improved J=0.997329 candidates=80 5.17s
+[evaluation/beach_02__met_436535/cma_legacy/seed2] improved J=0.997955 candidates=80 5.16s
+Saved 3 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_02__met_436535/cma_legacy/seed1 dA=-0.0282 dU=-0.0365
+[EVALUATED] evaluation/beach_02__met_436535/cma_legacy/seed2 dA=+0.0160 dU=-0.2044
+[BATCH 2/72] beach_02__met_45434 seeds=[0, 1, 2]
+[evaluation/beach_02__met_45434/cma_legacy/seed0] improved J=0.982239 candidates=80 6.41s
+[evaluation/beach_02__met_45434/cma_legacy/seed1] improved J=0.980841 candidates=80 5.09s
+[evaluation/beach_02__met_45434/cma_legacy/seed2] improved J=0.971614 candidates=80 5.02s
+Saved 6 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_45434/cma_legacy/seed0 dA=+0.0404 dU=-0.0357
+[EVALUATED] evaluation/beach_02__met_45434/cma_legacy/seed1 dA=-0.1028 dU=-0.2517
+[EVALUATED] evaluation/beach_02__met_45434/cma_legacy/seed2 dA=+0.0580 dU=-0.0285
+[BATCH 3/72] beach_02__met_437854 seeds=[0, 1, 2]
+[evaluation/beach_02__met_437854/cma_legacy/seed0] no_improvement J=0.999913 candidates=80 6.40s
+[evaluation/beach_02__met_437854/cma_legacy/seed1] no_improvement J=0.999913 candidates=80 5.26s
+[evaluation/beach_02__met_437854/cma_legacy/seed2] no_improvement J=0.999913 candidates=80 5.00s
+Saved 9 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_02__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_02__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 4/72] beach_02__met_436121 seeds=[0, 1, 2]
+[evaluation/beach_02__met_436121/cma_legacy/seed0] no_improvement J=0.999925 candidates=80 6.20s
+[evaluation/beach_02__met_436121/cma_legacy/seed1] no_improvement J=0.999925 candidates=80 4.97s
+[evaluation/beach_02__met_436121/cma_legacy/seed2] no_improvement J=0.999925 candidates=80 5.15s
+Saved 12 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_02__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_02__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 5/72] beach_03__met_436535 seeds=[0, 1, 2]
+[evaluation/beach_03__met_436535/cma_legacy/seed0] improved J=0.996484 candidates=80 4.37s
+[evaluation/beach_03__met_436535/cma_legacy/seed1] improved J=0.992426 candidates=80 3.88s
+[evaluation/beach_03__met_436535/cma_legacy/seed2] no_improvement J=0.999914 candidates=80 3.99s
+Saved 15 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_436535/cma_legacy/seed0 dA=-0.0750 dU=-0.0266
+[EVALUATED] evaluation/beach_03__met_436535/cma_legacy/seed1 dA=-0.0289 dU=-0.0853
+[EVALUATED] evaluation/beach_03__met_436535/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 6/72] beach_03__met_45434 seeds=[0, 1, 2]
+[evaluation/beach_03__met_45434/cma_legacy/seed0] improved J=0.987378 candidates=80 4.76s
+[evaluation/beach_03__met_45434/cma_legacy/seed1] improved J=0.984146 candidates=80 4.08s
+[evaluation/beach_03__met_45434/cma_legacy/seed2] improved J=0.978912 candidates=80 3.79s
+Saved 18 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_45434/cma_legacy/seed0 dA=+0.0726 dU=-0.0209
+[EVALUATED] evaluation/beach_03__met_45434/cma_legacy/seed1 dA=+0.0830 dU=-0.0007
+[EVALUATED] evaluation/beach_03__met_45434/cma_legacy/seed2 dA=+0.0678 dU=+0.0034
+[BATCH 7/72] beach_03__met_437854 seeds=[0, 1, 2]
+[evaluation/beach_03__met_437854/cma_legacy/seed0] no_improvement J=0.999903 candidates=80 4.31s
+[evaluation/beach_03__met_437854/cma_legacy/seed1] no_improvement J=0.999903 candidates=80 3.72s
+[evaluation/beach_03__met_437854/cma_legacy/seed2] no_improvement J=0.999903 candidates=80 3.73s
+Saved 21 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_03__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_03__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 8/72] beach_03__met_436121 seeds=[0, 1, 2]
+[evaluation/beach_03__met_436121/cma_legacy/seed0] no_improvement J=0.999911 candidates=80 4.31s
+[evaluation/beach_03__met_436121/cma_legacy/seed1] no_improvement J=0.999911 candidates=80 3.71s
+[evaluation/beach_03__met_436121/cma_legacy/seed2] no_improvement J=0.999911 candidates=80 3.73s
+Saved 24 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_03__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_03__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 9/72] beach_04__met_436535 seeds=[0, 1, 2]
+[evaluation/beach_04__met_436535/cma_legacy/seed0] no_improvement J=0.999875 candidates=80 4.39s
+[evaluation/beach_04__met_436535/cma_legacy/seed1] improved J=0.998805 candidates=80 3.69s
+[evaluation/beach_04__met_436535/cma_legacy/seed2] no_improvement J=0.999875 candidates=80 3.72s
+Saved 27 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_04__met_436535/cma_legacy/seed1 dA=-0.0089 dU=-0.4209
+[EVALUATED] evaluation/beach_04__met_436535/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 10/72] beach_04__met_45434 seeds=[0, 1, 2]
+[evaluation/beach_04__met_45434/cma_legacy/seed0] improved J=0.965278 candidates=80 4.39s
+[evaluation/beach_04__met_45434/cma_legacy/seed1] improved J=0.967216 candidates=80 3.71s
+[evaluation/beach_04__met_45434/cma_legacy/seed2] improved J=0.982488 candidates=80 3.69s
+Saved 30 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_45434/cma_legacy/seed0 dA=-0.0090 dU=-0.2254
+[EVALUATED] evaluation/beach_04__met_45434/cma_legacy/seed1 dA=+0.0189 dU=-0.1006
+[EVALUATED] evaluation/beach_04__met_45434/cma_legacy/seed2 dA=-0.0150 dU=-0.6360
+[BATCH 11/72] beach_04__met_437854 seeds=[0, 1, 2]
+[evaluation/beach_04__met_437854/cma_legacy/seed0] improved J=0.999722 candidates=80 4.36s
+[evaluation/beach_04__met_437854/cma_legacy/seed1] no_improvement J=0.999784 candidates=80 3.76s
+[evaluation/beach_04__met_437854/cma_legacy/seed2] improved J=0.995176 candidates=80 3.80s
+Saved 33 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_437854/cma_legacy/seed0 dA=-0.0289 dU=-0.0854
+[EVALUATED] evaluation/beach_04__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_04__met_437854/cma_legacy/seed2 dA=-0.0647 dU=-0.1047
+[BATCH 12/72] beach_04__met_436121 seeds=[0, 1, 2]
+[evaluation/beach_04__met_436121/cma_legacy/seed0] improved J=0.981900 candidates=80 4.41s
+[evaluation/beach_04__met_436121/cma_legacy/seed1] improved J=0.992876 candidates=80 3.75s
+[evaluation/beach_04__met_436121/cma_legacy/seed2] improved J=0.983260 candidates=80 3.73s
+Saved 36 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_436121/cma_legacy/seed0 dA=+0.2687 dU=-2.9674
+[EVALUATED] evaluation/beach_04__met_436121/cma_legacy/seed1 dA=+0.3133 dU=-2.1913
+[EVALUATED] evaluation/beach_04__met_436121/cma_legacy/seed2 dA=+0.2820 dU=-2.9571
+[BATCH 13/72] beach_05__met_436535 seeds=[0, 1, 2]
+[evaluation/beach_05__met_436535/cma_legacy/seed0] no_improvement J=0.999919 candidates=80 4.33s
+[evaluation/beach_05__met_436535/cma_legacy/seed1] improved J=0.996023 candidates=80 3.71s
+[evaluation/beach_05__met_436535/cma_legacy/seed2] improved J=0.995910 candidates=80 3.79s
+Saved 39 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_05__met_436535/cma_legacy/seed1 dA=+0.1308 dU=-0.5352
+[EVALUATED] evaluation/beach_05__met_436535/cma_legacy/seed2 dA=+0.1563 dU=-0.5488
+[BATCH 14/72] beach_05__met_45434 seeds=[0, 1, 2]
+[evaluation/beach_05__met_45434/cma_legacy/seed0] improved J=0.975083 candidates=80 4.34s
+[evaluation/beach_05__met_45434/cma_legacy/seed1] improved J=0.981953 candidates=80 3.72s
+[evaluation/beach_05__met_45434/cma_legacy/seed2] improved J=0.981085 candidates=80 3.83s
+Saved 42 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_45434/cma_legacy/seed0 dA=+0.0540 dU=+0.0180
+[EVALUATED] evaluation/beach_05__met_45434/cma_legacy/seed1 dA=+0.0929 dU=-0.0880
+[EVALUATED] evaluation/beach_05__met_45434/cma_legacy/seed2 dA=+0.0198 dU=-0.0362
+[BATCH 15/72] beach_05__met_437854 seeds=[0, 1, 2]
+[evaluation/beach_05__met_437854/cma_legacy/seed0] no_improvement J=0.999904 candidates=80 4.40s
+[evaluation/beach_05__met_437854/cma_legacy/seed1] no_improvement J=0.999904 candidates=80 3.91s
+[evaluation/beach_05__met_437854/cma_legacy/seed2] no_improvement J=0.999904 candidates=80 3.92s
+Saved 45 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_05__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_05__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 16/72] beach_05__met_436121 seeds=[0, 1, 2]
+[evaluation/beach_05__met_436121/cma_legacy/seed0] no_improvement J=0.999914 candidates=80 4.37s
+[evaluation/beach_05__met_436121/cma_legacy/seed1] no_improvement J=0.999914 candidates=80 3.79s
+[evaluation/beach_05__met_436121/cma_legacy/seed2] no_improvement J=0.999914 candidates=80 3.72s
+Saved 48 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_05__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_05__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 17/72] beach_06__met_436535 seeds=[0, 1, 2]
+[evaluation/beach_06__met_436535/cma_legacy/seed0] no_improvement J=0.999912 candidates=80 4.34s
+[evaluation/beach_06__met_436535/cma_legacy/seed1] no_improvement J=0.999912 candidates=80 3.73s
+[evaluation/beach_06__met_436535/cma_legacy/seed2] no_improvement J=0.999912 candidates=80 3.75s
+Saved 51 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_06__met_436535/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_06__met_436535/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 18/72] beach_06__met_45434 seeds=[0, 1, 2]
+[evaluation/beach_06__met_45434/cma_legacy/seed0] improved J=0.983916 candidates=80 4.34s
+[evaluation/beach_06__met_45434/cma_legacy/seed1] improved J=0.985058 candidates=80 3.80s
+[evaluation/beach_06__met_45434/cma_legacy/seed2] improved J=0.977307 candidates=80 3.81s
+Saved 54 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_45434/cma_legacy/seed0 dA=+0.0885 dU=+0.1004
+[EVALUATED] evaluation/beach_06__met_45434/cma_legacy/seed1 dA=+0.0821 dU=-0.0528
+[EVALUATED] evaluation/beach_06__met_45434/cma_legacy/seed2 dA=+0.0533 dU=+0.0011
+[BATCH 19/72] beach_06__met_437854 seeds=[0, 1, 2]
+[evaluation/beach_06__met_437854/cma_legacy/seed0] improved J=0.997272 candidates=80 4.36s
+[evaluation/beach_06__met_437854/cma_legacy/seed1] improved J=0.997272 candidates=80 3.73s
+[evaluation/beach_06__met_437854/cma_legacy/seed2] improved J=0.997272 candidates=80 3.71s
+Saved 57 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_437854/cma_legacy/seed0 dA=+0.0338 dU=-0.0033
+[EVALUATED] evaluation/beach_06__met_437854/cma_legacy/seed1 dA=+0.0338 dU=-0.0033
+[EVALUATED] evaluation/beach_06__met_437854/cma_legacy/seed2 dA=+0.0338 dU=-0.0033
+[BATCH 20/72] beach_06__met_436121 seeds=[0, 1, 2]
+[evaluation/beach_06__met_436121/cma_legacy/seed0] no_improvement J=0.999903 candidates=80 4.33s
+[evaluation/beach_06__met_436121/cma_legacy/seed1] no_improvement J=0.999903 candidates=80 3.74s
+[evaluation/beach_06__met_436121/cma_legacy/seed2] no_improvement J=0.999903 candidates=80 3.85s
+Saved 60 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_06__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_06__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 21/72] beach_07__met_436535 seeds=[0, 1, 2]
+[evaluation/beach_07__met_436535/cma_legacy/seed0] improved J=0.995673 candidates=80 4.37s
+[evaluation/beach_07__met_436535/cma_legacy/seed1] improved J=0.991992 candidates=80 3.79s
+[evaluation/beach_07__met_436535/cma_legacy/seed2] no_improvement J=0.999931 candidates=80 3.73s
+Saved 63 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_436535/cma_legacy/seed0 dA=-0.0405 dU=-0.2973
+[EVALUATED] evaluation/beach_07__met_436535/cma_legacy/seed1 dA=-0.1244 dU=-0.3208
+[EVALUATED] evaluation/beach_07__met_436535/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 22/72] beach_07__met_45434 seeds=[0, 1, 2]
+[evaluation/beach_07__met_45434/cma_legacy/seed0] improved J=0.990392 candidates=80 4.32s
+[evaluation/beach_07__met_45434/cma_legacy/seed1] improved J=0.991484 candidates=80 3.79s
+[evaluation/beach_07__met_45434/cma_legacy/seed2] improved J=0.985240 candidates=80 3.85s
+Saved 66 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_45434/cma_legacy/seed0 dA=+0.0546 dU=+0.0806
+[EVALUATED] evaluation/beach_07__met_45434/cma_legacy/seed1 dA=-0.0222 dU=-0.0361
+[EVALUATED] evaluation/beach_07__met_45434/cma_legacy/seed2 dA=-0.1027 dU=-0.2158
+[BATCH 23/72] beach_07__met_437854 seeds=[0, 1, 2]
+[evaluation/beach_07__met_437854/cma_legacy/seed0] no_improvement J=0.999921 candidates=80 4.54s
+[evaluation/beach_07__met_437854/cma_legacy/seed1] no_improvement J=0.999921 candidates=80 3.89s
+[evaluation/beach_07__met_437854/cma_legacy/seed2] no_improvement J=0.999921 candidates=80 3.99s
+Saved 69 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_07__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_07__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 24/72] beach_07__met_436121 seeds=[0, 1, 2]
+[evaluation/beach_07__met_436121/cma_legacy/seed0] no_improvement J=0.999928 candidates=80 4.38s
+[evaluation/beach_07__met_436121/cma_legacy/seed1] no_improvement J=0.999928 candidates=80 3.87s
+[evaluation/beach_07__met_436121/cma_legacy/seed2] no_improvement J=0.999928 candidates=80 3.77s
+Saved 72 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_07__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_07__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 25/72] mountain_02__met_436535 seeds=[0, 1, 2]
+[evaluation/mountain_02__met_436535/cma_legacy/seed0] no_improvement J=0.999939 candidates=80 4.36s
+[evaluation/mountain_02__met_436535/cma_legacy/seed1] no_improvement J=0.999939 candidates=80 3.75s
+[evaluation/mountain_02__met_436535/cma_legacy/seed2] no_improvement J=0.999939 candidates=80 3.78s
+Saved 75 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_02__met_436535/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_02__met_436535/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 26/72] mountain_02__met_45434 seeds=[0, 1, 2]
+[evaluation/mountain_02__met_45434/cma_legacy/seed0] improved J=0.998532 candidates=80 4.35s
+[evaluation/mountain_02__met_45434/cma_legacy/seed1] improved J=0.998257 candidates=80 3.73s
+[evaluation/mountain_02__met_45434/cma_legacy/seed2] improved J=0.992052 candidates=80 3.76s
+Saved 78 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_45434/cma_legacy/seed0 dA=+0.0433 dU=+0.0059
+[EVALUATED] evaluation/mountain_02__met_45434/cma_legacy/seed1 dA=+0.1295 dU=-0.3757
+[EVALUATED] evaluation/mountain_02__met_45434/cma_legacy/seed2 dA=+0.0371 dU=-0.1853
+[BATCH 27/72] mountain_02__met_437854 seeds=[0, 1, 2]
+[evaluation/mountain_02__met_437854/cma_legacy/seed0] no_improvement J=0.999932 candidates=80 4.34s
+[evaluation/mountain_02__met_437854/cma_legacy/seed1] no_improvement J=0.999932 candidates=80 3.76s
+[evaluation/mountain_02__met_437854/cma_legacy/seed2] no_improvement J=0.999932 candidates=80 3.84s
+Saved 81 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_02__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_02__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 28/72] mountain_02__met_436121 seeds=[0, 1, 2]
+[evaluation/mountain_02__met_436121/cma_legacy/seed0] no_improvement J=0.999935 candidates=80 4.41s
+[evaluation/mountain_02__met_436121/cma_legacy/seed1] no_improvement J=0.999935 candidates=80 3.76s
+[evaluation/mountain_02__met_436121/cma_legacy/seed2] no_improvement J=0.999935 candidates=80 3.83s
+Saved 84 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_02__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_02__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 29/72] mountain_03__met_436535 seeds=[0, 1, 2]
+[evaluation/mountain_03__met_436535/cma_legacy/seed0] improved J=0.989958 candidates=80 4.31s
+[evaluation/mountain_03__met_436535/cma_legacy/seed1] improved J=0.986348 candidates=80 3.79s
+[evaluation/mountain_03__met_436535/cma_legacy/seed2] improved J=0.984529 candidates=80 3.98s
+Saved 87 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_436535/cma_legacy/seed0 dA=+0.0003 dU=-0.0886
+[EVALUATED] evaluation/mountain_03__met_436535/cma_legacy/seed1 dA=+0.0354 dU=-0.1449
+[EVALUATED] evaluation/mountain_03__met_436535/cma_legacy/seed2 dA=+0.0318 dU=-0.2120
+[BATCH 30/72] mountain_03__met_45434 seeds=[0, 1, 2]
+[evaluation/mountain_03__met_45434/cma_legacy/seed0] improved J=0.977232 candidates=80 4.32s
+[evaluation/mountain_03__met_45434/cma_legacy/seed1] improved J=0.979384 candidates=80 3.70s
+[evaluation/mountain_03__met_45434/cma_legacy/seed2] improved J=0.984625 candidates=80 3.75s
+Saved 90 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_45434/cma_legacy/seed0 dA=+0.0605 dU=+0.0004
+[EVALUATED] evaluation/mountain_03__met_45434/cma_legacy/seed1 dA=+0.1363 dU=-0.0108
+[EVALUATED] evaluation/mountain_03__met_45434/cma_legacy/seed2 dA=+0.1941 dU=+0.0022
+[BATCH 31/72] mountain_03__met_437854 seeds=[0, 1, 2]
+[evaluation/mountain_03__met_437854/cma_legacy/seed0] no_improvement J=0.999862 candidates=80 4.40s
+[evaluation/mountain_03__met_437854/cma_legacy/seed1] no_improvement J=0.999862 candidates=80 3.74s
+[evaluation/mountain_03__met_437854/cma_legacy/seed2] no_improvement J=0.999862 candidates=80 3.79s
+Saved 93 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_03__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_03__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 32/72] mountain_03__met_436121 seeds=[0, 1, 2]
+[evaluation/mountain_03__met_436121/cma_legacy/seed0] no_improvement J=0.999878 candidates=80 4.34s
+[evaluation/mountain_03__met_436121/cma_legacy/seed1] improved J=0.996548 candidates=80 3.81s
+[evaluation/mountain_03__met_436121/cma_legacy/seed2] improved J=0.992290 candidates=80 3.70s
+Saved 96 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_03__met_436121/cma_legacy/seed1 dA=+0.0544 dU=-0.1092
+[EVALUATED] evaluation/mountain_03__met_436121/cma_legacy/seed2 dA=+0.0344 dU=-0.2394
+[BATCH 33/72] mountain_04__met_436535 seeds=[0, 1, 2]
+[evaluation/mountain_04__met_436535/cma_legacy/seed0] improved J=0.994479 candidates=80 4.33s
+[evaluation/mountain_04__met_436535/cma_legacy/seed1] improved J=0.994479 candidates=80 3.73s
+[evaluation/mountain_04__met_436535/cma_legacy/seed2] improved J=0.994479 candidates=80 3.76s
+Saved 99 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_436535/cma_legacy/seed0 dA=-0.0780 dU=-0.3095
+[EVALUATED] evaluation/mountain_04__met_436535/cma_legacy/seed1 dA=-0.0780 dU=-0.3095
+[EVALUATED] evaluation/mountain_04__met_436535/cma_legacy/seed2 dA=-0.0780 dU=-0.3095
+[BATCH 34/72] mountain_04__met_45434 seeds=[0, 1, 2]
+[evaluation/mountain_04__met_45434/cma_legacy/seed0] no_improvement J=0.999948 candidates=80 4.31s
+[evaluation/mountain_04__met_45434/cma_legacy/seed1] improved J=0.991095 candidates=80 3.75s
+[evaluation/mountain_04__met_45434/cma_legacy/seed2] improved J=0.989633 candidates=80 3.74s
+Saved 102 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_45434/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_04__met_45434/cma_legacy/seed1 dA=-0.0082 dU=-0.0166
+[EVALUATED] evaluation/mountain_04__met_45434/cma_legacy/seed2 dA=+0.1068 dU=-0.1366
+[BATCH 35/72] mountain_04__met_437854 seeds=[0, 1, 2]
+[evaluation/mountain_04__met_437854/cma_legacy/seed0] no_improvement J=0.999933 candidates=80 4.31s
+[evaluation/mountain_04__met_437854/cma_legacy/seed1] no_improvement J=0.999933 candidates=80 3.71s
+[evaluation/mountain_04__met_437854/cma_legacy/seed2] no_improvement J=0.999933 candidates=80 3.76s
+Saved 105 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_04__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_04__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 36/72] mountain_04__met_436121 seeds=[0, 1, 2]
+[evaluation/mountain_04__met_436121/cma_legacy/seed0] no_improvement J=0.999938 candidates=80 4.33s
+[evaluation/mountain_04__met_436121/cma_legacy/seed1] no_improvement J=0.999938 candidates=80 3.74s
+[evaluation/mountain_04__met_436121/cma_legacy/seed2] no_improvement J=0.999938 candidates=80 3.74s
+Saved 108 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_04__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_04__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 37/72] mountain_05__met_436535 seeds=[0, 1, 2]
+[evaluation/mountain_05__met_436535/cma_legacy/seed0] no_improvement J=0.999902 candidates=80 4.30s
+[evaluation/mountain_05__met_436535/cma_legacy/seed1] no_improvement J=0.999902 candidates=80 3.72s
+[evaluation/mountain_05__met_436535/cma_legacy/seed2] no_improvement J=0.999902 candidates=80 3.71s
+Saved 111 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_05__met_436535/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_05__met_436535/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 38/72] mountain_05__met_45434 seeds=[0, 1, 2]
+[evaluation/mountain_05__met_45434/cma_legacy/seed0] improved J=0.972615 candidates=80 4.32s
+[evaluation/mountain_05__met_45434/cma_legacy/seed1] improved J=0.979451 candidates=80 3.79s
+[evaluation/mountain_05__met_45434/cma_legacy/seed2] improved J=0.978720 candidates=80 3.78s
+Saved 114 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_45434/cma_legacy/seed0 dA=+0.0834 dU=-0.0490
+[EVALUATED] evaluation/mountain_05__met_45434/cma_legacy/seed1 dA=+0.0761 dU=-0.2785
+[EVALUATED] evaluation/mountain_05__met_45434/cma_legacy/seed2 dA=-0.0287 dU=-0.0330
+[BATCH 39/72] mountain_05__met_437854 seeds=[0, 1, 2]
+[evaluation/mountain_05__met_437854/cma_legacy/seed0] no_improvement J=0.999874 candidates=80 4.30s
+[evaluation/mountain_05__met_437854/cma_legacy/seed1] no_improvement J=0.999874 candidates=80 3.76s
+[evaluation/mountain_05__met_437854/cma_legacy/seed2] no_improvement J=0.999874 candidates=80 3.76s
+Saved 117 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_05__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_05__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 40/72] mountain_05__met_436121 seeds=[0, 1, 2]
+[evaluation/mountain_05__met_436121/cma_legacy/seed0] improved J=0.999759 candidates=80 4.29s
+[evaluation/mountain_05__met_436121/cma_legacy/seed1] improved J=0.998042 candidates=80 3.69s
+[evaluation/mountain_05__met_436121/cma_legacy/seed2] improved J=0.996720 candidates=80 3.72s
+Saved 120 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_436121/cma_legacy/seed0 dA=-0.0177 dU=-0.0816
+[EVALUATED] evaluation/mountain_05__met_436121/cma_legacy/seed1 dA=+0.1367 dU=-0.2432
+[EVALUATED] evaluation/mountain_05__met_436121/cma_legacy/seed2 dA=+0.0187 dU=+0.1143
+[BATCH 41/72] mountain_06__met_436535 seeds=[0, 1, 2]
+[evaluation/mountain_06__met_436535/cma_legacy/seed0] no_improvement J=0.999938 candidates=80 4.26s
+[evaluation/mountain_06__met_436535/cma_legacy/seed1] no_improvement J=0.999938 candidates=80 3.68s
+[evaluation/mountain_06__met_436535/cma_legacy/seed2] no_improvement J=0.999938 candidates=80 3.74s
+Saved 123 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_06__met_436535/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_06__met_436535/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 42/72] mountain_06__met_45434 seeds=[0, 1, 2]
+[evaluation/mountain_06__met_45434/cma_legacy/seed0] improved J=0.990352 candidates=80 4.35s
+[evaluation/mountain_06__met_45434/cma_legacy/seed1] improved J=0.989556 candidates=80 3.86s
+[evaluation/mountain_06__met_45434/cma_legacy/seed2] improved J=0.988034 candidates=80 3.80s
+Saved 126 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_45434/cma_legacy/seed0 dA=+0.0869 dU=-0.0034
+[EVALUATED] evaluation/mountain_06__met_45434/cma_legacy/seed1 dA=-0.0698 dU=-0.2516
+[EVALUATED] evaluation/mountain_06__met_45434/cma_legacy/seed2 dA=+0.0574 dU=-0.1196
+[BATCH 43/72] mountain_06__met_437854 seeds=[0, 1, 2]
+[evaluation/mountain_06__met_437854/cma_legacy/seed0] no_improvement J=0.999931 candidates=80 4.32s
+[evaluation/mountain_06__met_437854/cma_legacy/seed1] no_improvement J=0.999931 candidates=80 3.72s
+[evaluation/mountain_06__met_437854/cma_legacy/seed2] no_improvement J=0.999931 candidates=80 3.75s
+Saved 129 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_06__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_06__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 44/72] mountain_06__met_436121 seeds=[0, 1, 2]
+[evaluation/mountain_06__met_436121/cma_legacy/seed0] no_improvement J=0.999934 candidates=80 4.31s
+[evaluation/mountain_06__met_436121/cma_legacy/seed1] no_improvement J=0.999934 candidates=80 3.76s
+[evaluation/mountain_06__met_436121/cma_legacy/seed2] no_improvement J=0.999934 candidates=80 3.76s
+Saved 132 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_06__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_06__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 45/72] mountain_07__met_436535 seeds=[0, 1, 2]
+[evaluation/mountain_07__met_436535/cma_legacy/seed0] no_improvement J=0.999926 candidates=80 4.28s
+[evaluation/mountain_07__met_436535/cma_legacy/seed1] no_improvement J=0.999926 candidates=80 3.79s
+[evaluation/mountain_07__met_436535/cma_legacy/seed2] improved J=0.998524 candidates=80 3.74s
+Saved 135 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_436535/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_436535/cma_legacy/seed2 dA=+0.0135 dU=-0.5721
+[BATCH 46/72] mountain_07__met_45434 seeds=[0, 1, 2]
+[evaluation/mountain_07__met_45434/cma_legacy/seed0] no_improvement J=0.999938 candidates=80 4.38s
+[evaluation/mountain_07__met_45434/cma_legacy/seed1] improved J=0.987601 candidates=80 3.80s
+[evaluation/mountain_07__met_45434/cma_legacy/seed2] improved J=0.988405 candidates=80 3.83s
+Saved 138 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_45434/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_45434/cma_legacy/seed1 dA=+0.0585 dU=+0.1030
+[EVALUATED] evaluation/mountain_07__met_45434/cma_legacy/seed2 dA=-0.0291 dU=-0.1673
+[BATCH 47/72] mountain_07__met_437854 seeds=[0, 1, 2]
+[evaluation/mountain_07__met_437854/cma_legacy/seed0] no_improvement J=0.999914 candidates=80 4.34s
+[evaluation/mountain_07__met_437854/cma_legacy/seed1] no_improvement J=0.999914 candidates=80 3.70s
+[evaluation/mountain_07__met_437854/cma_legacy/seed2] no_improvement J=0.999914 candidates=80 3.84s
+Saved 141 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 48/72] mountain_07__met_436121 seeds=[0, 1, 2]
+[evaluation/mountain_07__met_436121/cma_legacy/seed0] no_improvement J=0.999921 candidates=80 4.33s
+[evaluation/mountain_07__met_436121/cma_legacy/seed1] no_improvement J=0.999921 candidates=80 3.72s
+[evaluation/mountain_07__met_436121/cma_legacy/seed2] no_improvement J=0.999921 candidates=80 3.73s
+Saved 144 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 49/72] downtown_02__met_436535 seeds=[0, 1, 2]
+[evaluation/downtown_02__met_436535/cma_legacy/seed0] no_improvement J=0.999931 candidates=80 4.74s
+[evaluation/downtown_02__met_436535/cma_legacy/seed1] no_improvement J=0.999931 candidates=80 3.86s
+[evaluation/downtown_02__met_436535/cma_legacy/seed2] improved J=0.997373 candidates=80 3.90s
+Saved 147 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_02__met_436535/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_02__met_436535/cma_legacy/seed2 dA=+0.1486 dU=-0.5647
+[BATCH 50/72] downtown_02__met_45434 seeds=[0, 1, 2]
+[evaluation/downtown_02__met_45434/cma_legacy/seed0] no_improvement J=0.999944 candidates=80 4.43s
+[evaluation/downtown_02__met_45434/cma_legacy/seed1] improved J=0.996232 candidates=80 3.84s
+[evaluation/downtown_02__met_45434/cma_legacy/seed2] improved J=0.985915 candidates=80 3.84s
+Saved 150 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_45434/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_02__met_45434/cma_legacy/seed1 dA=+0.1098 dU=-0.1536
+[EVALUATED] evaluation/downtown_02__met_45434/cma_legacy/seed2 dA=+0.1887 dU=-0.0833
+[BATCH 51/72] downtown_02__met_437854 seeds=[0, 1, 2]
+[evaluation/downtown_02__met_437854/cma_legacy/seed0] no_improvement J=0.999921 candidates=80 4.38s
+[evaluation/downtown_02__met_437854/cma_legacy/seed1] no_improvement J=0.999921 candidates=80 3.84s
+[evaluation/downtown_02__met_437854/cma_legacy/seed2] no_improvement J=0.999921 candidates=80 3.75s
+Saved 153 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_02__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_02__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 52/72] downtown_02__met_436121 seeds=[0, 1, 2]
+[evaluation/downtown_02__met_436121/cma_legacy/seed0] no_improvement J=0.999925 candidates=80 4.39s
+[evaluation/downtown_02__met_436121/cma_legacy/seed1] no_improvement J=0.999925 candidates=80 3.76s
+[evaluation/downtown_02__met_436121/cma_legacy/seed2] no_improvement J=0.999925 candidates=80 3.82s
+Saved 156 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_02__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_02__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 53/72] downtown_03__met_436535 seeds=[0, 1, 2]
+[evaluation/downtown_03__met_436535/cma_legacy/seed0] improved J=0.958015 candidates=80 4.33s
+[evaluation/downtown_03__met_436535/cma_legacy/seed1] improved J=0.962152 candidates=80 3.74s
+[evaluation/downtown_03__met_436535/cma_legacy/seed2] improved J=0.957885 candidates=80 3.75s
+Saved 159 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_436535/cma_legacy/seed0 dA=-0.2845 dU=-0.6130
+[EVALUATED] evaluation/downtown_03__met_436535/cma_legacy/seed1 dA=-0.1937 dU=-0.6270
+[EVALUATED] evaluation/downtown_03__met_436535/cma_legacy/seed2 dA=-0.0063 dU=-0.5321
+[BATCH 54/72] downtown_03__met_45434 seeds=[0, 1, 2]
+[evaluation/downtown_03__met_45434/cma_legacy/seed0] improved J=0.982761 candidates=80 4.53s
+[evaluation/downtown_03__met_45434/cma_legacy/seed1] improved J=0.975295 candidates=80 3.79s
+[evaluation/downtown_03__met_45434/cma_legacy/seed2] improved J=0.953871 candidates=80 3.70s
+Saved 162 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_45434/cma_legacy/seed0 dA=+0.0450 dU=-0.4073
+[EVALUATED] evaluation/downtown_03__met_45434/cma_legacy/seed1 dA=-0.0611 dU=-0.4681
+[EVALUATED] evaluation/downtown_03__met_45434/cma_legacy/seed2 dA=-0.1931 dU=-0.7203
+[BATCH 55/72] downtown_03__met_437854 seeds=[0, 1, 2]
+[evaluation/downtown_03__met_437854/cma_legacy/seed0] improved J=0.990939 candidates=80 4.27s
+[evaluation/downtown_03__met_437854/cma_legacy/seed1] improved J=0.989352 candidates=80 3.79s
+[evaluation/downtown_03__met_437854/cma_legacy/seed2] no_improvement J=0.999784 candidates=80 3.81s
+Saved 165 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_437854/cma_legacy/seed0 dA=+0.2357 dU=-0.1232
+[EVALUATED] evaluation/downtown_03__met_437854/cma_legacy/seed1 dA=+0.0948 dU=-0.1981
+[EVALUATED] evaluation/downtown_03__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 56/72] downtown_03__met_436121 seeds=[0, 1, 2]
+[evaluation/downtown_03__met_436121/cma_legacy/seed0] improved J=0.970040 candidates=80 4.30s
+[evaluation/downtown_03__met_436121/cma_legacy/seed1] improved J=0.977820 candidates=80 3.72s
+[evaluation/downtown_03__met_436121/cma_legacy/seed2] improved J=0.957160 candidates=80 3.77s
+Saved 168 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_436121/cma_legacy/seed0 dA=+0.1887 dU=-0.1353
+[EVALUATED] evaluation/downtown_03__met_436121/cma_legacy/seed1 dA=+0.0225 dU=-0.2118
+[EVALUATED] evaluation/downtown_03__met_436121/cma_legacy/seed2 dA=+0.3029 dU=-0.0947
+[BATCH 57/72] downtown_04__met_436535 seeds=[0, 1, 2]
+[evaluation/downtown_04__met_436535/cma_legacy/seed0] no_improvement J=0.999926 candidates=80 4.33s
+[evaluation/downtown_04__met_436535/cma_legacy/seed1] no_improvement J=0.999926 candidates=80 3.73s
+[evaluation/downtown_04__met_436535/cma_legacy/seed2] no_improvement J=0.999926 candidates=80 3.75s
+Saved 171 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_04__met_436535/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_04__met_436535/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 58/72] downtown_04__met_45434 seeds=[0, 1, 2]
+[evaluation/downtown_04__met_45434/cma_legacy/seed0] improved J=0.982999 candidates=80 4.33s
+[evaluation/downtown_04__met_45434/cma_legacy/seed1] no_improvement J=0.999942 candidates=80 3.71s
+[evaluation/downtown_04__met_45434/cma_legacy/seed2] improved J=0.997428 candidates=80 3.81s
+Saved 174 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_45434/cma_legacy/seed0 dA=-0.0103 dU=-0.0273
+[EVALUATED] evaluation/downtown_04__met_45434/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_04__met_45434/cma_legacy/seed2 dA=-0.0240 dU=-0.0035
+[BATCH 59/72] downtown_04__met_437854 seeds=[0, 1, 2]
+[evaluation/downtown_04__met_437854/cma_legacy/seed0] no_improvement J=0.999917 candidates=80 4.52s
+[evaluation/downtown_04__met_437854/cma_legacy/seed1] no_improvement J=0.999917 candidates=80 3.87s
+[evaluation/downtown_04__met_437854/cma_legacy/seed2] no_improvement J=0.999917 candidates=80 3.81s
+Saved 177 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_04__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_04__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 60/72] downtown_04__met_436121 seeds=[0, 1, 2]
+[evaluation/downtown_04__met_436121/cma_legacy/seed0] no_improvement J=0.999919 candidates=80 4.42s
+[evaluation/downtown_04__met_436121/cma_legacy/seed1] no_improvement J=0.999919 candidates=80 3.76s
+[evaluation/downtown_04__met_436121/cma_legacy/seed2] no_improvement J=0.999919 candidates=80 3.71s
+Saved 180 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_04__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_04__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 61/72] downtown_05__met_436535 seeds=[0, 1, 2]
+[evaluation/downtown_05__met_436535/cma_legacy/seed0] no_improvement J=0.999930 candidates=80 4.28s
+[evaluation/downtown_05__met_436535/cma_legacy/seed1] no_improvement J=0.999930 candidates=80 3.79s
+[evaluation/downtown_05__met_436535/cma_legacy/seed2] no_improvement J=0.999930 candidates=80 3.80s
+Saved 183 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_05__met_436535/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_05__met_436535/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 62/72] downtown_05__met_45434 seeds=[0, 1, 2]
+[evaluation/downtown_05__met_45434/cma_legacy/seed0] improved J=0.981511 candidates=80 4.37s
+[evaluation/downtown_05__met_45434/cma_legacy/seed1] improved J=0.997012 candidates=80 3.76s
+[evaluation/downtown_05__met_45434/cma_legacy/seed2] improved J=0.981226 candidates=80 3.69s
+Saved 186 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_45434/cma_legacy/seed0 dA=+0.0199 dU=-0.2345
+[EVALUATED] evaluation/downtown_05__met_45434/cma_legacy/seed1 dA=-0.0393 dU=-0.0810
+[EVALUATED] evaluation/downtown_05__met_45434/cma_legacy/seed2 dA=+0.0101 dU=+0.0342
+[BATCH 63/72] downtown_05__met_437854 seeds=[0, 1, 2]
+[evaluation/downtown_05__met_437854/cma_legacy/seed0] no_improvement J=0.999921 candidates=80 4.30s
+[evaluation/downtown_05__met_437854/cma_legacy/seed1] no_improvement J=0.999921 candidates=80 3.70s
+[evaluation/downtown_05__met_437854/cma_legacy/seed2] no_improvement J=0.999921 candidates=80 3.70s
+Saved 189 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_05__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_05__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 64/72] downtown_05__met_436121 seeds=[0, 1, 2]
+[evaluation/downtown_05__met_436121/cma_legacy/seed0] no_improvement J=0.999927 candidates=80 4.33s
+[evaluation/downtown_05__met_436121/cma_legacy/seed1] no_improvement J=0.999927 candidates=80 3.72s
+[evaluation/downtown_05__met_436121/cma_legacy/seed2] no_improvement J=0.999927 candidates=80 3.80s
+Saved 192 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_05__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_05__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 65/72] downtown_06__met_436535 seeds=[0, 1, 2]
+[evaluation/downtown_06__met_436535/cma_legacy/seed0] no_improvement J=0.999930 candidates=80 4.41s
+[evaluation/downtown_06__met_436535/cma_legacy/seed1] no_improvement J=0.999930 candidates=80 3.77s
+[evaluation/downtown_06__met_436535/cma_legacy/seed2] no_improvement J=0.999930 candidates=80 3.75s
+Saved 195 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_436535/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_06__met_436535/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_06__met_436535/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 66/72] downtown_06__met_45434 seeds=[0, 1, 2]
+[evaluation/downtown_06__met_45434/cma_legacy/seed0] improved J=0.979158 candidates=80 4.33s
+[evaluation/downtown_06__met_45434/cma_legacy/seed1] improved J=0.980290 candidates=80 3.77s
+[evaluation/downtown_06__met_45434/cma_legacy/seed2] improved J=0.978013 candidates=80 3.83s
+Saved 198 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_45434/cma_legacy/seed0 dA=-0.0429 dU=+0.1328
+[EVALUATED] evaluation/downtown_06__met_45434/cma_legacy/seed1 dA=+0.1155 dU=-0.6741
+[EVALUATED] evaluation/downtown_06__met_45434/cma_legacy/seed2 dA=+0.0302 dU=-1.8249
+[BATCH 67/72] downtown_06__met_437854 seeds=[0, 1, 2]
+[evaluation/downtown_06__met_437854/cma_legacy/seed0] no_improvement J=0.999919 candidates=80 4.33s
+[evaluation/downtown_06__met_437854/cma_legacy/seed1] no_improvement J=0.999919 candidates=80 3.72s
+[evaluation/downtown_06__met_437854/cma_legacy/seed2] no_improvement J=0.999919 candidates=80 3.76s
+Saved 201 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_06__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_06__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 68/72] downtown_06__met_436121 seeds=[0, 1, 2]
+[evaluation/downtown_06__met_436121/cma_legacy/seed0] no_improvement J=0.999922 candidates=80 4.29s
+[evaluation/downtown_06__met_436121/cma_legacy/seed1] no_improvement J=0.999922 candidates=80 3.70s
+[evaluation/downtown_06__met_436121/cma_legacy/seed2] no_improvement J=0.999922 candidates=80 3.75s
+Saved 204 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_06__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_06__met_436121/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 69/72] downtown_07__met_436535 seeds=[0, 1, 2]
+[evaluation/downtown_07__met_436535/cma_legacy/seed0] improved J=0.987816 candidates=80 4.32s
+[evaluation/downtown_07__met_436535/cma_legacy/seed1] improved J=0.998837 candidates=80 3.79s
+[evaluation/downtown_07__met_436535/cma_legacy/seed2] improved J=0.993570 candidates=80 3.73s
+Saved 207 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_436535/cma_legacy/seed0 dA=+0.0175 dU=-0.1408
+[EVALUATED] evaluation/downtown_07__met_436535/cma_legacy/seed1 dA=-0.0161 dU=-0.2569
+[EVALUATED] evaluation/downtown_07__met_436535/cma_legacy/seed2 dA=-0.0465 dU=-0.1509
+[BATCH 70/72] downtown_07__met_45434 seeds=[0, 1, 2]
+[evaluation/downtown_07__met_45434/cma_legacy/seed0] improved J=0.968936 candidates=80 4.41s
+[evaluation/downtown_07__met_45434/cma_legacy/seed1] improved J=0.953071 candidates=80 3.75s
+[evaluation/downtown_07__met_45434/cma_legacy/seed2] improved J=0.968495 candidates=80 3.79s
+Saved 210 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_45434/cma_legacy/seed0 dA=+0.0161 dU=+0.1912
+[EVALUATED] evaluation/downtown_07__met_45434/cma_legacy/seed1 dA=+0.0909 dU=+0.1877
+[EVALUATED] evaluation/downtown_07__met_45434/cma_legacy/seed2 dA=+0.0806 dU=+0.3075
+[BATCH 71/72] downtown_07__met_437854 seeds=[0, 1, 2]
+[evaluation/downtown_07__met_437854/cma_legacy/seed0] no_improvement J=0.999907 candidates=80 4.34s
+[evaluation/downtown_07__met_437854/cma_legacy/seed1] no_improvement J=0.999907 candidates=80 3.73s
+[evaluation/downtown_07__met_437854/cma_legacy/seed2] no_improvement J=0.999907 candidates=80 3.76s
+Saved 213 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_437854/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_07__met_437854/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_07__met_437854/cma_legacy/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 72/72] downtown_07__met_436121 seeds=[0, 1, 2]
+[evaluation/downtown_07__met_436121/cma_legacy/seed0] no_improvement J=0.999921 candidates=80 4.31s
+[evaluation/downtown_07__met_436121/cma_legacy/seed1] no_improvement J=0.999921 candidates=80 3.79s
+[evaluation/downtown_07__met_436121/cma_legacy/seed2] improved J=0.997434 candidates=80 3.82s
+Saved 216 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-legacy-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_436121/cma_legacy/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_07__met_436121/cma_legacy/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_07__met_436121/cma_legacy/seed2 dA=+0.4191 dU=-1.6667
+[COMPLETE] Legacy supplement and paired English scoring-ablation report finished.

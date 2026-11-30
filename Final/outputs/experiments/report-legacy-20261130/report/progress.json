@@ -1,0 +1,11 @@
+{
+  "updated_at": "2026-11-30T04:44:16.885515+00:00",
+  "split": "evaluation",
+  "expected_searches": 216,
+  "completed_searches": 216,
+  "evaluated_searches": 216,
+  "expected_pairs": 72,
+  "available_pairs": 72,
+  "expected_seeds": 3,
+  "complete": true
+}

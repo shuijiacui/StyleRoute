@@ -1,0 +1,17 @@
+{
+  "search_device": "cuda",
+  "final_evaluation_device": "cpu",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "methods": [
+    "risk",
+    "cma_legacy",
+    "cma_landscape",
+    "cma_compensated"
+  ],
+  "reference_root": "outputs\\experiments\\report-gpu-20261130",
+  "scope": "Matched complete pairs only; prior outputs are reused without re-searching."
+}
