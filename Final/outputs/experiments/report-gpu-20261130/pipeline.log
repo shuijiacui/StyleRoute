@@ -1,0 +1,2162 @@
+Loading pretrained model MUSIQ from D:\AI\Intro to AI\project\resources\weights\musiq_ava_ckpt-e8d3f067.pth
+[BATCH 1/324] evaluation beach_02__met_436535 seed=0 budget=80
+[evaluation/beach_02__met_436535/risk/seed0] improved J=0.992344 candidates=80 4.31s
+[evaluation/beach_02__met_436535/cma_landscape/seed0] improved J=-1.683115 candidates=80 20.42s
+[evaluation/beach_02__met_436535/cma_compensated/seed0] improved J=-1.622186 candidates=80 23.29s
+Saved 3 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_436535/cma_compensated/seed0 dA=-0.0862 dU=-1.6661
+[EVALUATED] evaluation/beach_02__met_436535/cma_landscape/seed0 dA=+0.0288 dU=-1.7407
+[EVALUATED] evaluation/beach_02__met_436535/risk/seed0 dA=-0.0107 dU=-0.0080
+[BATCH 2/324] evaluation beach_02__met_436535 seed=1 budget=80
+[evaluation/beach_02__met_436535/risk/seed1] improved J=0.992344 candidates=80 4.35s
+[evaluation/beach_02__met_436535/cma_landscape/seed1] improved J=-1.799014 candidates=80 20.63s
+[evaluation/beach_02__met_436535/cma_compensated/seed1] improved J=-1.660546 candidates=80 23.24s
+Saved 6 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_436535/cma_compensated/seed1 dA=-0.1492 dU=-1.9254
+[EVALUATED] evaluation/beach_02__met_436535/cma_landscape/seed1 dA=-0.0112 dU=-2.2541
+[EVALUATED] evaluation/beach_02__met_436535/risk/seed1 dA=-0.0107 dU=-0.0080
+[BATCH 3/324] evaluation beach_02__met_436535 seed=2 budget=80
+[evaluation/beach_02__met_436535/risk/seed2] improved J=0.992344 candidates=80 4.24s
+[evaluation/beach_02__met_436535/cma_landscape/seed2] improved J=-1.621113 candidates=80 20.11s
+[evaluation/beach_02__met_436535/cma_compensated/seed2] improved J=-1.730428 candidates=80 23.08s
+Saved 9 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_436535/cma_compensated/seed2 dA=-0.1454 dU=-2.2051
+[EVALUATED] evaluation/beach_02__met_436535/cma_landscape/seed2 dA=-0.0898 dU=-1.6742
+[EVALUATED] evaluation/beach_02__met_436535/risk/seed2 dA=-0.0107 dU=-0.0080
+[BATCH 4/324] evaluation beach_02__met_45434 seed=0 budget=80
+[evaluation/beach_02__met_45434/risk/seed0] improved J=0.989152 candidates=80 4.20s
+[evaluation/beach_02__met_45434/cma_landscape/seed0] improved J=-1.792042 candidates=80 20.14s
+[evaluation/beach_02__met_45434/cma_compensated/seed0] improved J=-1.732168 candidates=80 22.88s
+Saved 12 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_45434/cma_compensated/seed0 dA=+0.0606 dU=-0.5883
+[EVALUATED] evaluation/beach_02__met_45434/cma_landscape/seed0 dA=+0.1413 dU=-0.7360
+[EVALUATED] evaluation/beach_02__met_45434/risk/seed0 dA=+0.0551 dU=-0.1075
+[BATCH 5/324] evaluation beach_02__met_45434 seed=1 budget=80
+[evaluation/beach_02__met_45434/risk/seed1] improved J=0.989152 candidates=80 4.21s
+[evaluation/beach_02__met_45434/cma_landscape/seed1] improved J=-1.798973 candidates=80 20.08s
+[evaluation/beach_02__met_45434/cma_compensated/seed1] improved J=-1.735055 candidates=80 22.89s
+Saved 15 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_45434/cma_compensated/seed1 dA=+0.0582 dU=-0.6142
+[EVALUATED] evaluation/beach_02__met_45434/cma_landscape/seed1 dA=+0.0897 dU=-0.8262
+[EVALUATED] evaluation/beach_02__met_45434/risk/seed1 dA=+0.0551 dU=-0.1075
+[BATCH 6/324] evaluation beach_02__met_45434 seed=2 budget=80
+[evaluation/beach_02__met_45434/risk/seed2] improved J=0.989152 candidates=80 4.22s
+[evaluation/beach_02__met_45434/cma_landscape/seed2] improved J=-1.701724 candidates=80 20.32s
+[evaluation/beach_02__met_45434/cma_compensated/seed2] improved J=-1.703195 candidates=80 23.24s
+Saved 18 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_45434/cma_compensated/seed2 dA=-0.0908 dU=-0.7430
+[EVALUATED] evaluation/beach_02__met_45434/cma_landscape/seed2 dA=+0.0385 dU=-0.5495
+[EVALUATED] evaluation/beach_02__met_45434/risk/seed2 dA=+0.0551 dU=-0.1075
+[BATCH 7/324] evaluation beach_02__met_437854 seed=0 budget=80
+[evaluation/beach_02__met_437854/risk/seed0] no_improvement J=0.999913 candidates=80 4.52s
+[evaluation/beach_02__met_437854/cma_landscape/seed0] improved J=-1.832245 candidates=80 20.34s
+[evaluation/beach_02__met_437854/cma_compensated/seed0] improved J=-1.833002 candidates=80 23.40s
+Saved 21 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_437854/cma_compensated/seed0 dA=+0.3484 dU=+0.1164
+[EVALUATED] evaluation/beach_02__met_437854/cma_landscape/seed0 dA=+0.3891 dU=+0.1847
+[EVALUATED] evaluation/beach_02__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 8/324] evaluation beach_02__met_437854 seed=1 budget=80
+[evaluation/beach_02__met_437854/risk/seed1] no_improvement J=0.999913 candidates=80 4.26s
+[evaluation/beach_02__met_437854/cma_landscape/seed1] improved J=-1.825352 candidates=80 20.17s
+[evaluation/beach_02__met_437854/cma_compensated/seed1] improved J=-1.866199 candidates=80 23.18s
+Saved 24 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_437854/cma_compensated/seed1 dA=+0.3026 dU=-0.0907
+[EVALUATED] evaluation/beach_02__met_437854/cma_landscape/seed1 dA=+0.3507 dU=+0.1479
+[EVALUATED] evaluation/beach_02__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 9/324] evaluation beach_02__met_437854 seed=2 budget=80
+[evaluation/beach_02__met_437854/risk/seed2] no_improvement J=0.999913 candidates=80 4.21s
+[evaluation/beach_02__met_437854/cma_landscape/seed2] improved J=-1.805317 candidates=80 20.33s
+[evaluation/beach_02__met_437854/cma_compensated/seed2] improved J=-1.831890 candidates=80 23.19s
+Saved 27 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_437854/cma_compensated/seed2 dA=+0.4192 dU=+0.2352
+[EVALUATED] evaluation/beach_02__met_437854/cma_landscape/seed2 dA=+0.2240 dU=+0.0252
+[EVALUATED] evaluation/beach_02__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 10/324] evaluation beach_02__met_436121 seed=0 budget=80
+[evaluation/beach_02__met_436121/risk/seed0] improved J=0.998477 candidates=80 4.31s
+[evaluation/beach_02__met_436121/cma_landscape/seed0] improved J=-1.777969 candidates=80 21.09s
+[evaluation/beach_02__met_436121/cma_compensated/seed0] improved J=-1.682377 candidates=80 23.11s
+Saved 30 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_436121/cma_compensated/seed0 dA=+0.3122 dU=-0.0907
+[EVALUATED] evaluation/beach_02__met_436121/cma_landscape/seed0 dA=-0.3162 dU=-1.4954
+[EVALUATED] evaluation/beach_02__met_436121/risk/seed0 dA=-0.4363 dU=-1.6642
+[BATCH 11/324] evaluation beach_02__met_436121 seed=1 budget=80
+[evaluation/beach_02__met_436121/risk/seed1] improved J=0.998477 candidates=80 4.20s
+[evaluation/beach_02__met_436121/cma_landscape/seed1] improved J=-1.925157 candidates=80 20.10s
+[evaluation/beach_02__met_436121/cma_compensated/seed1] improved J=-1.767348 candidates=80 23.00s
+Saved 33 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_436121/cma_compensated/seed1 dA=-0.4045 dU=-1.5971
+[EVALUATED] evaluation/beach_02__met_436121/cma_landscape/seed1 dA=-0.3067 dU=-2.0716
+[EVALUATED] evaluation/beach_02__met_436121/risk/seed1 dA=-0.4363 dU=-1.6642
+[BATCH 12/324] evaluation beach_02__met_436121 seed=2 budget=80
+[evaluation/beach_02__met_436121/risk/seed2] improved J=0.998477 candidates=80 4.20s
+[evaluation/beach_02__met_436121/cma_landscape/seed2] improved J=-1.915646 candidates=80 19.93s
+[evaluation/beach_02__met_436121/cma_compensated/seed2] improved J=-1.975955 candidates=80 22.77s
+Saved 36 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_02__met_436121/cma_compensated/seed2 dA=-0.2754 dU=-2.2037
+[EVALUATED] evaluation/beach_02__met_436121/cma_landscape/seed2 dA=-0.2392 dU=-1.9153
+[EVALUATED] evaluation/beach_02__met_436121/risk/seed2 dA=-0.4363 dU=-1.6642
+[BATCH 13/324] evaluation beach_03__met_436535 seed=0 budget=80
+[evaluation/beach_03__met_436535/risk/seed0] no_improvement J=0.999914 candidates=80 4.28s
+[evaluation/beach_03__met_436535/cma_landscape/seed0] improved J=-1.749664 candidates=80 25.72s
+[evaluation/beach_03__met_436535/cma_compensated/seed0] improved J=-1.746405 candidates=80 40.58s
+Saved 39 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_436535/cma_compensated/seed0 dA=+0.1761 dU=-0.0998
+[EVALUATED] evaluation/beach_03__met_436535/cma_landscape/seed0 dA=+0.1757 dU=-0.1086
+[EVALUATED] evaluation/beach_03__met_436535/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 14/324] evaluation beach_03__met_436535 seed=1 budget=80
+[evaluation/beach_03__met_436535/risk/seed1] no_improvement J=0.999914 candidates=80 5.14s
+[evaluation/beach_03__met_436535/cma_landscape/seed1] improved J=-1.739755 candidates=80 34.45s
+[evaluation/beach_03__met_436535/cma_compensated/seed1] improved J=-1.762052 candidates=80 40.04s
+Saved 42 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_436535/cma_compensated/seed1 dA=+0.2043 dU=-0.1162
+[EVALUATED] evaluation/beach_03__met_436535/cma_landscape/seed1 dA=+0.1703 dU=-0.0769
+[EVALUATED] evaluation/beach_03__met_436535/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 15/324] evaluation beach_03__met_436535 seed=2 budget=80
+[evaluation/beach_03__met_436535/risk/seed2] no_improvement J=0.999914 candidates=80 5.00s
+[evaluation/beach_03__met_436535/cma_landscape/seed2] improved J=-1.772466 candidates=80 34.27s
+[evaluation/beach_03__met_436535/cma_compensated/seed2] improved J=-1.745715 candidates=80 40.08s
+Saved 45 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_436535/cma_compensated/seed2 dA=+0.1910 dU=-0.0821
+[EVALUATED] evaluation/beach_03__met_436535/cma_landscape/seed2 dA=+0.2162 dU=-0.1374
+[EVALUATED] evaluation/beach_03__met_436535/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 16/324] evaluation beach_03__met_45434 seed=0 budget=80
+[evaluation/beach_03__met_45434/risk/seed0] improved J=0.982286 candidates=80 5.16s
+[evaluation/beach_03__met_45434/cma_landscape/seed0] improved J=-1.644243 candidates=80 34.03s
+[evaluation/beach_03__met_45434/cma_compensated/seed0] improved J=-1.629662 candidates=80 39.57s
+Saved 48 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_45434/cma_compensated/seed0 dA=+0.1001 dU=-0.1329
+[EVALUATED] evaluation/beach_03__met_45434/cma_landscape/seed0 dA=+0.1958 dU=-0.0288
+[EVALUATED] evaluation/beach_03__met_45434/risk/seed0 dA=+0.1396 dU=-0.0229
+[BATCH 17/324] evaluation beach_03__met_45434 seed=1 budget=80
+[evaluation/beach_03__met_45434/risk/seed1] improved J=0.982286 candidates=80 5.11s
+[evaluation/beach_03__met_45434/cma_landscape/seed1] improved J=-1.670624 candidates=80 34.56s
+[evaluation/beach_03__met_45434/cma_compensated/seed1] improved J=-1.638396 candidates=80 40.32s
+Saved 51 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_45434/cma_compensated/seed1 dA=+0.2034 dU=-0.0050
+[EVALUATED] evaluation/beach_03__met_45434/cma_landscape/seed1 dA=+0.1779 dU=-0.1713
+[EVALUATED] evaluation/beach_03__met_45434/risk/seed1 dA=+0.1396 dU=-0.0229
+[BATCH 18/324] evaluation beach_03__met_45434 seed=2 budget=80
+[evaluation/beach_03__met_45434/risk/seed2] improved J=0.982286 candidates=80 5.02s
+[evaluation/beach_03__met_45434/cma_landscape/seed2] improved J=-1.652174 candidates=80 34.07s
+[evaluation/beach_03__met_45434/cma_compensated/seed2] improved J=-1.643353 candidates=80 40.27s
+Saved 54 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_45434/cma_compensated/seed2 dA=+0.1686 dU=-0.0710
+[EVALUATED] evaluation/beach_03__met_45434/cma_landscape/seed2 dA=+0.2083 dU=-0.0507
+[EVALUATED] evaluation/beach_03__met_45434/risk/seed2 dA=+0.1396 dU=-0.0229
+[BATCH 19/324] evaluation beach_03__met_437854 seed=0 budget=80
+[evaluation/beach_03__met_437854/risk/seed0] no_improvement J=0.999903 candidates=80 5.05s
+[evaluation/beach_03__met_437854/cma_landscape/seed0] improved J=-2.020684 candidates=80 33.61s
+[evaluation/beach_03__met_437854/cma_compensated/seed0] improved J=-2.009615 candidates=80 40.25s
+Saved 57 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_437854/cma_compensated/seed0 dA=+0.2001 dU=-0.0267
+[EVALUATED] evaluation/beach_03__met_437854/cma_landscape/seed0 dA=+0.2193 dU=-0.0404
+[EVALUATED] evaluation/beach_03__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 20/324] evaluation beach_03__met_437854 seed=1 budget=80
+[evaluation/beach_03__met_437854/risk/seed1] no_improvement J=0.999903 candidates=80 5.01s
+[evaluation/beach_03__met_437854/cma_landscape/seed1] improved J=-1.986972 candidates=80 33.84s
+[evaluation/beach_03__met_437854/cma_compensated/seed1] improved J=-2.049137 candidates=80 39.98s
+Saved 60 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_437854/cma_compensated/seed1 dA=+0.2927 dU=-0.0395
+[EVALUATED] evaluation/beach_03__met_437854/cma_landscape/seed1 dA=+0.1382 dU=-0.0414
+[EVALUATED] evaluation/beach_03__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 21/324] evaluation beach_03__met_437854 seed=2 budget=80
+[evaluation/beach_03__met_437854/risk/seed2] no_improvement J=0.999903 candidates=80 5.07s
+[evaluation/beach_03__met_437854/cma_landscape/seed2] improved J=-2.024384 candidates=80 33.99s
+[evaluation/beach_03__met_437854/cma_compensated/seed2] improved J=-2.022563 candidates=80 39.71s
+Saved 63 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_437854/cma_compensated/seed2 dA=+0.2196 dU=-0.0528
+[EVALUATED] evaluation/beach_03__met_437854/cma_landscape/seed2 dA=+0.2353 dU=-0.0493
+[EVALUATED] evaluation/beach_03__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 22/324] evaluation beach_03__met_436121 seed=0 budget=80
+[evaluation/beach_03__met_436121/risk/seed0] no_improvement J=0.999911 candidates=80 5.12s
+[evaluation/beach_03__met_436121/cma_landscape/seed0] improved J=-1.855484 candidates=80 34.10s
+[evaluation/beach_03__met_436121/cma_compensated/seed0] improved J=-1.874031 candidates=80 40.46s
+Saved 66 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_436121/cma_compensated/seed0 dA=+0.1608 dU=-0.0737
+[EVALUATED] evaluation/beach_03__met_436121/cma_landscape/seed0 dA=+0.1119 dU=-0.0651
+[EVALUATED] evaluation/beach_03__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 23/324] evaluation beach_03__met_436121 seed=1 budget=80
+[evaluation/beach_03__met_436121/risk/seed1] no_improvement J=0.999911 candidates=80 5.05s
+[evaluation/beach_03__met_436121/cma_landscape/seed1] improved J=-1.828639 candidates=80 34.55s
+[evaluation/beach_03__met_436121/cma_compensated/seed1] improved J=-1.847107 candidates=80 40.35s
+Saved 69 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_436121/cma_compensated/seed1 dA=+0.0985 dU=-0.0690
+[EVALUATED] evaluation/beach_03__met_436121/cma_landscape/seed1 dA=+0.0977 dU=+0.0019
+[EVALUATED] evaluation/beach_03__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 24/324] evaluation beach_03__met_436121 seed=2 budget=80
+[evaluation/beach_03__met_436121/risk/seed2] no_improvement J=0.999911 candidates=80 5.09s
+[evaluation/beach_03__met_436121/cma_landscape/seed2] improved J=-1.844643 candidates=80 34.37s
+[evaluation/beach_03__met_436121/cma_compensated/seed2] improved J=-1.864121 candidates=80 40.45s
+Saved 72 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_03__met_436121/cma_compensated/seed2 dA=+0.1276 dU=-0.0829
+[EVALUATED] evaluation/beach_03__met_436121/cma_landscape/seed2 dA=+0.1238 dU=-0.0112
+[EVALUATED] evaluation/beach_03__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 25/324] evaluation beach_04__met_436535 seed=0 budget=80
+[evaluation/beach_04__met_436535/risk/seed0] improved J=0.989176 candidates=80 5.08s
+[evaluation/beach_04__met_436535/cma_landscape/seed0] improved J=-0.966983 candidates=80 38.93s
+[evaluation/beach_04__met_436535/cma_compensated/seed0] improved J=-1.170576 candidates=80 44.84s
+Saved 75 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_436535/cma_compensated/seed0 dA=+0.1045 dU=-1.4300
+[EVALUATED] evaluation/beach_04__met_436535/cma_landscape/seed0 dA=+0.1781 dU=-0.4975
+[EVALUATED] evaluation/beach_04__met_436535/risk/seed0 dA=-0.0483 dU=-0.0736
+[BATCH 26/324] evaluation beach_04__met_436535 seed=1 budget=80
+[evaluation/beach_04__met_436535/risk/seed1] improved J=0.989176 candidates=80 5.11s
+[evaluation/beach_04__met_436535/cma_landscape/seed1] improved J=-1.361532 candidates=80 38.67s
+[evaluation/beach_04__met_436535/cma_compensated/seed1] improved J=-1.196386 candidates=80 45.21s
+Saved 78 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_436535/cma_compensated/seed1 dA=+0.1034 dU=-1.5310
+[EVALUATED] evaluation/beach_04__met_436535/cma_landscape/seed1 dA=+0.2638 dU=-1.9604
+[EVALUATED] evaluation/beach_04__met_436535/risk/seed1 dA=-0.0483 dU=-0.0736
+[BATCH 27/324] evaluation beach_04__met_436535 seed=2 budget=80
+[evaluation/beach_04__met_436535/risk/seed2] improved J=0.989176 candidates=80 5.11s
+[evaluation/beach_04__met_436535/cma_landscape/seed2] improved J=-1.116555 candidates=80 38.22s
+[evaluation/beach_04__met_436535/cma_compensated/seed2] improved J=-1.164729 candidates=80 44.58s
+Saved 81 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_436535/cma_compensated/seed2 dA=+0.1231 dU=-1.3879
+[EVALUATED] evaluation/beach_04__met_436535/cma_landscape/seed2 dA=+0.2204 dU=-1.0270
+[EVALUATED] evaluation/beach_04__met_436535/risk/seed2 dA=-0.0483 dU=-0.0736
+[BATCH 28/324] evaluation beach_04__met_45434 seed=0 budget=80
+[evaluation/beach_04__met_45434/risk/seed0] improved J=0.965846 candidates=80 5.10s
+[evaluation/beach_04__met_45434/cma_landscape/seed0] improved J=-1.389237 candidates=80 39.16s
+[evaluation/beach_04__met_45434/cma_compensated/seed0] improved J=-1.400175 candidates=80 44.90s
+Saved 84 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_45434/cma_compensated/seed0 dA=+0.0046 dU=-1.7782
+[EVALUATED] evaluation/beach_04__met_45434/cma_landscape/seed0 dA=-0.1660 dU=-2.0276
+[EVALUATED] evaluation/beach_04__met_45434/risk/seed0 dA=+0.0077 dU=-0.0326
+[BATCH 29/324] evaluation beach_04__met_45434 seed=1 budget=80
+[evaluation/beach_04__met_45434/risk/seed1] improved J=0.965846 candidates=80 5.00s
+[evaluation/beach_04__met_45434/cma_landscape/seed1] improved J=-1.422314 candidates=80 38.75s
+[evaluation/beach_04__met_45434/cma_compensated/seed1] improved J=-1.255415 candidates=80 45.26s
+Saved 87 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_45434/cma_compensated/seed1 dA=-0.1322 dU=-1.4054
+[EVALUATED] evaluation/beach_04__met_45434/cma_landscape/seed1 dA=-0.0677 dU=-1.9886
+[EVALUATED] evaluation/beach_04__met_45434/risk/seed1 dA=+0.0077 dU=-0.0326
+[BATCH 30/324] evaluation beach_04__met_45434 seed=2 budget=80
+[evaluation/beach_04__met_45434/risk/seed2] improved J=0.965846 candidates=80 5.01s
+[evaluation/beach_04__met_45434/cma_landscape/seed2] improved J=-1.404335 candidates=80 38.95s
+[evaluation/beach_04__met_45434/cma_compensated/seed2] improved J=-1.368076 candidates=80 44.32s
+Saved 90 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_45434/cma_compensated/seed2 dA=+0.1842 dU=-1.3490
+[EVALUATED] evaluation/beach_04__met_45434/cma_landscape/seed2 dA=-0.0673 dU=-1.9106
+[EVALUATED] evaluation/beach_04__met_45434/risk/seed2 dA=+0.0077 dU=-0.0326
+[BATCH 31/324] evaluation beach_04__met_437854 seed=0 budget=80
+[evaluation/beach_04__met_437854/risk/seed0] no_improvement J=0.999784 candidates=80 5.08s
+[evaluation/beach_04__met_437854/cma_landscape/seed0] improved J=-1.930903 candidates=80 38.55s
+[evaluation/beach_04__met_437854/cma_compensated/seed0] improved J=-1.917783 candidates=80 45.01s
+Saved 93 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_437854/cma_compensated/seed0 dA=+0.2315 dU=-0.1403
+[EVALUATED] evaluation/beach_04__met_437854/cma_landscape/seed0 dA=+0.2937 dU=-0.1043
+[EVALUATED] evaluation/beach_04__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 32/324] evaluation beach_04__met_437854 seed=1 budget=80
+[evaluation/beach_04__met_437854/risk/seed1] no_improvement J=0.999784 candidates=80 4.98s
+[evaluation/beach_04__met_437854/cma_landscape/seed1] improved J=-1.890243 candidates=80 36.97s
+[evaluation/beach_04__met_437854/cma_compensated/seed1] improved J=-1.945763 candidates=80 42.57s
+Saved 96 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_437854/cma_compensated/seed1 dA=+0.3355 dU=-0.1046
+[EVALUATED] evaluation/beach_04__met_437854/cma_landscape/seed1 dA=+0.2116 dU=-0.0714
+[EVALUATED] evaluation/beach_04__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 33/324] evaluation beach_04__met_437854 seed=2 budget=80
+[evaluation/beach_04__met_437854/risk/seed2] no_improvement J=0.999784 candidates=80 5.22s
+[evaluation/beach_04__met_437854/cma_landscape/seed2] improved J=-1.934430 candidates=80 39.17s
+[evaluation/beach_04__met_437854/cma_compensated/seed2] improved J=-1.916459 candidates=80 44.95s
+Saved 99 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_437854/cma_compensated/seed2 dA=+0.2862 dU=-0.0584
+[EVALUATED] evaluation/beach_04__met_437854/cma_landscape/seed2 dA=+0.2943 dU=-0.1081
+[EVALUATED] evaluation/beach_04__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 34/324] evaluation beach_04__met_436121 seed=0 budget=80
+[evaluation/beach_04__met_436121/risk/seed0] improved J=0.991976 candidates=80 5.00s
+[evaluation/beach_04__met_436121/cma_landscape/seed0] improved J=-1.637252 candidates=80 38.33s
+[evaluation/beach_04__met_436121/cma_compensated/seed0] improved J=-1.538045 candidates=80 45.48s
+Saved 102 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_436121/cma_compensated/seed0 dA=+0.2632 dU=-2.9973
+[EVALUATED] evaluation/beach_04__met_436121/cma_landscape/seed0 dA=+0.3850 dU=-3.1926
+[EVALUATED] evaluation/beach_04__met_436121/risk/seed0 dA=+0.1376 dU=-0.1855
+[BATCH 35/324] evaluation beach_04__met_436121 seed=1 budget=80
+[evaluation/beach_04__met_436121/risk/seed1] improved J=0.991976 candidates=80 5.04s
+[evaluation/beach_04__met_436121/cma_landscape/seed1] improved J=-1.081274 candidates=80 38.57s
+[evaluation/beach_04__met_436121/cma_compensated/seed1] improved J=-1.621075 candidates=80 44.61s
+Saved 105 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_436121/cma_compensated/seed1 dA=+0.1253 dU=-3.5479
+[EVALUATED] evaluation/beach_04__met_436121/cma_landscape/seed1 dA=+0.7338 dU=-0.4202
+[EVALUATED] evaluation/beach_04__met_436121/risk/seed1 dA=+0.1376 dU=-0.1855
+[BATCH 36/324] evaluation beach_04__met_436121 seed=2 budget=80
+[evaluation/beach_04__met_436121/risk/seed2] improved J=0.991976 candidates=80 5.09s
+[evaluation/beach_04__met_436121/cma_landscape/seed2] improved J=-1.136279 candidates=80 39.28s
+[evaluation/beach_04__met_436121/cma_compensated/seed2] improved J=-1.585109 candidates=80 45.06s
+Saved 108 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_04__met_436121/cma_compensated/seed2 dA=+0.1078 dU=-3.4327
+[EVALUATED] evaluation/beach_04__met_436121/cma_landscape/seed2 dA=+0.8516 dU=-0.4394
+[EVALUATED] evaluation/beach_04__met_436121/risk/seed2 dA=+0.1376 dU=-0.1855
+[BATCH 37/324] evaluation beach_05__met_436535 seed=0 budget=80
+[evaluation/beach_05__met_436535/risk/seed0] improved J=0.997608 candidates=80 5.11s
+[evaluation/beach_05__met_436535/cma_landscape/seed0] improved J=-2.020938 candidates=80 25.08s
+[evaluation/beach_05__met_436535/cma_compensated/seed0] improved J=-1.950842 candidates=80 30.89s
+Saved 111 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_436535/cma_compensated/seed0 dA=+0.3893 dU=-0.8839
+[EVALUATED] evaluation/beach_05__met_436535/cma_landscape/seed0 dA=+0.6551 dU=-0.7494
+[EVALUATED] evaluation/beach_05__met_436535/risk/seed0 dA=+0.2285 dU=-0.5825
+[BATCH 38/324] evaluation beach_05__met_436535 seed=1 budget=80
+[evaluation/beach_05__met_436535/risk/seed1] improved J=0.997608 candidates=80 4.98s
+[evaluation/beach_05__met_436535/cma_landscape/seed1] improved J=-1.988785 candidates=80 25.01s
+[evaluation/beach_05__met_436535/cma_compensated/seed1] improved J=-1.982460 candidates=80 31.16s
+Saved 114 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_436535/cma_compensated/seed1 dA=+0.5881 dU=-0.7054
+[EVALUATED] evaluation/beach_05__met_436535/cma_landscape/seed1 dA=+0.5455 dU=-0.7960
+[EVALUATED] evaluation/beach_05__met_436535/risk/seed1 dA=+0.2285 dU=-0.5825
+[BATCH 39/324] evaluation beach_05__met_436535 seed=2 budget=80
+[evaluation/beach_05__met_436535/risk/seed2] improved J=0.997608 candidates=80 5.08s
+[evaluation/beach_05__met_436535/cma_landscape/seed2] improved J=-1.975167 candidates=80 25.62s
+[evaluation/beach_05__met_436535/cma_compensated/seed2] improved J=-2.033200 candidates=80 30.71s
+Saved 117 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_436535/cma_compensated/seed2 dA=+0.6113 dU=-0.8622
+[EVALUATED] evaluation/beach_05__met_436535/cma_landscape/seed2 dA=+0.5696 dU=-0.6939
+[EVALUATED] evaluation/beach_05__met_436535/risk/seed2 dA=+0.2285 dU=-0.5825
+[BATCH 40/324] evaluation beach_05__met_45434 seed=0 budget=80
+[evaluation/beach_05__met_45434/risk/seed0] improved J=0.986082 candidates=80 5.18s
+[evaluation/beach_05__met_45434/cma_landscape/seed0] improved J=-1.965515 candidates=80 24.83s
+[evaluation/beach_05__met_45434/cma_compensated/seed0] improved J=-1.927360 candidates=80 30.64s
+Saved 120 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_45434/cma_compensated/seed0 dA=+0.2189 dU=-0.2694
+[EVALUATED] evaluation/beach_05__met_45434/cma_landscape/seed0 dA=+0.3494 dU=-0.2357
+[EVALUATED] evaluation/beach_05__met_45434/risk/seed0 dA=+0.0148 dU=-0.0046
+[BATCH 41/324] evaluation beach_05__met_45434 seed=1 budget=80
+[evaluation/beach_05__met_45434/risk/seed1] improved J=0.986082 candidates=80 5.15s
+[evaluation/beach_05__met_45434/cma_landscape/seed1] improved J=-1.985988 candidates=80 25.44s
+[evaluation/beach_05__met_45434/cma_compensated/seed1] improved J=-1.951203 candidates=80 30.43s
+Saved 123 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_45434/cma_compensated/seed1 dA=+0.2970 dU=-0.2651
+[EVALUATED] evaluation/beach_05__met_45434/cma_landscape/seed1 dA=+0.3762 dU=-0.2808
+[EVALUATED] evaluation/beach_05__met_45434/risk/seed1 dA=+0.0148 dU=-0.0046
+[BATCH 42/324] evaluation beach_05__met_45434 seed=2 budget=80
+[evaluation/beach_05__met_45434/risk/seed2] improved J=0.986082 candidates=80 5.09s
+[evaluation/beach_05__met_45434/cma_landscape/seed2] improved J=-1.974748 candidates=80 25.03s
+[evaluation/beach_05__met_45434/cma_compensated/seed2] improved J=-1.932115 candidates=80 30.50s
+Saved 126 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_45434/cma_compensated/seed2 dA=+0.2989 dU=-0.1968
+[EVALUATED] evaluation/beach_05__met_45434/cma_landscape/seed2 dA=+0.3395 dU=-0.2910
+[EVALUATED] evaluation/beach_05__met_45434/risk/seed2 dA=+0.0148 dU=-0.0046
+[BATCH 43/324] evaluation beach_05__met_437854 seed=0 budget=80
+[evaluation/beach_05__met_437854/risk/seed0] no_improvement J=0.999904 candidates=80 4.99s
+[evaluation/beach_05__met_437854/cma_landscape/seed0] improved J=-2.090129 candidates=80 25.26s
+[evaluation/beach_05__met_437854/cma_compensated/seed0] improved J=-2.089050 candidates=80 30.66s
+Saved 129 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_437854/cma_compensated/seed0 dA=+0.3337 dU=-0.0694
+[EVALUATED] evaluation/beach_05__met_437854/cma_landscape/seed0 dA=+0.3467 dU=-0.0556
+[EVALUATED] evaluation/beach_05__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 44/324] evaluation beach_05__met_437854 seed=1 budget=80
+[evaluation/beach_05__met_437854/risk/seed1] no_improvement J=0.999904 candidates=80 5.17s
+[evaluation/beach_05__met_437854/cma_landscape/seed1] improved J=-2.124131 candidates=80 24.60s
+[evaluation/beach_05__met_437854/cma_compensated/seed1] improved J=-2.091983 candidates=80 30.32s
+Saved 132 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_437854/cma_compensated/seed1 dA=+0.3364 dU=-0.0758
+[EVALUATED] evaluation/beach_05__met_437854/cma_landscape/seed1 dA=+0.4357 dU=-0.0506
+[EVALUATED] evaluation/beach_05__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 45/324] evaluation beach_05__met_437854 seed=2 budget=80
+[evaluation/beach_05__met_437854/risk/seed2] no_improvement J=0.999904 candidates=80 4.98s
+[evaluation/beach_05__met_437854/cma_landscape/seed2] improved J=-2.115977 candidates=80 25.06s
+[evaluation/beach_05__met_437854/cma_compensated/seed2] improved J=-2.096926 candidates=80 30.74s
+Saved 135 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_437854/cma_compensated/seed2 dA=+0.3630 dU=-0.0533
+[EVALUATED] evaluation/beach_05__met_437854/cma_landscape/seed2 dA=+0.4200 dU=-0.0426
+[EVALUATED] evaluation/beach_05__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 46/324] evaluation beach_05__met_436121 seed=0 budget=80
+[evaluation/beach_05__met_436121/risk/seed0] no_improvement J=0.999914 candidates=80 5.06s
+[evaluation/beach_05__met_436121/cma_landscape/seed0] improved J=-1.996809 candidates=80 25.46s
+[evaluation/beach_05__met_436121/cma_compensated/seed0] improved J=-1.967973 candidates=80 30.72s
+Saved 138 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_436121/cma_compensated/seed0 dA=+0.3260 dU=-0.5733
+[EVALUATED] evaluation/beach_05__met_436121/cma_landscape/seed0 dA=+0.4387 dU=-0.5117
+[EVALUATED] evaluation/beach_05__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 47/324] evaluation beach_05__met_436121 seed=1 budget=80
+[evaluation/beach_05__met_436121/risk/seed1] no_improvement J=0.999914 candidates=80 5.13s
+[evaluation/beach_05__met_436121/cma_landscape/seed1] improved J=-1.986091 candidates=80 25.28s
+[evaluation/beach_05__met_436121/cma_compensated/seed1] improved J=-1.949442 candidates=80 30.92s
+Saved 141 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_436121/cma_compensated/seed1 dA=+0.2804 dU=-0.5798
+[EVALUATED] evaluation/beach_05__met_436121/cma_landscape/seed1 dA=+0.4135 dU=-0.5028
+[EVALUATED] evaluation/beach_05__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 48/324] evaluation beach_05__met_436121 seed=2 budget=80
+[evaluation/beach_05__met_436121/risk/seed2] no_improvement J=0.999914 candidates=80 5.05s
+[evaluation/beach_05__met_436121/cma_landscape/seed2] improved J=-2.000649 candidates=80 25.45s
+[evaluation/beach_05__met_436121/cma_compensated/seed2] improved J=-1.984415 candidates=80 30.75s
+Saved 144 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_05__met_436121/cma_compensated/seed2 dA=+0.5376 dU=-0.3022
+[EVALUATED] evaluation/beach_05__met_436121/cma_landscape/seed2 dA=+0.4635 dU=-0.4830
+[EVALUATED] evaluation/beach_05__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 49/324] evaluation beach_06__met_436535 seed=0 budget=80
+[evaluation/beach_06__met_436535/risk/seed0] improved J=0.992610 candidates=80 5.00s
+[evaluation/beach_06__met_436535/cma_landscape/seed0] improved J=-2.006964 candidates=80 43.82s
+[evaluation/beach_06__met_436535/cma_compensated/seed0] improved J=-1.952027 candidates=80 50.00s
+Saved 147 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_436535/cma_compensated/seed0 dA=+0.1000 dU=-1.1268
+[EVALUATED] evaluation/beach_06__met_436535/cma_landscape/seed0 dA=+0.1802 dU=-1.2216
+[EVALUATED] evaluation/beach_06__met_436535/risk/seed0 dA=+0.1290 dU=-0.7434
+[BATCH 50/324] evaluation beach_06__met_436535 seed=1 budget=80
+[evaluation/beach_06__met_436535/risk/seed1] improved J=0.992610 candidates=80 5.05s
+[evaluation/beach_06__met_436535/cma_landscape/seed1] improved J=-2.021470 candidates=80 43.34s
+[evaluation/beach_06__met_436535/cma_compensated/seed1] improved J=-2.002322 candidates=80 49.30s
+Saved 150 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_436535/cma_compensated/seed1 dA=+0.1727 dU=-1.2072
+[EVALUATED] evaluation/beach_06__met_436535/cma_landscape/seed1 dA=+0.1939 dU=-1.2531
+[EVALUATED] evaluation/beach_06__met_436535/risk/seed1 dA=+0.1290 dU=-0.7434
+[BATCH 51/324] evaluation beach_06__met_436535 seed=2 budget=80
+[evaluation/beach_06__met_436535/risk/seed2] improved J=0.992610 candidates=80 5.01s
+[evaluation/beach_06__met_436535/cma_landscape/seed2] improved J=-1.987074 candidates=80 43.44s
+[evaluation/beach_06__met_436535/cma_compensated/seed2] improved J=-1.988549 candidates=80 50.11s
+Saved 153 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_436535/cma_compensated/seed2 dA=+0.1474 dU=-1.1951
+[EVALUATED] evaluation/beach_06__met_436535/cma_landscape/seed2 dA=+0.1675 dU=-1.1526
+[EVALUATED] evaluation/beach_06__met_436535/risk/seed2 dA=+0.1290 dU=-0.7434
+[BATCH 52/324] evaluation beach_06__met_45434 seed=0 budget=80
+[evaluation/beach_06__met_45434/risk/seed0] improved J=0.992310 candidates=80 5.14s
+[evaluation/beach_06__met_45434/cma_landscape/seed0] improved J=-1.758336 candidates=80 43.25s
+[evaluation/beach_06__met_45434/cma_compensated/seed0] improved J=-1.818584 candidates=80 49.48s
+Saved 156 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_45434/cma_compensated/seed0 dA=+0.0580 dU=-0.5149
+[EVALUATED] evaluation/beach_06__met_45434/cma_landscape/seed0 dA=+0.0706 dU=-0.2767
+[EVALUATED] evaluation/beach_06__met_45434/risk/seed0 dA=+0.0916 dU=-0.1042
+[BATCH 53/324] evaluation beach_06__met_45434 seed=1 budget=80
+[evaluation/beach_06__met_45434/risk/seed1] improved J=0.992310 candidates=80 5.10s
+[evaluation/beach_06__met_45434/cma_landscape/seed1] improved J=-1.811235 candidates=80 42.88s
+[evaluation/beach_06__met_45434/cma_compensated/seed1] improved J=-1.795340 candidates=80 49.89s
+Saved 159 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_45434/cma_compensated/seed1 dA=+0.0745 dU=-0.3958
+[EVALUATED] evaluation/beach_06__met_45434/cma_landscape/seed1 dA=+0.0060 dU=-0.6180
+[EVALUATED] evaluation/beach_06__met_45434/risk/seed1 dA=+0.0916 dU=-0.1042
+[BATCH 54/324] evaluation beach_06__met_45434 seed=2 budget=80
+[evaluation/beach_06__met_45434/risk/seed2] improved J=0.992310 candidates=80 5.15s
+[evaluation/beach_06__met_45434/cma_landscape/seed2] improved J=-1.830367 candidates=80 43.47s
+[evaluation/beach_06__met_45434/cma_compensated/seed2] improved J=-1.832577 candidates=80 49.14s
+Saved 162 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_45434/cma_compensated/seed2 dA=+0.0939 dU=-0.5054
+[EVALUATED] evaluation/beach_06__met_45434/cma_landscape/seed2 dA=+0.0710 dU=-0.5345
+[EVALUATED] evaluation/beach_06__met_45434/risk/seed2 dA=+0.0916 dU=-0.1042
+[BATCH 55/324] evaluation beach_06__met_437854 seed=0 budget=80
+[evaluation/beach_06__met_437854/risk/seed0] no_improvement J=0.999893 candidates=80 5.02s
+[evaluation/beach_06__met_437854/cma_landscape/seed0] improved J=-1.951456 candidates=80 43.18s
+[evaluation/beach_06__met_437854/cma_compensated/seed0] improved J=-1.975923 candidates=80 49.42s
+Saved 165 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_437854/cma_compensated/seed0 dA=+0.2918 dU=+0.0306
+[EVALUATED] evaluation/beach_06__met_437854/cma_landscape/seed0 dA=+0.2264 dU=+0.0267
+[EVALUATED] evaluation/beach_06__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 56/324] evaluation beach_06__met_437854 seed=1 budget=80
+[evaluation/beach_06__met_437854/risk/seed1] no_improvement J=0.999893 candidates=80 5.02s
+[evaluation/beach_06__met_437854/cma_landscape/seed1] improved J=-1.974048 candidates=80 42.69s
+[evaluation/beach_06__met_437854/cma_compensated/seed1] improved J=-1.982123 candidates=80 48.99s
+Saved 168 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_437854/cma_compensated/seed1 dA=+0.2993 dU=+0.0229
+[EVALUATED] evaluation/beach_06__met_437854/cma_landscape/seed1 dA=+0.2836 dU=+0.0280
+[EVALUATED] evaluation/beach_06__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 57/324] evaluation beach_06__met_437854 seed=2 budget=80
+[evaluation/beach_06__met_437854/risk/seed2] no_improvement J=0.999893 candidates=80 5.17s
+[evaluation/beach_06__met_437854/cma_landscape/seed2] improved J=-1.967444 candidates=80 43.13s
+[evaluation/beach_06__met_437854/cma_compensated/seed2] improved J=-1.998377 candidates=80 49.71s
+Saved 171 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_437854/cma_compensated/seed2 dA=+0.3389 dU=+0.0221
+[EVALUATED] evaluation/beach_06__met_437854/cma_landscape/seed2 dA=+0.2663 dU=+0.0267
+[EVALUATED] evaluation/beach_06__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 58/324] evaluation beach_06__met_436121 seed=0 budget=80
+[evaluation/beach_06__met_436121/risk/seed0] improved J=0.999326 candidates=80 5.12s
+[evaluation/beach_06__met_436121/cma_landscape/seed0] improved J=-2.035764 candidates=80 41.94s
+[evaluation/beach_06__met_436121/cma_compensated/seed0] improved J=-2.020149 candidates=80 49.17s
+Saved 174 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_436121/cma_compensated/seed0 dA=-0.0528 dU=-0.2494
+[EVALUATED] evaluation/beach_06__met_436121/cma_landscape/seed0 dA=+0.1078 dU=-0.0569
+[EVALUATED] evaluation/beach_06__met_436121/risk/seed0 dA=-0.1265 dU=-0.2059
+[BATCH 59/324] evaluation beach_06__met_436121 seed=1 budget=80
+[evaluation/beach_06__met_436121/risk/seed1] improved J=0.999326 candidates=80 5.11s
+[evaluation/beach_06__met_436121/cma_landscape/seed1] improved J=-2.020761 candidates=80 43.19s
+[evaluation/beach_06__met_436121/cma_compensated/seed1] improved J=-2.015899 candidates=80 49.31s
+Saved 177 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_436121/cma_compensated/seed1 dA=+0.0255 dU=-0.1108
+[EVALUATED] evaluation/beach_06__met_436121/cma_landscape/seed1 dA=+0.0292 dU=-0.1224
+[EVALUATED] evaluation/beach_06__met_436121/risk/seed1 dA=-0.1265 dU=-0.2059
+[BATCH 60/324] evaluation beach_06__met_436121 seed=2 budget=80
+[evaluation/beach_06__met_436121/risk/seed2] improved J=0.999326 candidates=80 4.92s
+[evaluation/beach_06__met_436121/cma_landscape/seed2] improved J=-2.013343 candidates=80 42.65s
+[evaluation/beach_06__met_436121/cma_compensated/seed2] improved J=-2.037364 candidates=80 49.93s
+Saved 180 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_06__met_436121/cma_compensated/seed2 dA=+0.0923 dU=-0.0884
+[EVALUATED] evaluation/beach_06__met_436121/cma_landscape/seed2 dA=-0.0335 dU=-0.1932
+[EVALUATED] evaluation/beach_06__met_436121/risk/seed2 dA=-0.1265 dU=-0.2059
+[BATCH 61/324] evaluation beach_07__met_436535 seed=0 budget=80
+[evaluation/beach_07__met_436535/risk/seed0] no_improvement J=0.999931 candidates=80 5.15s
+[evaluation/beach_07__met_436535/cma_landscape/seed0] improved J=-1.732876 candidates=80 31.03s
+[evaluation/beach_07__met_436535/cma_compensated/seed0] improved J=-1.702222 candidates=80 36.84s
+Saved 183 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_436535/cma_compensated/seed0 dA=-0.0037 dU=-0.4423
+[EVALUATED] evaluation/beach_07__met_436535/cma_landscape/seed0 dA=+0.1351 dU=-0.3440
+[EVALUATED] evaluation/beach_07__met_436535/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 62/324] evaluation beach_07__met_436535 seed=1 budget=80
+[evaluation/beach_07__met_436535/risk/seed1] no_improvement J=0.999931 candidates=80 5.11s
+[evaluation/beach_07__met_436535/cma_landscape/seed1] improved J=-1.744195 candidates=80 31.20s
+[evaluation/beach_07__met_436535/cma_compensated/seed1] improved J=-1.741502 candidates=80 37.29s
+Saved 186 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_436535/cma_compensated/seed1 dA=+0.0830 dU=-0.4589
+[EVALUATED] evaluation/beach_07__met_436535/cma_landscape/seed1 dA=+0.1143 dU=-0.4227
+[EVALUATED] evaluation/beach_07__met_436535/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 63/324] evaluation beach_07__met_436535 seed=2 budget=80
+[evaluation/beach_07__met_436535/risk/seed2] no_improvement J=0.999931 candidates=80 5.04s
+[evaluation/beach_07__met_436535/cma_landscape/seed2] improved J=-1.712955 candidates=80 30.47s
+[evaluation/beach_07__met_436535/cma_compensated/seed2] improved J=-1.753126 candidates=80 37.53s
+Saved 189 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_436535/cma_compensated/seed2 dA=+0.0697 dU=-0.5297
+[EVALUATED] evaluation/beach_07__met_436535/cma_landscape/seed2 dA=-0.0383 dU=-0.5414
+[EVALUATED] evaluation/beach_07__met_436535/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 64/324] evaluation beach_07__met_45434 seed=0 budget=80
+[evaluation/beach_07__met_45434/risk/seed0] improved J=0.983181 candidates=80 5.10s
+[evaluation/beach_07__met_45434/cma_landscape/seed0] improved J=-1.791972 candidates=80 30.85s
+[evaluation/beach_07__met_45434/cma_compensated/seed0] improved J=-1.786605 candidates=80 36.79s
+Saved 192 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_45434/cma_compensated/seed0 dA=+0.1670 dU=-0.6102
+[EVALUATED] evaluation/beach_07__met_45434/cma_landscape/seed0 dA=+0.3344 dU=-0.3646
+[EVALUATED] evaluation/beach_07__met_45434/risk/seed0 dA=+0.0605 dU=-0.0239
+[BATCH 65/324] evaluation beach_07__met_45434 seed=1 budget=80
+[evaluation/beach_07__met_45434/risk/seed1] improved J=0.983181 candidates=80 5.02s
+[evaluation/beach_07__met_45434/cma_landscape/seed1] improved J=-1.792695 candidates=80 31.14s
+[evaluation/beach_07__met_45434/cma_compensated/seed1] improved J=-1.818294 candidates=80 37.31s
+Saved 195 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_45434/cma_compensated/seed1 dA=+0.2753 dU=-0.5740
+[EVALUATED] evaluation/beach_07__met_45434/cma_landscape/seed1 dA=+0.3511 dU=-0.3509
+[EVALUATED] evaluation/beach_07__met_45434/risk/seed1 dA=+0.0605 dU=-0.0239
+[BATCH 66/324] evaluation beach_07__met_45434 seed=2 budget=80
+[evaluation/beach_07__met_45434/risk/seed2] improved J=0.983181 candidates=80 5.09s
+[evaluation/beach_07__met_45434/cma_landscape/seed2] improved J=-1.805896 candidates=80 30.98s
+[evaluation/beach_07__met_45434/cma_compensated/seed2] improved J=-1.783384 candidates=80 36.76s
+Saved 198 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_45434/cma_compensated/seed2 dA=+0.1911 dU=-0.5531
+[EVALUATED] evaluation/beach_07__met_45434/cma_landscape/seed2 dA=+0.3142 dU=-0.4608
+[EVALUATED] evaluation/beach_07__met_45434/risk/seed2 dA=+0.0605 dU=-0.0239
+[BATCH 67/324] evaluation beach_07__met_437854 seed=0 budget=80
+[evaluation/beach_07__met_437854/risk/seed0] no_improvement J=0.999921 candidates=80 5.10s
+[evaluation/beach_07__met_437854/cma_landscape/seed0] improved J=-1.907519 candidates=80 31.19s
+[evaluation/beach_07__met_437854/cma_compensated/seed0] improved J=-1.954749 candidates=80 36.91s
+Saved 201 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_437854/cma_compensated/seed0 dA=+0.4422 dU=+0.0759
+[EVALUATED] evaluation/beach_07__met_437854/cma_landscape/seed0 dA=+0.3015 dU=+0.0445
+[EVALUATED] evaluation/beach_07__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 68/324] evaluation beach_07__met_437854 seed=1 budget=80
+[evaluation/beach_07__met_437854/risk/seed1] no_improvement J=0.999921 candidates=80 5.16s
+[evaluation/beach_07__met_437854/cma_landscape/seed1] improved J=-1.940922 candidates=80 31.08s
+[evaluation/beach_07__met_437854/cma_compensated/seed1] improved J=-1.929379 candidates=80 36.20s
+Saved 204 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_437854/cma_compensated/seed1 dA=+0.4028 dU=+0.1169
+[EVALUATED] evaluation/beach_07__met_437854/cma_landscape/seed1 dA=+0.3985 dU=+0.0630
+[EVALUATED] evaluation/beach_07__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 69/324] evaluation beach_07__met_437854 seed=2 budget=80
+[evaluation/beach_07__met_437854/risk/seed2] no_improvement J=0.999921 candidates=80 5.16s
+[evaluation/beach_07__met_437854/cma_landscape/seed2] improved J=-1.938361 candidates=80 30.72s
+[evaluation/beach_07__met_437854/cma_compensated/seed2] improved J=-1.907766 candidates=80 36.23s
+Saved 207 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_437854/cma_compensated/seed2 dA=+0.4139 dU=+0.2150
+[EVALUATED] evaluation/beach_07__met_437854/cma_landscape/seed2 dA=+0.4371 dU=+0.1312
+[EVALUATED] evaluation/beach_07__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 70/324] evaluation beach_07__met_436121 seed=0 budget=80
+[evaluation/beach_07__met_436121/risk/seed0] no_improvement J=0.999928 candidates=80 5.10s
+[evaluation/beach_07__met_436121/cma_landscape/seed0] improved J=-1.839595 candidates=80 31.06s
+[evaluation/beach_07__met_436121/cma_compensated/seed0] improved J=-1.847148 candidates=80 37.25s
+Saved 210 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_436121/cma_compensated/seed0 dA=+0.3304 dU=-0.5073
+[EVALUATED] evaluation/beach_07__met_436121/cma_landscape/seed0 dA=+0.2926 dU=-0.5436
+[EVALUATED] evaluation/beach_07__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 71/324] evaluation beach_07__met_436121 seed=1 budget=80
+[evaluation/beach_07__met_436121/risk/seed1] no_improvement J=0.999928 candidates=80 5.02s
+[evaluation/beach_07__met_436121/cma_landscape/seed1] improved J=-1.840957 candidates=80 30.88s
+[evaluation/beach_07__met_436121/cma_compensated/seed1] improved J=-1.783945 candidates=80 37.60s
+Saved 213 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_436121/cma_compensated/seed1 dA=+0.1280 dU=-0.5794
+[EVALUATED] evaluation/beach_07__met_436121/cma_landscape/seed1 dA=+0.2599 dU=-0.5982
+[EVALUATED] evaluation/beach_07__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 72/324] evaluation beach_07__met_436121 seed=2 budget=80
+[evaluation/beach_07__met_436121/risk/seed2] no_improvement J=0.999928 candidates=80 5.10s
+[evaluation/beach_07__met_436121/cma_landscape/seed2] improved J=-1.865325 candidates=80 30.33s
+[evaluation/beach_07__met_436121/cma_compensated/seed2] improved J=-1.760879 candidates=80 36.57s
+Saved 216 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/beach_07__met_436121/cma_compensated/seed2 dA=+0.0804 dU=-0.5630
+[EVALUATED] evaluation/beach_07__met_436121/cma_landscape/seed2 dA=+0.3345 dU=-0.5748
+[EVALUATED] evaluation/beach_07__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 73/324] evaluation mountain_02__met_436535 seed=0 budget=80
+[evaluation/mountain_02__met_436535/risk/seed0] no_improvement J=0.999939 candidates=80 5.06s
+[evaluation/mountain_02__met_436535/cma_landscape/seed0] improved J=-1.727163 candidates=80 45.54s
+[evaluation/mountain_02__met_436535/cma_compensated/seed0] improved J=-1.749959 candidates=80 52.42s
+Saved 219 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_436535/cma_compensated/seed0 dA=+0.4150 dU=-0.9523
+[EVALUATED] evaluation/mountain_02__met_436535/cma_landscape/seed0 dA=+0.4093 dU=-0.8675
+[EVALUATED] evaluation/mountain_02__met_436535/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 74/324] evaluation mountain_02__met_436535 seed=1 budget=80
+[evaluation/mountain_02__met_436535/risk/seed1] no_improvement J=0.999939 candidates=80 4.98s
+[evaluation/mountain_02__met_436535/cma_landscape/seed1] improved J=-1.754534 candidates=80 44.55s
+[evaluation/mountain_02__met_436535/cma_compensated/seed1] improved J=-1.797865 candidates=80 51.88s
+Saved 222 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_436535/cma_compensated/seed1 dA=+0.4888 dU=-1.0271
+[EVALUATED] evaluation/mountain_02__met_436535/cma_landscape/seed1 dA=+0.4324 dU=-0.9403
+[EVALUATED] evaluation/mountain_02__met_436535/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 75/324] evaluation mountain_02__met_436535 seed=2 budget=80
+[evaluation/mountain_02__met_436535/risk/seed2] no_improvement J=0.999939 candidates=80 5.10s
+[evaluation/mountain_02__met_436535/cma_landscape/seed2] improved J=-1.687861 candidates=80 44.73s
+[evaluation/mountain_02__met_436535/cma_compensated/seed2] improved J=-1.805811 candidates=80 51.74s
+Saved 225 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_436535/cma_compensated/seed2 dA=+0.5435 dU=-0.9674
+[EVALUATED] evaluation/mountain_02__met_436535/cma_landscape/seed2 dA=+0.3600 dU=-0.7901
+[EVALUATED] evaluation/mountain_02__met_436535/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 76/324] evaluation mountain_02__met_45434 seed=0 budget=80
+[evaluation/mountain_02__met_45434/risk/seed0] improved J=0.997888 candidates=80 5.17s
+[evaluation/mountain_02__met_45434/cma_landscape/seed0] improved J=-1.753844 candidates=80 45.28s
+[evaluation/mountain_02__met_45434/cma_compensated/seed0] improved J=-1.806636 candidates=80 52.45s
+Saved 228 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_45434/cma_compensated/seed0 dA=+0.3467 dU=-0.8982
+[EVALUATED] evaluation/mountain_02__met_45434/cma_landscape/seed0 dA=+0.3152 dU=-0.7318
+[EVALUATED] evaluation/mountain_02__met_45434/risk/seed0 dA=+0.0872 dU=-0.0739
+[BATCH 77/324] evaluation mountain_02__met_45434 seed=1 budget=80
+[evaluation/mountain_02__met_45434/risk/seed1] improved J=0.997888 candidates=80 5.10s
+[evaluation/mountain_02__met_45434/cma_landscape/seed1] improved J=-1.756349 candidates=80 44.88s
+[evaluation/mountain_02__met_45434/cma_compensated/seed1] improved J=-1.764927 candidates=80 51.68s
+Saved 231 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_45434/cma_compensated/seed1 dA=+0.2670 dU=-0.8679
+[EVALUATED] evaluation/mountain_02__met_45434/cma_landscape/seed1 dA=+0.3519 dU=-0.6972
+[EVALUATED] evaluation/mountain_02__met_45434/risk/seed1 dA=+0.0872 dU=-0.0739
+[BATCH 78/324] evaluation mountain_02__met_45434 seed=2 budget=80
+[evaluation/mountain_02__met_45434/risk/seed2] improved J=0.997888 candidates=80 5.15s
+[evaluation/mountain_02__met_45434/cma_landscape/seed2] improved J=-1.746323 candidates=80 45.50s
+[evaluation/mountain_02__met_45434/cma_compensated/seed2] improved J=-1.807651 candidates=80 51.37s
+Saved 234 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_45434/cma_compensated/seed2 dA=+0.3390 dU=-0.9120
+[EVALUATED] evaluation/mountain_02__met_45434/cma_landscape/seed2 dA=+0.3395 dU=-0.6774
+[EVALUATED] evaluation/mountain_02__met_45434/risk/seed2 dA=+0.0872 dU=-0.0739
+[BATCH 79/324] evaluation mountain_02__met_437854 seed=0 budget=80
+[evaluation/mountain_02__met_437854/risk/seed0] no_improvement J=0.999932 candidates=80 5.07s
+[evaluation/mountain_02__met_437854/cma_landscape/seed0] improved J=-2.028151 candidates=80 45.13s
+[evaluation/mountain_02__met_437854/cma_compensated/seed0] improved J=-1.966286 candidates=80 51.70s
+Saved 237 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_437854/cma_compensated/seed0 dA=+0.3836 dU=-0.2447
+[EVALUATED] evaluation/mountain_02__met_437854/cma_landscape/seed0 dA=+0.5253 dU=-0.2507
+[EVALUATED] evaluation/mountain_02__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 80/324] evaluation mountain_02__met_437854 seed=1 budget=80
+[evaluation/mountain_02__met_437854/risk/seed1] no_improvement J=0.999932 candidates=80 5.14s
+[evaluation/mountain_02__met_437854/cma_landscape/seed1] improved J=-2.073327 candidates=80 45.42s
+[evaluation/mountain_02__met_437854/cma_compensated/seed1] improved J=-2.095465 candidates=80 51.99s
+Saved 240 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_437854/cma_compensated/seed1 dA=+0.6402 dU=-0.3490
+[EVALUATED] evaluation/mountain_02__met_437854/cma_landscape/seed1 dA=+0.6873 dU=-0.1829
+[EVALUATED] evaluation/mountain_02__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 81/324] evaluation mountain_02__met_437854 seed=2 budget=80
+[evaluation/mountain_02__met_437854/risk/seed2] no_improvement J=0.999932 candidates=80 5.13s
+[evaluation/mountain_02__met_437854/cma_landscape/seed2] improved J=-2.011765 candidates=80 45.01s
+[evaluation/mountain_02__met_437854/cma_compensated/seed2] improved J=-2.040807 candidates=80 51.57s
+Saved 243 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_437854/cma_compensated/seed2 dA=+0.5573 dU=-0.2497
+[EVALUATED] evaluation/mountain_02__met_437854/cma_landscape/seed2 dA=+0.4997 dU=-0.2345
+[EVALUATED] evaluation/mountain_02__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 82/324] evaluation mountain_02__met_436121 seed=0 budget=80
+[evaluation/mountain_02__met_436121/risk/seed0] no_improvement J=0.999935 candidates=80 5.06s
+[evaluation/mountain_02__met_436121/cma_landscape/seed0] improved J=-1.827360 candidates=80 45.59s
+[evaluation/mountain_02__met_436121/cma_compensated/seed0] improved J=-1.822067 candidates=80 52.05s
+Saved 246 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_436121/cma_compensated/seed0 dA=+0.2921 dU=-0.4782
+[EVALUATED] evaluation/mountain_02__met_436121/cma_landscape/seed0 dA=+0.3224 dU=-0.4471
+[EVALUATED] evaluation/mountain_02__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 83/324] evaluation mountain_02__met_436121 seed=1 budget=80
+[evaluation/mountain_02__met_436121/risk/seed1] no_improvement J=0.999935 candidates=80 4.97s
+[evaluation/mountain_02__met_436121/cma_landscape/seed1] improved J=-1.809498 candidates=80 44.75s
+[evaluation/mountain_02__met_436121/cma_compensated/seed1] improved J=-1.862015 candidates=80 52.28s
+Saved 249 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_436121/cma_compensated/seed1 dA=+0.4521 dU=-0.3766
+[EVALUATED] evaluation/mountain_02__met_436121/cma_landscape/seed1 dA=+0.3206 dU=-0.3765
+[EVALUATED] evaluation/mountain_02__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 84/324] evaluation mountain_02__met_436121 seed=2 budget=80
+[evaluation/mountain_02__met_436121/risk/seed2] no_improvement J=0.999935 candidates=80 5.14s
+[evaluation/mountain_02__met_436121/cma_landscape/seed2] improved J=-1.785990 candidates=80 45.07s
+[evaluation/mountain_02__met_436121/cma_compensated/seed2] improved J=-1.853058 candidates=80 51.63s
+Saved 252 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_02__met_436121/cma_compensated/seed2 dA=+0.3325 dU=-0.5317
+[EVALUATED] evaluation/mountain_02__met_436121/cma_landscape/seed2 dA=+0.3482 dU=-0.2329
+[EVALUATED] evaluation/mountain_02__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 85/324] evaluation mountain_03__met_436535 seed=0 budget=80
+[evaluation/mountain_03__met_436535/risk/seed0] improved J=0.993848 candidates=80 5.12s
+[evaluation/mountain_03__met_436535/cma_landscape/seed0] improved J=-2.055641 candidates=80 45.92s
+[evaluation/mountain_03__met_436535/cma_compensated/seed0] improved J=-2.077286 candidates=80 52.87s
+Saved 255 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_436535/cma_compensated/seed0 dA=+0.0381 dU=-0.6880
+[EVALUATED] evaluation/mountain_03__met_436535/cma_landscape/seed0 dA=+0.0548 dU=-0.5717
+[EVALUATED] evaluation/mountain_03__met_436535/risk/seed0 dA=+0.0059 dU=-0.4751
+[BATCH 86/324] evaluation mountain_03__met_436535 seed=1 budget=80
+[evaluation/mountain_03__met_436535/risk/seed1] improved J=0.993848 candidates=80 5.04s
+[evaluation/mountain_03__met_436535/cma_landscape/seed1] improved J=-2.069932 candidates=80 45.79s
+[evaluation/mountain_03__met_436535/cma_compensated/seed1] improved J=-2.071407 candidates=80 53.11s
+Saved 258 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_436535/cma_compensated/seed1 dA=+0.0570 dU=-0.6007
+[EVALUATED] evaluation/mountain_03__met_436535/cma_landscape/seed1 dA=+0.0704 dU=-0.5968
+[EVALUATED] evaluation/mountain_03__met_436535/risk/seed1 dA=+0.0059 dU=-0.4751
+[BATCH 87/324] evaluation mountain_03__met_436535 seed=2 budget=80
+[evaluation/mountain_03__met_436535/risk/seed2] improved J=0.993848 candidates=80 5.04s
+[evaluation/mountain_03__met_436535/cma_landscape/seed2] improved J=-2.080877 candidates=80 45.71s
+[evaluation/mountain_03__met_436535/cma_compensated/seed2] improved J=-2.088202 candidates=80 52.48s
+Saved 261 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_436535/cma_compensated/seed2 dA=+0.0320 dU=-0.7219
+[EVALUATED] evaluation/mountain_03__met_436535/cma_landscape/seed2 dA=+0.1266 dU=-0.5562
+[EVALUATED] evaluation/mountain_03__met_436535/risk/seed2 dA=+0.0059 dU=-0.4751
+[BATCH 88/324] evaluation mountain_03__met_45434 seed=0 budget=80
+[evaluation/mountain_03__met_45434/risk/seed0] improved J=0.985494 candidates=80 5.11s
+[evaluation/mountain_03__met_45434/cma_landscape/seed0] improved J=-1.699701 candidates=80 47.10s
+[evaluation/mountain_03__met_45434/cma_compensated/seed0] improved J=-1.676228 candidates=80 53.61s
+Saved 264 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_45434/cma_compensated/seed0 dA=+0.3278 dU=-0.2110
+[EVALUATED] evaluation/mountain_03__met_45434/cma_landscape/seed0 dA=+0.3700 dU=-0.2342
+[EVALUATED] evaluation/mountain_03__met_45434/risk/seed0 dA=+0.1105 dU=-0.0455
+[BATCH 89/324] evaluation mountain_03__met_45434 seed=1 budget=80
+[evaluation/mountain_03__met_45434/risk/seed1] improved J=0.985494 candidates=80 5.06s
+[evaluation/mountain_03__met_45434/cma_landscape/seed1] improved J=-1.747036 candidates=80 45.94s
+[evaluation/mountain_03__met_45434/cma_compensated/seed1] improved J=-1.693433 candidates=80 52.22s
+Saved 267 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_45434/cma_compensated/seed1 dA=+0.3575 dU=-0.2620
+[EVALUATED] evaluation/mountain_03__met_45434/cma_landscape/seed1 dA=+0.4778 dU=-0.2792
+[EVALUATED] evaluation/mountain_03__met_45434/risk/seed1 dA=+0.1105 dU=-0.0455
+[BATCH 90/324] evaluation mountain_03__met_45434 seed=2 budget=80
+[evaluation/mountain_03__met_45434/risk/seed2] improved J=0.985494 candidates=80 5.03s
+[evaluation/mountain_03__met_45434/cma_landscape/seed2] improved J=-1.752795 candidates=80 45.62s
+[evaluation/mountain_03__met_45434/cma_compensated/seed2] improved J=-1.658260 candidates=80 52.02s
+Saved 270 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_45434/cma_compensated/seed2 dA=+0.3671 dU=-0.0552
+[EVALUATED] evaluation/mountain_03__met_45434/cma_landscape/seed2 dA=+0.5072 dU=-0.2260
+[EVALUATED] evaluation/mountain_03__met_45434/risk/seed2 dA=+0.1105 dU=-0.0455
+[BATCH 91/324] evaluation mountain_03__met_437854 seed=0 budget=80
+[evaluation/mountain_03__met_437854/risk/seed0] no_improvement J=0.999862 candidates=80 5.07s
+[evaluation/mountain_03__met_437854/cma_landscape/seed0] improved J=-2.117126 candidates=80 45.58s
+[evaluation/mountain_03__met_437854/cma_compensated/seed0] improved J=-2.115424 candidates=80 53.33s
+Saved 273 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_437854/cma_compensated/seed0 dA=+0.3155 dU=+0.0347
+[EVALUATED] evaluation/mountain_03__met_437854/cma_landscape/seed0 dA=+0.3419 dU=+0.0649
+[EVALUATED] evaluation/mountain_03__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 92/324] evaluation mountain_03__met_437854 seed=1 budget=80
+[evaluation/mountain_03__met_437854/risk/seed1] no_improvement J=0.999862 candidates=80 5.11s
+[evaluation/mountain_03__met_437854/cma_landscape/seed1] improved J=-2.116661 candidates=80 46.14s
+[evaluation/mountain_03__met_437854/cma_compensated/seed1] improved J=-2.130693 candidates=80 52.51s
+Saved 276 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_437854/cma_compensated/seed1 dA=+0.3388 dU=+0.0136
+[EVALUATED] evaluation/mountain_03__met_437854/cma_landscape/seed1 dA=+0.3348 dU=+0.0632
+[EVALUATED] evaluation/mountain_03__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 93/324] evaluation mountain_03__met_437854 seed=2 budget=80
+[evaluation/mountain_03__met_437854/risk/seed2] no_improvement J=0.999862 candidates=80 5.04s
+[evaluation/mountain_03__met_437854/cma_landscape/seed2] improved J=-2.120724 candidates=80 46.00s
+[evaluation/mountain_03__met_437854/cma_compensated/seed2] improved J=-2.149550 candidates=80 51.99s
+Saved 279 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_437854/cma_compensated/seed2 dA=+0.4058 dU=+0.0413
+[EVALUATED] evaluation/mountain_03__met_437854/cma_landscape/seed2 dA=+0.3517 dU=+0.0696
+[EVALUATED] evaluation/mountain_03__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 94/324] evaluation mountain_03__met_436121 seed=0 budget=80
+[evaluation/mountain_03__met_436121/risk/seed0] no_improvement J=0.999878 candidates=80 5.10s
+[evaluation/mountain_03__met_436121/cma_landscape/seed0] improved J=-2.113129 candidates=80 46.06s
+[evaluation/mountain_03__met_436121/cma_compensated/seed0] improved J=-2.119585 candidates=80 52.79s
+Saved 282 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_436121/cma_compensated/seed0 dA=+0.1573 dU=-0.6246
+[EVALUATED] evaluation/mountain_03__met_436121/cma_landscape/seed0 dA=+0.2056 dU=-0.5177
+[EVALUATED] evaluation/mountain_03__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 95/324] evaluation mountain_03__met_436121 seed=1 budget=80
+[evaluation/mountain_03__met_436121/risk/seed1] no_improvement J=0.999878 candidates=80 4.93s
+[evaluation/mountain_03__met_436121/cma_landscape/seed1] improved J=-2.089572 candidates=80 46.00s
+[evaluation/mountain_03__met_436121/cma_compensated/seed1] improved J=-2.109783 candidates=80 52.61s
+Saved 285 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_436121/cma_compensated/seed1 dA=+0.2230 dU=-0.4919
+[EVALUATED] evaluation/mountain_03__met_436121/cma_landscape/seed1 dA=+0.1214 dU=-0.5575
+[EVALUATED] evaluation/mountain_03__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 96/324] evaluation mountain_03__met_436121 seed=2 budget=80
+[evaluation/mountain_03__met_436121/risk/seed2] no_improvement J=0.999878 candidates=80 5.00s
+[evaluation/mountain_03__met_436121/cma_landscape/seed2] improved J=-2.134815 candidates=80 46.08s
+[evaluation/mountain_03__met_436121/cma_compensated/seed2] improved J=-2.122709 candidates=80 52.83s
+Saved 288 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_03__met_436121/cma_compensated/seed2 dA=+0.2033 dU=-0.5631
+[EVALUATED] evaluation/mountain_03__met_436121/cma_landscape/seed2 dA=+0.2192 dU=-0.5838
+[EVALUATED] evaluation/mountain_03__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 97/324] evaluation mountain_04__met_436535 seed=0 budget=80
+[evaluation/mountain_04__met_436535/risk/seed0] no_improvement J=0.999940 candidates=80 5.10s
+[evaluation/mountain_04__met_436535/cma_landscape/seed0] improved J=-1.969216 candidates=80 36.50s
+[evaluation/mountain_04__met_436535/cma_compensated/seed0] improved J=-1.931464 candidates=80 42.20s
+Saved 291 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_436535/cma_compensated/seed0 dA=+0.0420 dU=-0.6218
+[EVALUATED] evaluation/mountain_04__met_436535/cma_landscape/seed0 dA=+0.1593 dU=-0.5924
+[EVALUATED] evaluation/mountain_04__met_436535/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 98/324] evaluation mountain_04__met_436535 seed=1 budget=80
+[evaluation/mountain_04__met_436535/risk/seed1] no_improvement J=0.999940 candidates=80 5.04s
+[evaluation/mountain_04__met_436535/cma_landscape/seed1] improved J=-1.945813 candidates=80 36.45s
+[evaluation/mountain_04__met_436535/cma_compensated/seed1] improved J=-1.989448 candidates=80 42.56s
+Saved 294 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_436535/cma_compensated/seed1 dA=+0.1209 dU=-0.7293
+[EVALUATED] evaluation/mountain_04__met_436535/cma_landscape/seed1 dA=+0.0620 dU=-0.6515
+[EVALUATED] evaluation/mountain_04__met_436535/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 99/324] evaluation mountain_04__met_436535 seed=2 budget=80
+[evaluation/mountain_04__met_436535/risk/seed2] no_improvement J=0.999940 candidates=80 5.18s
+[evaluation/mountain_04__met_436535/cma_landscape/seed2] improved J=-1.954415 candidates=80 36.18s
+[evaluation/mountain_04__met_436535/cma_compensated/seed2] improved J=-1.989916 candidates=80 41.57s
+Saved 297 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_436535/cma_compensated/seed2 dA=+0.1745 dU=-0.6481
+[EVALUATED] evaluation/mountain_04__met_436535/cma_landscape/seed2 dA=+0.0823 dU=-0.6516
+[EVALUATED] evaluation/mountain_04__met_436535/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 100/324] evaluation mountain_04__met_45434 seed=0 budget=80
+[evaluation/mountain_04__met_45434/risk/seed0] improved J=0.993002 candidates=80 5.18s
+[evaluation/mountain_04__met_45434/cma_landscape/seed0] improved J=-1.888369 candidates=80 36.15s
+[evaluation/mountain_04__met_45434/cma_compensated/seed0] improved J=-1.922045 candidates=80 41.78s
+Saved 300 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_45434/cma_compensated/seed0 dA=+0.2202 dU=-0.4275
+[EVALUATED] evaluation/mountain_04__met_45434/cma_landscape/seed0 dA=+0.2143 dU=-0.2963
+[EVALUATED] evaluation/mountain_04__met_45434/risk/seed0 dA=+0.0496 dU=-0.0001
+[BATCH 101/324] evaluation mountain_04__met_45434 seed=1 budget=80
+[evaluation/mountain_04__met_45434/risk/seed1] improved J=0.993002 candidates=80 5.19s
+[evaluation/mountain_04__met_45434/cma_landscape/seed1] improved J=-1.908684 candidates=80 37.24s
+[evaluation/mountain_04__met_45434/cma_compensated/seed1] improved J=-1.913467 candidates=80 44.64s
+Saved 303 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_45434/cma_compensated/seed1 dA=+0.1788 dU=-0.4404
+[EVALUATED] evaluation/mountain_04__met_45434/cma_landscape/seed1 dA=+0.2117 dU=-0.3704
+[EVALUATED] evaluation/mountain_04__met_45434/risk/seed1 dA=+0.0496 dU=-0.0001
+[BATCH 102/324] evaluation mountain_04__met_45434 seed=2 budget=80
+[evaluation/mountain_04__met_45434/risk/seed2] improved J=0.993002 candidates=80 5.24s
+[evaluation/mountain_04__met_45434/cma_landscape/seed2] improved J=-1.900783 candidates=80 37.05s
+[evaluation/mountain_04__met_45434/cma_compensated/seed2] improved J=-1.958076 candidates=80 43.78s
+Saved 306 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_45434/cma_compensated/seed2 dA=+0.2513 dU=-0.5053
+[EVALUATED] evaluation/mountain_04__met_45434/cma_landscape/seed2 dA=+0.2151 dU=-0.3320
+[EVALUATED] evaluation/mountain_04__met_45434/risk/seed2 dA=+0.0496 dU=-0.0001
+[BATCH 103/324] evaluation mountain_04__met_437854 seed=0 budget=80
+[evaluation/mountain_04__met_437854/risk/seed0] no_improvement J=0.999933 candidates=80 5.20s
+[evaluation/mountain_04__met_437854/cma_landscape/seed0] improved J=-2.088909 candidates=80 36.36s
+[evaluation/mountain_04__met_437854/cma_compensated/seed0] improved J=-2.100180 candidates=80 43.91s
+Saved 309 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_437854/cma_compensated/seed0 dA=+0.3336 dU=-0.0042
+[EVALUATED] evaluation/mountain_04__met_437854/cma_landscape/seed0 dA=+0.3120 dU=+0.0060
+[EVALUATED] evaluation/mountain_04__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 104/324] evaluation mountain_04__met_437854 seed=1 budget=80
+[evaluation/mountain_04__met_437854/risk/seed1] no_improvement J=0.999933 candidates=80 5.28s
+[evaluation/mountain_04__met_437854/cma_landscape/seed1] improved J=-2.093276 candidates=80 35.99s
+[evaluation/mountain_04__met_437854/cma_compensated/seed1] improved J=-2.098527 candidates=80 41.91s
+Saved 312 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_437854/cma_compensated/seed1 dA=+0.3330 dU=+0.0012
+[EVALUATED] evaluation/mountain_04__met_437854/cma_landscape/seed1 dA=+0.3279 dU=+0.0044
+[EVALUATED] evaluation/mountain_04__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 105/324] evaluation mountain_04__met_437854 seed=2 budget=80
+[evaluation/mountain_04__met_437854/risk/seed2] no_improvement J=0.999933 candidates=80 5.19s
+[evaluation/mountain_04__met_437854/cma_landscape/seed2] improved J=-2.084285 candidates=80 36.51s
+[evaluation/mountain_04__met_437854/cma_compensated/seed2] improved J=-2.096636 candidates=80 42.59s
+Saved 315 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_437854/cma_compensated/seed2 dA=+0.3225 dU=-0.0041
+[EVALUATED] evaluation/mountain_04__met_437854/cma_landscape/seed2 dA=+0.3032 dU=+0.0089
+[EVALUATED] evaluation/mountain_04__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 106/324] evaluation mountain_04__met_436121 seed=0 budget=80
+[evaluation/mountain_04__met_436121/risk/seed0] no_improvement J=0.999938 candidates=80 5.10s
+[evaluation/mountain_04__met_436121/cma_landscape/seed0] improved J=-2.080352 candidates=80 36.24s
+[evaluation/mountain_04__met_436121/cma_compensated/seed0] improved J=-2.100880 candidates=80 42.53s
+Saved 318 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_436121/cma_compensated/seed0 dA=+0.1379 dU=-1.0958
+[EVALUATED] evaluation/mountain_04__met_436121/cma_landscape/seed0 dA=+0.1072 dU=-1.0620
+[EVALUATED] evaluation/mountain_04__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 107/324] evaluation mountain_04__met_436121 seed=1 budget=80
+[evaluation/mountain_04__met_436121/risk/seed1] no_improvement J=0.999938 candidates=80 5.02s
+[evaluation/mountain_04__met_436121/cma_landscape/seed1] improved J=-2.100842 candidates=80 36.61s
+[evaluation/mountain_04__met_436121/cma_compensated/seed1] improved J=-2.105584 candidates=80 42.77s
+Saved 321 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_436121/cma_compensated/seed1 dA=+0.0934 dU=-1.1837
+[EVALUATED] evaluation/mountain_04__met_436121/cma_landscape/seed1 dA=+0.1438 dU=-1.0866
+[EVALUATED] evaluation/mountain_04__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 108/324] evaluation mountain_04__met_436121 seed=2 budget=80
+[evaluation/mountain_04__met_436121/risk/seed2] no_improvement J=0.999938 candidates=80 5.14s
+[evaluation/mountain_04__met_436121/cma_landscape/seed2] improved J=-2.097243 candidates=80 36.37s
+[evaluation/mountain_04__met_436121/cma_compensated/seed2] improved J=-2.131589 candidates=80 42.04s
+Saved 324 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_04__met_436121/cma_compensated/seed2 dA=+0.1550 dU=-1.1899
+[EVALUATED] evaluation/mountain_04__met_436121/cma_landscape/seed2 dA=+0.1415 dU=-1.0709
+[EVALUATED] evaluation/mountain_04__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 109/324] evaluation mountain_05__met_436535 seed=0 budget=80
+[evaluation/mountain_05__met_436535/risk/seed0] improved J=0.994501 candidates=80 5.03s
+[evaluation/mountain_05__met_436535/cma_landscape/seed0] improved J=-1.893135 candidates=80 41.00s
+[evaluation/mountain_05__met_436535/cma_compensated/seed0] improved J=-1.900061 candidates=80 46.64s
+Saved 327 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_436535/cma_compensated/seed0 dA=+0.1288 dU=-0.9273
+[EVALUATED] evaluation/mountain_05__met_436535/cma_landscape/seed0 dA=+0.2473 dU=-0.7010
+[EVALUATED] evaluation/mountain_05__met_436535/risk/seed0 dA=+0.0118 dU=-0.0104
+[BATCH 110/324] evaluation mountain_05__met_436535 seed=1 budget=80
+[evaluation/mountain_05__met_436535/risk/seed1] improved J=0.994501 candidates=80 5.10s
+[evaluation/mountain_05__met_436535/cma_landscape/seed1] improved J=-1.848341 candidates=80 41.43s
+[evaluation/mountain_05__met_436535/cma_compensated/seed1] improved J=-1.865734 candidates=80 47.66s
+Saved 330 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_436535/cma_compensated/seed1 dA=+0.0323 dU=-0.9456
+[EVALUATED] evaluation/mountain_05__met_436535/cma_landscape/seed1 dA=+0.1205 dU=-0.7328
+[EVALUATED] evaluation/mountain_05__met_436535/risk/seed1 dA=+0.0118 dU=-0.0104
+[BATCH 111/324] evaluation mountain_05__met_436535 seed=2 budget=80
+[evaluation/mountain_05__met_436535/risk/seed2] improved J=0.994501 candidates=80 5.12s
+[evaluation/mountain_05__met_436535/cma_landscape/seed2] improved J=-1.862816 candidates=80 40.90s
+[evaluation/mountain_05__met_436535/cma_compensated/seed2] improved J=-1.863663 candidates=80 46.78s
+Saved 333 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_436535/cma_compensated/seed2 dA=+0.0683 dU=-0.8711
+[EVALUATED] evaluation/mountain_05__met_436535/cma_landscape/seed2 dA=+0.0593 dU=-0.8813
+[EVALUATED] evaluation/mountain_05__met_436535/risk/seed2 dA=+0.0118 dU=-0.0104
+[BATCH 112/324] evaluation mountain_05__met_45434 seed=0 budget=80
+[evaluation/mountain_05__met_45434/risk/seed0] improved J=0.973871 candidates=80 5.16s
+[evaluation/mountain_05__met_45434/cma_landscape/seed0] improved J=-1.806206 candidates=80 40.90s
+[evaluation/mountain_05__met_45434/cma_compensated/seed0] improved J=-1.741576 candidates=80 46.74s
+Saved 336 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_45434/cma_compensated/seed0 dA=+0.0214 dU=-0.7322
+[EVALUATED] evaluation/mountain_05__met_45434/cma_landscape/seed0 dA=+0.2040 dU=-0.6848
+[EVALUATED] evaluation/mountain_05__met_45434/risk/seed0 dA=+0.0085 dU=-0.0313
+[BATCH 113/324] evaluation mountain_05__met_45434 seed=1 budget=80
+[evaluation/mountain_05__met_45434/risk/seed1] improved J=0.973871 candidates=80 5.13s
+[evaluation/mountain_05__met_45434/cma_landscape/seed1] improved J=-1.811025 candidates=80 40.87s
+[evaluation/mountain_05__met_45434/cma_compensated/seed1] improved J=-1.770924 candidates=80 47.37s
+Saved 339 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_45434/cma_compensated/seed1 dA=+0.1060 dU=-0.6981
+[EVALUATED] evaluation/mountain_05__met_45434/cma_landscape/seed1 dA=+0.1653 dU=-0.7552
+[EVALUATED] evaluation/mountain_05__met_45434/risk/seed1 dA=+0.0085 dU=-0.0313
+[BATCH 114/324] evaluation mountain_05__met_45434 seed=2 budget=80
+[evaluation/mountain_05__met_45434/risk/seed2] improved J=0.973871 candidates=80 5.05s
+[evaluation/mountain_05__met_45434/cma_landscape/seed2] improved J=-1.791558 candidates=80 40.96s
+[evaluation/mountain_05__met_45434/cma_compensated/seed2] improved J=-1.752193 candidates=80 46.64s
+Saved 342 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_45434/cma_compensated/seed2 dA=+0.0650 dU=-0.6640
+[EVALUATED] evaluation/mountain_05__met_45434/cma_landscape/seed2 dA=+0.2558 dU=-0.5330
+[EVALUATED] evaluation/mountain_05__met_45434/risk/seed2 dA=+0.0085 dU=-0.0313
+[BATCH 115/324] evaluation mountain_05__met_437854 seed=0 budget=80
+[evaluation/mountain_05__met_437854/risk/seed0] no_improvement J=0.999874 candidates=80 5.12s
+[evaluation/mountain_05__met_437854/cma_landscape/seed0] improved J=-2.006753 candidates=80 40.73s
+[evaluation/mountain_05__met_437854/cma_compensated/seed0] improved J=-1.986299 candidates=80 47.03s
+Saved 345 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_437854/cma_compensated/seed0 dA=+0.2272 dU=-0.0649
+[EVALUATED] evaluation/mountain_05__met_437854/cma_landscape/seed0 dA=+0.3463 dU=+0.0235
+[EVALUATED] evaluation/mountain_05__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 116/324] evaluation mountain_05__met_437854 seed=1 budget=80
+[evaluation/mountain_05__met_437854/risk/seed1] no_improvement J=0.999874 candidates=80 5.06s
+[evaluation/mountain_05__met_437854/cma_landscape/seed1] improved J=-2.030664 candidates=80 40.64s
+[evaluation/mountain_05__met_437854/cma_compensated/seed1] improved J=-2.027600 candidates=80 46.80s
+Saved 348 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_437854/cma_compensated/seed1 dA=+0.3879 dU=+0.0287
+[EVALUATED] evaluation/mountain_05__met_437854/cma_landscape/seed1 dA=+0.3502 dU=-0.0585
+[EVALUATED] evaluation/mountain_05__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 117/324] evaluation mountain_05__met_437854 seed=2 budget=80
+[evaluation/mountain_05__met_437854/risk/seed2] no_improvement J=0.999874 candidates=80 5.02s
+[evaluation/mountain_05__met_437854/cma_landscape/seed2] improved J=-1.983159 candidates=80 40.78s
+[evaluation/mountain_05__met_437854/cma_compensated/seed2] improved J=-2.018951 candidates=80 46.91s
+Saved 351 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_437854/cma_compensated/seed2 dA=+0.3424 dU=-0.0181
+[EVALUATED] evaluation/mountain_05__met_437854/cma_landscape/seed2 dA=+0.2578 dU=-0.0047
+[EVALUATED] evaluation/mountain_05__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 118/324] evaluation mountain_05__met_436121 seed=0 budget=80
+[evaluation/mountain_05__met_436121/risk/seed0] improved J=0.998720 candidates=80 5.07s
+[evaluation/mountain_05__met_436121/cma_landscape/seed0] improved J=-1.950784 candidates=80 41.02s
+[evaluation/mountain_05__met_436121/cma_compensated/seed0] improved J=-2.008052 candidates=80 46.68s
+Saved 354 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_436121/cma_compensated/seed0 dA=+0.3008 dU=-1.1057
+[EVALUATED] evaluation/mountain_05__met_436121/cma_landscape/seed0 dA=+0.1417 dU=-1.1236
+[EVALUATED] evaluation/mountain_05__met_436121/risk/seed0 dA=-0.0674 dU=-0.0679
+[BATCH 119/324] evaluation mountain_05__met_436121 seed=1 budget=80
+[evaluation/mountain_05__met_436121/risk/seed1] improved J=0.998720 candidates=80 4.97s
+[evaluation/mountain_05__met_436121/cma_landscape/seed1] improved J=-1.993282 candidates=80 40.52s
+[evaluation/mountain_05__met_436121/cma_compensated/seed1] improved J=-2.004158 candidates=80 47.40s
+Saved 357 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_436121/cma_compensated/seed1 dA=+0.2769 dU=-1.1142
+[EVALUATED] evaluation/mountain_05__met_436121/cma_landscape/seed1 dA=+0.3087 dU=-1.0322
+[EVALUATED] evaluation/mountain_05__met_436121/risk/seed1 dA=-0.0674 dU=-0.0679
+[BATCH 120/324] evaluation mountain_05__met_436121 seed=2 budget=80
+[evaluation/mountain_05__met_436121/risk/seed2] improved J=0.998720 candidates=80 5.08s
+[evaluation/mountain_05__met_436121/cma_landscape/seed2] improved J=-1.994447 candidates=80 40.91s
+[evaluation/mountain_05__met_436121/cma_compensated/seed2] improved J=-2.001075 candidates=80 46.47s
+Saved 360 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_05__met_436121/cma_compensated/seed2 dA=+0.3481 dU=-0.9848
+[EVALUATED] evaluation/mountain_05__met_436121/cma_landscape/seed2 dA=+0.3303 dU=-0.9931
+[EVALUATED] evaluation/mountain_05__met_436121/risk/seed2 dA=-0.0674 dU=-0.0679
+[BATCH 121/324] evaluation mountain_06__met_436535 seed=0 budget=80
+[evaluation/mountain_06__met_436535/risk/seed0] no_improvement J=0.999938 candidates=80 5.12s
+[evaluation/mountain_06__met_436535/cma_landscape/seed0] improved J=-2.115172 candidates=80 40.28s
+[evaluation/mountain_06__met_436535/cma_compensated/seed0] improved J=-2.161079 candidates=80 46.85s
+Saved 363 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_436535/cma_compensated/seed0 dA=+0.2584 dU=-0.8399
+[EVALUATED] evaluation/mountain_06__met_436535/cma_landscape/seed0 dA=+0.3466 dU=-0.5091
+[EVALUATED] evaluation/mountain_06__met_436535/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 122/324] evaluation mountain_06__met_436535 seed=1 budget=80
+[evaluation/mountain_06__met_436535/risk/seed1] no_improvement J=0.999938 candidates=80 4.97s
+[evaluation/mountain_06__met_436535/cma_landscape/seed1] improved J=-2.096003 candidates=80 38.83s
+[evaluation/mountain_06__met_436535/cma_compensated/seed1] improved J=-2.118934 candidates=80 46.08s
+Saved 366 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_436535/cma_compensated/seed1 dA=+0.2637 dU=-0.6601
+[EVALUATED] evaluation/mountain_06__met_436535/cma_landscape/seed1 dA=+0.2219 dU=-0.6363
+[EVALUATED] evaluation/mountain_06__met_436535/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 123/324] evaluation mountain_06__met_436535 seed=2 budget=80
+[evaluation/mountain_06__met_436535/risk/seed2] no_improvement J=0.999938 candidates=80 5.20s
+[evaluation/mountain_06__met_436535/cma_landscape/seed2] improved J=-2.150287 candidates=80 40.26s
+[evaluation/mountain_06__met_436535/cma_compensated/seed2] improved J=-2.175020 candidates=80 46.32s
+Saved 369 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_436535/cma_compensated/seed2 dA=+0.3377 dU=-0.7674
+[EVALUATED] evaluation/mountain_06__met_436535/cma_landscape/seed2 dA=+0.3203 dU=-0.6977
+[EVALUATED] evaluation/mountain_06__met_436535/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 124/324] evaluation mountain_06__met_45434 seed=0 budget=80
+[evaluation/mountain_06__met_45434/risk/seed0] improved J=0.994968 candidates=80 5.12s
+[evaluation/mountain_06__met_45434/cma_landscape/seed0] improved J=-2.045895 candidates=80 40.26s
+[evaluation/mountain_06__met_45434/cma_compensated/seed0] improved J=-2.111651 candidates=80 45.97s
+Saved 372 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_45434/cma_compensated/seed0 dA=+0.6723 dU=-1.0284
+[EVALUATED] evaluation/mountain_06__met_45434/cma_landscape/seed0 dA=+0.5755 dU=-0.9412
+[EVALUATED] evaluation/mountain_06__met_45434/risk/seed0 dA=+0.0055 dU=-0.2593
+[BATCH 125/324] evaluation mountain_06__met_45434 seed=1 budget=80
+[evaluation/mountain_06__met_45434/risk/seed1] improved J=0.994968 candidates=80 5.08s
+[evaluation/mountain_06__met_45434/cma_landscape/seed1] improved J=-2.050710 candidates=80 39.43s
+[evaluation/mountain_06__met_45434/cma_compensated/seed1] improved J=-2.070680 candidates=80 45.96s
+Saved 375 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_45434/cma_compensated/seed1 dA=+0.4543 dU=-1.2134
+[EVALUATED] evaluation/mountain_06__met_45434/cma_landscape/seed1 dA=+0.5630 dU=-0.9602
+[EVALUATED] evaluation/mountain_06__met_45434/risk/seed1 dA=+0.0055 dU=-0.2593
+[BATCH 126/324] evaluation mountain_06__met_45434 seed=2 budget=80
+[evaluation/mountain_06__met_45434/risk/seed2] improved J=0.994968 candidates=80 5.13s
+[evaluation/mountain_06__met_45434/cma_landscape/seed2] improved J=-2.117763 candidates=80 39.44s
+[evaluation/mountain_06__met_45434/cma_compensated/seed2] improved J=-2.133693 candidates=80 46.23s
+Saved 378 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_45434/cma_compensated/seed2 dA=+0.7036 dU=-1.0704
+[EVALUATED] evaluation/mountain_06__met_45434/cma_landscape/seed2 dA=+0.7318 dU=-1.0004
+[EVALUATED] evaluation/mountain_06__met_45434/risk/seed2 dA=+0.0055 dU=-0.2593
+[BATCH 127/324] evaluation mountain_06__met_437854 seed=0 budget=80
+[evaluation/mountain_06__met_437854/risk/seed0] no_improvement J=0.999931 candidates=80 5.11s
+[evaluation/mountain_06__met_437854/cma_landscape/seed0] improved J=-2.278286 candidates=80 39.90s
+[evaluation/mountain_06__met_437854/cma_compensated/seed0] improved J=-2.270359 candidates=80 46.51s
+Saved 381 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_437854/cma_compensated/seed0 dA=+0.1644 dU=-0.1737
+[EVALUATED] evaluation/mountain_06__met_437854/cma_landscape/seed0 dA=+0.2111 dU=-0.1293
+[EVALUATED] evaluation/mountain_06__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 128/324] evaluation mountain_06__met_437854 seed=1 budget=80
+[evaluation/mountain_06__met_437854/risk/seed1] no_improvement J=0.999931 candidates=80 5.14s
+[evaluation/mountain_06__met_437854/cma_landscape/seed1] improved J=-2.290719 candidates=80 39.50s
+[evaluation/mountain_06__met_437854/cma_compensated/seed1] improved J=-2.314536 candidates=80 45.97s
+Saved 384 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_437854/cma_compensated/seed1 dA=+0.3132 dU=-0.1175
+[EVALUATED] evaluation/mountain_06__met_437854/cma_landscape/seed1 dA=+0.2410 dU=-0.1315
+[EVALUATED] evaluation/mountain_06__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 129/324] evaluation mountain_06__met_437854 seed=2 budget=80
+[evaluation/mountain_06__met_437854/risk/seed2] no_improvement J=0.999931 candidates=80 5.05s
+[evaluation/mountain_06__met_437854/cma_landscape/seed2] improved J=-2.295371 candidates=80 40.07s
+[evaluation/mountain_06__met_437854/cma_compensated/seed2] improved J=-2.242163 candidates=80 46.28s
+Saved 387 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_437854/cma_compensated/seed2 dA=+0.1432 dU=-0.0973
+[EVALUATED] evaluation/mountain_06__met_437854/cma_landscape/seed2 dA=+0.2611 dU=-0.1168
+[EVALUATED] evaluation/mountain_06__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 130/324] evaluation mountain_06__met_436121 seed=0 budget=80
+[evaluation/mountain_06__met_436121/risk/seed0] no_improvement J=0.999934 candidates=80 5.05s
+[evaluation/mountain_06__met_436121/cma_landscape/seed0] improved J=-2.271085 candidates=80 39.58s
+[evaluation/mountain_06__met_436121/cma_compensated/seed0] improved J=-2.273073 candidates=80 46.65s
+Saved 390 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_436121/cma_compensated/seed0 dA=+0.1096 dU=-0.0562
+[EVALUATED] evaluation/mountain_06__met_436121/cma_landscape/seed0 dA=+0.1537 dU=+0.0224
+[EVALUATED] evaluation/mountain_06__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 131/324] evaluation mountain_06__met_436121 seed=1 budget=80
+[evaluation/mountain_06__met_436121/risk/seed1] no_improvement J=0.999934 candidates=80 5.12s
+[evaluation/mountain_06__met_436121/cma_landscape/seed1] improved J=-2.283360 candidates=80 40.12s
+[evaluation/mountain_06__met_436121/cma_compensated/seed1] improved J=-2.271436 candidates=80 46.18s
+Saved 393 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_436121/cma_compensated/seed1 dA=+0.1321 dU=-0.0173
+[EVALUATED] evaluation/mountain_06__met_436121/cma_landscape/seed1 dA=+0.1770 dU=+0.0082
+[EVALUATED] evaluation/mountain_06__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 132/324] evaluation mountain_06__met_436121 seed=2 budget=80
+[evaluation/mountain_06__met_436121/risk/seed2] no_improvement J=0.999934 candidates=80 5.05s
+[evaluation/mountain_06__met_436121/cma_landscape/seed2] improved J=-2.286955 candidates=80 39.51s
+[evaluation/mountain_06__met_436121/cma_compensated/seed2] improved J=-2.276437 candidates=80 46.30s
+Saved 396 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_06__met_436121/cma_compensated/seed2 dA=+0.1501 dU=-0.0068
+[EVALUATED] evaluation/mountain_06__met_436121/cma_landscape/seed2 dA=+0.1667 dU=-0.0210
+[EVALUATED] evaluation/mountain_06__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 133/324] evaluation mountain_07__met_436535 seed=0 budget=80
+[evaluation/mountain_07__met_436535/risk/seed0] no_improvement J=0.999926 candidates=80 5.03s
+[evaluation/mountain_07__met_436535/cma_landscape/seed0] improved J=-1.898477 candidates=80 31.86s
+[evaluation/mountain_07__met_436535/cma_compensated/seed0] improved J=-1.862913 candidates=80 37.42s
+Saved 399 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_436535/cma_compensated/seed0 dA=+0.3096 dU=-2.0046
+[EVALUATED] evaluation/mountain_07__met_436535/cma_landscape/seed0 dA=+0.4770 dU=-1.8728
+[EVALUATED] evaluation/mountain_07__met_436535/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 134/324] evaluation mountain_07__met_436535 seed=1 budget=80
+[evaluation/mountain_07__met_436535/risk/seed1] no_improvement J=0.999926 candidates=80 5.20s
+[evaluation/mountain_07__met_436535/cma_landscape/seed1] improved J=-1.719467 candidates=80 32.10s
+[evaluation/mountain_07__met_436535/cma_compensated/seed1] improved J=-1.946059 candidates=80 38.00s
+Saved 402 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_436535/cma_compensated/seed1 dA=+0.4660 dU=-2.0857
+[EVALUATED] evaluation/mountain_07__met_436535/cma_landscape/seed1 dA=+0.2603 dU=-1.5039
+[EVALUATED] evaluation/mountain_07__met_436535/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 135/324] evaluation mountain_07__met_436535 seed=2 budget=80
+[evaluation/mountain_07__met_436535/risk/seed2] no_improvement J=0.999926 candidates=80 5.10s
+[evaluation/mountain_07__met_436535/cma_landscape/seed2] improved J=-1.953442 candidates=80 32.13s
+[evaluation/mountain_07__met_436535/cma_compensated/seed2] improved J=-1.891385 candidates=80 37.75s
+Saved 405 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_436535/cma_compensated/seed2 dA=+0.5043 dU=-1.8033
+[EVALUATED] evaluation/mountain_07__met_436535/cma_landscape/seed2 dA=+0.5238 dU=-2.0264
+[EVALUATED] evaluation/mountain_07__met_436535/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 136/324] evaluation mountain_07__met_45434 seed=0 budget=80
+[evaluation/mountain_07__met_45434/risk/seed0] improved J=0.994173 candidates=80 5.05s
+[evaluation/mountain_07__met_45434/cma_landscape/seed0] improved J=-1.881355 candidates=80 32.45s
+[evaluation/mountain_07__met_45434/cma_compensated/seed0] improved J=-1.944649 candidates=80 38.06s
+Saved 408 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_45434/cma_compensated/seed0 dA=+0.2689 dU=-1.0495
+[EVALUATED] evaluation/mountain_07__met_45434/cma_landscape/seed0 dA=+0.2598 dU=-0.8281
+[EVALUATED] evaluation/mountain_07__met_45434/risk/seed0 dA=-0.0565 dU=-0.0028
+[BATCH 137/324] evaluation mountain_07__met_45434 seed=1 budget=80
+[evaluation/mountain_07__met_45434/risk/seed1] improved J=0.994173 candidates=80 5.14s
+[evaluation/mountain_07__met_45434/cma_landscape/seed1] improved J=-1.930617 candidates=80 31.77s
+[evaluation/mountain_07__met_45434/cma_compensated/seed1] improved J=-1.908133 candidates=80 37.88s
+Saved 411 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_45434/cma_compensated/seed1 dA=+0.2433 dU=-0.9582
+[EVALUATED] evaluation/mountain_07__met_45434/cma_landscape/seed1 dA=+0.3434 dU=-0.9055
+[EVALUATED] evaluation/mountain_07__met_45434/risk/seed1 dA=-0.0565 dU=-0.0028
+[BATCH 138/324] evaluation mountain_07__met_45434 seed=2 budget=80
+[evaluation/mountain_07__met_45434/risk/seed2] improved J=0.994173 candidates=80 5.05s
+[evaluation/mountain_07__met_45434/cma_landscape/seed2] improved J=-1.942140 candidates=80 32.76s
+[evaluation/mountain_07__met_45434/cma_compensated/seed2] improved J=-1.943097 candidates=80 37.91s
+Saved 414 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_45434/cma_compensated/seed2 dA=+0.3317 dU=-0.9503
+[EVALUATED] evaluation/mountain_07__met_45434/cma_landscape/seed2 dA=+0.3496 dU=-0.9465
+[EVALUATED] evaluation/mountain_07__met_45434/risk/seed2 dA=-0.0565 dU=-0.0028
+[BATCH 139/324] evaluation mountain_07__met_437854 seed=0 budget=80
+[evaluation/mountain_07__met_437854/risk/seed0] no_improvement J=0.999914 candidates=80 5.15s
+[evaluation/mountain_07__met_437854/cma_landscape/seed0] improved J=-2.159043 candidates=80 31.84s
+[evaluation/mountain_07__met_437854/cma_compensated/seed0] improved J=-2.119156 candidates=80 37.55s
+Saved 417 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_437854/cma_compensated/seed0 dA=+0.2196 dU=-0.0764
+[EVALUATED] evaluation/mountain_07__met_437854/cma_landscape/seed0 dA=+0.3753 dU=+0.0079
+[EVALUATED] evaluation/mountain_07__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 140/324] evaluation mountain_07__met_437854 seed=1 budget=80
+[evaluation/mountain_07__met_437854/risk/seed1] no_improvement J=0.999914 candidates=80 5.06s
+[evaluation/mountain_07__met_437854/cma_landscape/seed1] improved J=-2.107602 candidates=80 31.83s
+[evaluation/mountain_07__met_437854/cma_compensated/seed1] improved J=-2.115600 candidates=80 37.33s
+Saved 420 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_437854/cma_compensated/seed1 dA=+0.2390 dU=-0.0338
+[EVALUATED] evaluation/mountain_07__met_437854/cma_landscape/seed1 dA=+0.2509 dU=+0.0165
+[EVALUATED] evaluation/mountain_07__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 141/324] evaluation mountain_07__met_437854 seed=2 budget=80
+[evaluation/mountain_07__met_437854/risk/seed2] no_improvement J=0.999914 candidates=80 5.12s
+[evaluation/mountain_07__met_437854/cma_landscape/seed2] improved J=-2.098821 candidates=80 31.94s
+[evaluation/mountain_07__met_437854/cma_compensated/seed2] improved J=-2.109283 candidates=80 37.36s
+Saved 423 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_437854/cma_compensated/seed2 dA=+0.1991 dU=-0.0727
+[EVALUATED] evaluation/mountain_07__met_437854/cma_landscape/seed2 dA=+0.2108 dU=-0.0092
+[EVALUATED] evaluation/mountain_07__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 142/324] evaluation mountain_07__met_436121 seed=0 budget=80
+[evaluation/mountain_07__met_436121/risk/seed0] no_improvement J=0.999921 candidates=80 5.06s
+[evaluation/mountain_07__met_436121/cma_landscape/seed0] improved J=-1.937796 candidates=80 32.15s
+[evaluation/mountain_07__met_436121/cma_compensated/seed0] improved J=-1.897518 candidates=80 37.84s
+Saved 426 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_436121/cma_compensated/seed0 dA=+0.2198 dU=-2.2974
+[EVALUATED] evaluation/mountain_07__met_436121/cma_landscape/seed0 dA=+0.2418 dU=-2.4224
+[EVALUATED] evaluation/mountain_07__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 143/324] evaluation mountain_07__met_436121 seed=1 budget=80
+[evaluation/mountain_07__met_436121/risk/seed1] no_improvement J=0.999921 candidates=80 5.04s
+[evaluation/mountain_07__met_436121/cma_landscape/seed1] improved J=-1.949144 candidates=80 32.47s
+[evaluation/mountain_07__met_436121/cma_compensated/seed1] improved J=-1.923312 candidates=80 38.19s
+Saved 429 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_436121/cma_compensated/seed1 dA=+0.2180 dU=-2.4039
+[EVALUATED] evaluation/mountain_07__met_436121/cma_landscape/seed1 dA=+0.2124 dU=-2.5146
+[EVALUATED] evaluation/mountain_07__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 144/324] evaluation mountain_07__met_436121 seed=2 budget=80
+[evaluation/mountain_07__met_436121/risk/seed2] no_improvement J=0.999921 candidates=80 5.11s
+[evaluation/mountain_07__met_436121/cma_landscape/seed2] improved J=-1.895769 candidates=80 32.05s
+[evaluation/mountain_07__met_436121/cma_compensated/seed2] improved J=-1.949170 candidates=80 38.16s
+Saved 432 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/mountain_07__met_436121/cma_compensated/seed2 dA=+0.1608 dU=-2.5936
+[EVALUATED] evaluation/mountain_07__met_436121/cma_landscape/seed2 dA=+0.2048 dU=-2.3087
+[EVALUATED] evaluation/mountain_07__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 145/324] evaluation downtown_02__met_436535 seed=0 budget=80
+[evaluation/downtown_02__met_436535/risk/seed0] no_improvement J=0.999931 candidates=80 5.16s
+[evaluation/downtown_02__met_436535/cma_landscape/seed0] improved J=-1.737471 candidates=80 31.72s
+[evaluation/downtown_02__met_436535/cma_compensated/seed0] improved J=-1.758781 candidates=80 38.14s
+Saved 435 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_436535/cma_compensated/seed0 dA=+0.1486 dU=-0.9481
+[EVALUATED] evaluation/downtown_02__met_436535/cma_landscape/seed0 dA=+0.0362 dU=-1.0404
+[EVALUATED] evaluation/downtown_02__met_436535/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 146/324] evaluation downtown_02__met_436535 seed=1 budget=80
+[evaluation/downtown_02__met_436535/risk/seed1] no_improvement J=0.999931 candidates=80 5.14s
+[evaluation/downtown_02__met_436535/cma_landscape/seed1] improved J=-1.699666 candidates=80 31.68s
+[evaluation/downtown_02__met_436535/cma_compensated/seed1] improved J=-1.729567 candidates=80 37.23s
+Saved 438 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_436535/cma_compensated/seed1 dA=+0.0577 dU=-0.9762
+[EVALUATED] evaluation/downtown_02__met_436535/cma_landscape/seed1 dA=+0.1406 dU=-0.7251
+[EVALUATED] evaluation/downtown_02__met_436535/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 147/324] evaluation downtown_02__met_436535 seed=2 budget=80
+[evaluation/downtown_02__met_436535/risk/seed2] no_improvement J=0.999931 candidates=80 5.09s
+[evaluation/downtown_02__met_436535/cma_landscape/seed2] improved J=-1.734270 candidates=80 31.37s
+[evaluation/downtown_02__met_436535/cma_compensated/seed2] improved J=-1.735973 candidates=80 37.80s
+Saved 441 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_436535/cma_compensated/seed2 dA=+0.0734 dU=-0.9755
+[EVALUATED] evaluation/downtown_02__met_436535/cma_landscape/seed2 dA=+0.0726 dU=-0.9715
+[EVALUATED] evaluation/downtown_02__met_436535/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 148/324] evaluation downtown_02__met_45434 seed=0 budget=80
+[evaluation/downtown_02__met_45434/risk/seed0] improved J=0.991946 candidates=80 5.17s
+[evaluation/downtown_02__met_45434/cma_landscape/seed0] improved J=-1.860684 candidates=80 31.51s
+[evaluation/downtown_02__met_45434/cma_compensated/seed0] improved J=-1.925452 candidates=80 37.23s
+Saved 444 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_45434/cma_compensated/seed0 dA=+0.6420 dU=-0.9750
+[EVALUATED] evaluation/downtown_02__met_45434/cma_landscape/seed0 dA=+0.4669 dU=-0.9873
+[EVALUATED] evaluation/downtown_02__met_45434/risk/seed0 dA=+0.2444 dU=+0.0032
+[BATCH 149/324] evaluation downtown_02__met_45434 seed=1 budget=80
+[evaluation/downtown_02__met_45434/risk/seed1] improved J=0.991946 candidates=80 5.13s
+[evaluation/downtown_02__met_45434/cma_landscape/seed1] improved J=-1.772448 candidates=80 31.94s
+[evaluation/downtown_02__met_45434/cma_compensated/seed1] improved J=-1.851235 candidates=80 36.95s
+Saved 447 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_45434/cma_compensated/seed1 dA=+0.4454 dU=-0.9904
+[EVALUATED] evaluation/downtown_02__met_45434/cma_landscape/seed1 dA=+0.3642 dU=-0.8169
+[EVALUATED] evaluation/downtown_02__met_45434/risk/seed1 dA=+0.2444 dU=+0.0032
+[BATCH 150/324] evaluation downtown_02__met_45434 seed=2 budget=80
+[evaluation/downtown_02__met_45434/risk/seed2] improved J=0.991946 candidates=80 5.42s
+[evaluation/downtown_02__met_45434/cma_landscape/seed2] improved J=-1.778785 candidates=80 30.23s
+[evaluation/downtown_02__met_45434/cma_compensated/seed2] improved J=-1.894359 candidates=80 37.22s
+Saved 450 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_45434/cma_compensated/seed2 dA=+0.5827 dU=-0.9308
+[EVALUATED] evaluation/downtown_02__met_45434/cma_landscape/seed2 dA=+0.1775 dU=-1.1329
+[EVALUATED] evaluation/downtown_02__met_45434/risk/seed2 dA=+0.2444 dU=+0.0032
+[BATCH 151/324] evaluation downtown_02__met_437854 seed=0 budget=80
+[evaluation/downtown_02__met_437854/risk/seed0] no_improvement J=0.999921 candidates=80 5.23s
+[evaluation/downtown_02__met_437854/cma_landscape/seed0] improved J=-2.076362 candidates=80 31.99s
+[evaluation/downtown_02__met_437854/cma_compensated/seed0] improved J=-2.027669 candidates=80 37.46s
+Saved 453 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_437854/cma_compensated/seed0 dA=+0.3352 dU=-0.0643
+[EVALUATED] evaluation/downtown_02__met_437854/cma_landscape/seed0 dA=+0.5003 dU=-0.0134
+[EVALUATED] evaluation/downtown_02__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 152/324] evaluation downtown_02__met_437854 seed=1 budget=80
+[evaluation/downtown_02__met_437854/risk/seed1] no_improvement J=0.999921 candidates=80 5.19s
+[evaluation/downtown_02__met_437854/cma_landscape/seed1] improved J=-2.074705 candidates=80 30.96s
+[evaluation/downtown_02__met_437854/cma_compensated/seed1] improved J=-2.074558 candidates=80 37.40s
+Saved 456 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_437854/cma_compensated/seed1 dA=+0.4532 dU=-0.0815
+[EVALUATED] evaluation/downtown_02__met_437854/cma_landscape/seed1 dA=+0.5115 dU=+0.0148
+[EVALUATED] evaluation/downtown_02__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 153/324] evaluation downtown_02__met_437854 seed=2 budget=80
+[evaluation/downtown_02__met_437854/risk/seed2] no_improvement J=0.999921 candidates=80 5.22s
+[evaluation/downtown_02__met_437854/cma_landscape/seed2] improved J=-2.054763 candidates=80 31.77s
+[evaluation/downtown_02__met_437854/cma_compensated/seed2] improved J=-2.099378 candidates=80 37.32s
+Saved 459 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_437854/cma_compensated/seed2 dA=+0.5325 dU=-0.0483
+[EVALUATED] evaluation/downtown_02__met_437854/cma_landscape/seed2 dA=+0.4807 dU=+0.0496
+[EVALUATED] evaluation/downtown_02__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 154/324] evaluation downtown_02__met_436121 seed=0 budget=80
+[evaluation/downtown_02__met_436121/risk/seed0] no_improvement J=0.999925 candidates=80 5.16s
+[evaluation/downtown_02__met_436121/cma_landscape/seed0] improved J=-1.850191 candidates=80 31.46s
+[evaluation/downtown_02__met_436121/cma_compensated/seed0] improved J=-1.809237 candidates=80 37.69s
+Saved 462 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_436121/cma_compensated/seed0 dA=-0.0052 dU=-0.2093
+[EVALUATED] evaluation/downtown_02__met_436121/cma_landscape/seed0 dA=+0.0900 dU=-0.2211
+[EVALUATED] evaluation/downtown_02__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 155/324] evaluation downtown_02__met_436121 seed=1 budget=80
+[evaluation/downtown_02__met_436121/risk/seed1] no_improvement J=0.999925 candidates=80 5.05s
+[evaluation/downtown_02__met_436121/cma_landscape/seed1] improved J=-1.841078 candidates=80 32.11s
+[evaluation/downtown_02__met_436121/cma_compensated/seed1] improved J=-1.870073 candidates=80 37.66s
+Saved 465 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_436121/cma_compensated/seed1 dA=+0.1144 dU=-0.2635
+[EVALUATED] evaluation/downtown_02__met_436121/cma_landscape/seed1 dA=-0.0129 dU=-0.3461
+[EVALUATED] evaluation/downtown_02__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 156/324] evaluation downtown_02__met_436121 seed=2 budget=80
+[evaluation/downtown_02__met_436121/risk/seed2] no_improvement J=0.999925 candidates=80 5.02s
+[evaluation/downtown_02__met_436121/cma_landscape/seed2] improved J=-1.808092 candidates=80 31.61s
+[evaluation/downtown_02__met_436121/cma_compensated/seed2] improved J=-1.805030 candidates=80 37.70s
+Saved 468 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_02__met_436121/cma_compensated/seed2 dA=-0.0553 dU=-0.2712
+[EVALUATED] evaluation/downtown_02__met_436121/cma_landscape/seed2 dA=-0.0330 dU=-0.2488
+[EVALUATED] evaluation/downtown_02__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 157/324] evaluation downtown_03__met_436535 seed=0 budget=80
+[evaluation/downtown_03__met_436535/risk/seed0] improved J=0.992501 candidates=80 5.17s
+[evaluation/downtown_03__met_436535/cma_landscape/seed0] improved J=-1.579315 candidates=80 39.10s
+[evaluation/downtown_03__met_436535/cma_compensated/seed0] improved J=-1.550966 candidates=80 45.01s
+Saved 471 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_436535/cma_compensated/seed0 dA=+0.0799 dU=-0.4012
+[EVALUATED] evaluation/downtown_03__met_436535/cma_landscape/seed0 dA=+0.0655 dU=-0.5336
+[EVALUATED] evaluation/downtown_03__met_436535/risk/seed0 dA=-0.0145 dU=-0.2654
+[BATCH 158/324] evaluation downtown_03__met_436535 seed=1 budget=80
+[evaluation/downtown_03__met_436535/risk/seed1] improved J=0.992501 candidates=80 5.08s
+[evaluation/downtown_03__met_436535/cma_landscape/seed1] improved J=-1.571649 candidates=80 39.16s
+[evaluation/downtown_03__met_436535/cma_compensated/seed1] improved J=-1.533685 candidates=80 45.37s
+Saved 474 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_436535/cma_compensated/seed1 dA=+0.0782 dU=-0.3536
+[EVALUATED] evaluation/downtown_03__met_436535/cma_landscape/seed1 dA=+0.0776 dU=-0.4872
+[EVALUATED] evaluation/downtown_03__met_436535/risk/seed1 dA=-0.0145 dU=-0.2654
+[BATCH 159/324] evaluation downtown_03__met_436535 seed=2 budget=80
+[evaluation/downtown_03__met_436535/risk/seed2] improved J=0.992501 candidates=80 5.15s
+[evaluation/downtown_03__met_436535/cma_landscape/seed2] improved J=-1.544587 candidates=80 38.66s
+[evaluation/downtown_03__met_436535/cma_compensated/seed2] improved J=-1.583437 candidates=80 45.00s
+Saved 477 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_436535/cma_compensated/seed2 dA=+0.1657 dU=-0.3942
+[EVALUATED] evaluation/downtown_03__met_436535/cma_landscape/seed2 dA=+0.0285 dU=-0.4500
+[EVALUATED] evaluation/downtown_03__met_436535/risk/seed2 dA=-0.0145 dU=-0.2654
+[BATCH 160/324] evaluation downtown_03__met_45434 seed=0 budget=80
+[evaluation/downtown_03__met_45434/risk/seed0] improved J=0.962594 candidates=80 5.19s
+[evaluation/downtown_03__met_45434/cma_landscape/seed0] improved J=-1.243822 candidates=80 39.56s
+[evaluation/downtown_03__met_45434/cma_compensated/seed0] improved J=-1.164312 candidates=80 45.40s
+Saved 480 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_45434/cma_compensated/seed0 dA=+0.0905 dU=-0.6695
+[EVALUATED] evaluation/downtown_03__met_45434/cma_landscape/seed0 dA=+0.2074 dU=-0.8114
+[EVALUATED] evaluation/downtown_03__met_45434/risk/seed0 dA=+0.1403 dU=-0.2071
+[BATCH 161/324] evaluation downtown_03__met_45434 seed=1 budget=80
+[evaluation/downtown_03__met_45434/risk/seed1] improved J=0.962594 candidates=80 5.08s
+[evaluation/downtown_03__met_45434/cma_landscape/seed1] improved J=-1.176659 candidates=80 39.61s
+[evaluation/downtown_03__met_45434/cma_compensated/seed1] improved J=-1.135012 candidates=80 45.69s
+Saved 483 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_45434/cma_compensated/seed1 dA=-0.0287 dU=-0.7391
+[EVALUATED] evaluation/downtown_03__met_45434/cma_landscape/seed1 dA=+0.3740 dU=-0.2854
+[EVALUATED] evaluation/downtown_03__met_45434/risk/seed1 dA=+0.1403 dU=-0.2071
+[BATCH 162/324] evaluation downtown_03__met_45434 seed=2 budget=80
+[evaluation/downtown_03__met_45434/risk/seed2] improved J=0.962594 candidates=80 5.08s
+[evaluation/downtown_03__met_45434/cma_landscape/seed2] improved J=-1.147658 candidates=80 38.91s
+[evaluation/downtown_03__met_45434/cma_compensated/seed2] improved J=-1.161528 candidates=80 45.58s
+Saved 486 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_45434/cma_compensated/seed2 dA=-0.1375 dU=-1.0145
+[EVALUATED] evaluation/downtown_03__met_45434/cma_landscape/seed2 dA=-0.0489 dU=-0.8230
+[EVALUATED] evaluation/downtown_03__met_45434/risk/seed2 dA=+0.1403 dU=-0.2071
+[BATCH 163/324] evaluation downtown_03__met_437854 seed=0 budget=80
+[evaluation/downtown_03__met_437854/risk/seed0] no_improvement J=0.999784 candidates=80 4.97s
+[evaluation/downtown_03__met_437854/cma_landscape/seed0] improved J=-1.706092 candidates=80 39.75s
+[evaluation/downtown_03__met_437854/cma_compensated/seed0] improved J=-1.700064 candidates=80 44.90s
+Saved 489 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_437854/cma_compensated/seed0 dA=+0.3553 dU=-0.3072
+[EVALUATED] evaluation/downtown_03__met_437854/cma_landscape/seed0 dA=+0.3771 dU=-0.2985
+[EVALUATED] evaluation/downtown_03__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 164/324] evaluation downtown_03__met_437854 seed=1 budget=80
+[evaluation/downtown_03__met_437854/risk/seed1] no_improvement J=0.999784 candidates=80 5.03s
+[evaluation/downtown_03__met_437854/cma_landscape/seed1] improved J=-1.711715 candidates=80 38.99s
+[evaluation/downtown_03__met_437854/cma_compensated/seed1] improved J=-1.731931 candidates=80 45.45s
+Saved 492 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_437854/cma_compensated/seed1 dA=+0.5031 dU=-0.2141
+[EVALUATED] evaluation/downtown_03__met_437854/cma_landscape/seed1 dA=+0.4890 dU=-0.1538
+[EVALUATED] evaluation/downtown_03__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 165/324] evaluation downtown_03__met_437854 seed=2 budget=80
+[evaluation/downtown_03__met_437854/risk/seed2] no_improvement J=0.999784 candidates=80 5.09s
+[evaluation/downtown_03__met_437854/cma_landscape/seed2] improved J=-1.637509 candidates=80 39.13s
+[evaluation/downtown_03__met_437854/cma_compensated/seed2] improved J=-1.679437 candidates=80 45.28s
+Saved 495 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_437854/cma_compensated/seed2 dA=+0.3711 dU=-0.2079
+[EVALUATED] evaluation/downtown_03__met_437854/cma_landscape/seed2 dA=+0.3006 dU=-0.1613
+[EVALUATED] evaluation/downtown_03__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 166/324] evaluation downtown_03__met_436121 seed=0 budget=80
+[evaluation/downtown_03__met_436121/risk/seed0] improved J=0.986607 candidates=80 5.16s
+[evaluation/downtown_03__met_436121/cma_landscape/seed0] improved J=-1.843358 candidates=80 39.31s
+[evaluation/downtown_03__met_436121/cma_compensated/seed0] improved J=-1.820466 candidates=80 44.93s
+Saved 498 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_436121/cma_compensated/seed0 dA=+0.2542 dU=-0.1097
+[EVALUATED] evaluation/downtown_03__met_436121/cma_landscape/seed0 dA=+0.3331 dU=-0.0723
+[EVALUATED] evaluation/downtown_03__met_436121/risk/seed0 dA=-0.0156 dU=-0.1880
+[BATCH 167/324] evaluation downtown_03__met_436121 seed=1 budget=80
+[evaluation/downtown_03__met_436121/risk/seed1] improved J=0.986607 candidates=80 5.00s
+[evaluation/downtown_03__met_436121/cma_landscape/seed1] improved J=-1.853994 candidates=80 38.54s
+[evaluation/downtown_03__met_436121/cma_compensated/seed1] improved J=-1.854684 candidates=80 44.22s
+Saved 501 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_436121/cma_compensated/seed1 dA=+0.3471 dU=-0.0734
+[EVALUATED] evaluation/downtown_03__met_436121/cma_landscape/seed1 dA=+0.3415 dU=-0.0920
+[EVALUATED] evaluation/downtown_03__met_436121/risk/seed1 dA=-0.0156 dU=-0.1880
+[BATCH 168/324] evaluation downtown_03__met_436121 seed=2 budget=80
+[evaluation/downtown_03__met_436121/risk/seed2] improved J=0.986607 candidates=80 4.98s
+[evaluation/downtown_03__met_436121/cma_landscape/seed2] improved J=-1.852342 candidates=80 39.05s
+[evaluation/downtown_03__met_436121/cma_compensated/seed2] improved J=-1.848896 candidates=80 43.93s
+Saved 504 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_03__met_436121/cma_compensated/seed2 dA=+0.3496 dU=-0.0567
+[EVALUATED] evaluation/downtown_03__met_436121/cma_landscape/seed2 dA=+0.3272 dU=-0.1195
+[EVALUATED] evaluation/downtown_03__met_436121/risk/seed2 dA=-0.0156 dU=-0.1880
+[BATCH 169/324] evaluation downtown_04__met_436535 seed=0 budget=80
+[evaluation/downtown_04__met_436535/risk/seed0] no_improvement J=0.999926 candidates=80 5.06s
+[evaluation/downtown_04__met_436535/cma_landscape/seed0] improved J=-1.415592 candidates=80 38.45s
+[evaluation/downtown_04__met_436535/cma_compensated/seed0] improved J=-1.434296 candidates=80 45.45s
+Saved 507 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_436535/cma_compensated/seed0 dA=+0.1424 dU=-0.9867
+[EVALUATED] evaluation/downtown_04__met_436535/cma_landscape/seed0 dA=+0.3533 dU=-0.5750
+[EVALUATED] evaluation/downtown_04__met_436535/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 170/324] evaluation downtown_04__met_436535 seed=1 budget=80
+[evaluation/downtown_04__met_436535/risk/seed1] no_improvement J=0.999926 candidates=80 5.10s
+[evaluation/downtown_04__met_436535/cma_landscape/seed1] improved J=-1.396505 candidates=80 37.89s
+[evaluation/downtown_04__met_436535/cma_compensated/seed1] improved J=-1.412983 candidates=80 45.22s
+Saved 510 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_436535/cma_compensated/seed1 dA=+0.1886 dU=-0.8289
+[EVALUATED] evaluation/downtown_04__met_436535/cma_landscape/seed1 dA=+0.1672 dU=-0.7958
+[EVALUATED] evaluation/downtown_04__met_436535/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 171/324] evaluation downtown_04__met_436535 seed=2 budget=80
+[evaluation/downtown_04__met_436535/risk/seed2] no_improvement J=0.999926 candidates=80 4.99s
+[evaluation/downtown_04__met_436535/cma_landscape/seed2] improved J=-1.475785 candidates=80 38.66s
+[evaluation/downtown_04__met_436535/cma_compensated/seed2] improved J=-1.522362 candidates=80 44.87s
+Saved 513 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_436535/cma_compensated/seed2 dA=+0.3514 dU=-1.0043
+[EVALUATED] evaluation/downtown_04__met_436535/cma_landscape/seed2 dA=+0.3804 dU=-0.7757
+[EVALUATED] evaluation/downtown_04__met_436535/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 172/324] evaluation downtown_04__met_45434 seed=0 budget=80
+[evaluation/downtown_04__met_45434/risk/seed0] improved J=0.987146 candidates=80 5.10s
+[evaluation/downtown_04__met_45434/cma_landscape/seed0] improved J=-0.332856 candidates=80 38.28s
+[evaluation/downtown_04__met_45434/cma_compensated/seed0] improved J=-0.349324 candidates=80 45.17s
+Saved 516 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_45434/cma_compensated/seed0 dA=+0.2157 dU=+0.0500
+[EVALUATED] evaluation/downtown_04__met_45434/cma_landscape/seed0 dA=+0.1758 dU=+0.0597
+[EVALUATED] evaluation/downtown_04__met_45434/risk/seed0 dA=+0.0950 dU=+0.0354
+[BATCH 173/324] evaluation downtown_04__met_45434 seed=1 budget=80
+[evaluation/downtown_04__met_45434/risk/seed1] improved J=0.987146 candidates=80 5.03s
+[evaluation/downtown_04__met_45434/cma_landscape/seed1] improved J=-0.392025 candidates=80 38.13s
+[evaluation/downtown_04__met_45434/cma_compensated/seed1] improved J=-0.391813 candidates=80 44.47s
+Saved 519 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_45434/cma_compensated/seed1 dA=+0.2084 dU=-0.1092
+[EVALUATED] evaluation/downtown_04__met_45434/cma_landscape/seed1 dA=+0.2720 dU=-0.0241
+[EVALUATED] evaluation/downtown_04__met_45434/risk/seed1 dA=+0.0950 dU=+0.0354
+[BATCH 174/324] evaluation downtown_04__met_45434 seed=2 budget=80
+[evaluation/downtown_04__met_45434/risk/seed2] improved J=0.987146 candidates=80 5.06s
+[evaluation/downtown_04__met_45434/cma_landscape/seed2] improved J=-0.373480 candidates=80 38.65s
+[evaluation/downtown_04__met_45434/cma_compensated/seed2] improved J=-0.429154 candidates=80 44.47s
+Saved 522 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_45434/cma_compensated/seed2 dA=+0.3519 dU=-0.0276
+[EVALUATED] evaluation/downtown_04__met_45434/cma_landscape/seed2 dA=+0.2021 dU=-0.0395
+[EVALUATED] evaluation/downtown_04__met_45434/risk/seed2 dA=+0.0950 dU=+0.0354
+[BATCH 175/324] evaluation downtown_04__met_437854 seed=0 budget=80
+[evaluation/downtown_04__met_437854/risk/seed0] no_improvement J=0.999917 candidates=80 5.06s
+[evaluation/downtown_04__met_437854/cma_landscape/seed0] improved J=-1.877390 candidates=80 36.18s
+[evaluation/downtown_04__met_437854/cma_compensated/seed0] improved J=-1.813589 candidates=80 44.69s
+Saved 525 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_437854/cma_compensated/seed0 dA=+0.3546 dU=-1.0729
+[EVALUATED] evaluation/downtown_04__met_437854/cma_landscape/seed0 dA=+0.4557 dU=-1.1618
+[EVALUATED] evaluation/downtown_04__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 176/324] evaluation downtown_04__met_437854 seed=1 budget=80
+[evaluation/downtown_04__met_437854/risk/seed1] no_improvement J=0.999917 candidates=80 4.99s
+[evaluation/downtown_04__met_437854/cma_landscape/seed1] improved J=-1.774146 candidates=80 38.04s
+[evaluation/downtown_04__met_437854/cma_compensated/seed1] improved J=-1.902991 candidates=80 44.11s
+Saved 528 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_437854/cma_compensated/seed1 dA=+0.4213 dU=-1.3238
+[EVALUATED] evaluation/downtown_04__met_437854/cma_landscape/seed1 dA=+0.3117 dU=-0.9791
+[EVALUATED] evaluation/downtown_04__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 177/324] evaluation downtown_04__met_437854 seed=2 budget=80
+[evaluation/downtown_04__met_437854/risk/seed2] no_improvement J=0.999917 candidates=80 5.08s
+[evaluation/downtown_04__met_437854/cma_landscape/seed2] improved J=-1.746451 candidates=80 38.61s
+[evaluation/downtown_04__met_437854/cma_compensated/seed2] improved J=-1.670739 candidates=80 44.89s
+Saved 531 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_437854/cma_compensated/seed2 dA=+0.0312 dU=-1.0321
+[EVALUATED] evaluation/downtown_04__met_437854/cma_landscape/seed2 dA=+0.1234 dU=-1.1988
+[EVALUATED] evaluation/downtown_04__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 178/324] evaluation downtown_04__met_436121 seed=0 budget=80
+[evaluation/downtown_04__met_436121/risk/seed0] no_improvement J=0.999919 candidates=80 5.19s
+[evaluation/downtown_04__met_436121/cma_landscape/seed0] improved J=-2.051420 candidates=80 37.97s
+[evaluation/downtown_04__met_436121/cma_compensated/seed0] improved J=-2.074403 candidates=80 44.54s
+Saved 534 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_436121/cma_compensated/seed0 dA=+0.1619 dU=-0.3053
+[EVALUATED] evaluation/downtown_04__met_436121/cma_landscape/seed0 dA=+0.1333 dU=-0.2534
+[EVALUATED] evaluation/downtown_04__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 179/324] evaluation downtown_04__met_436121 seed=1 budget=80
+[evaluation/downtown_04__met_436121/risk/seed1] no_improvement J=0.999919 candidates=80 5.05s
+[evaluation/downtown_04__met_436121/cma_landscape/seed1] improved J=-2.058840 candidates=80 38.39s
+[evaluation/downtown_04__met_436121/cma_compensated/seed1] improved J=-2.092703 candidates=80 44.94s
+Saved 537 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_436121/cma_compensated/seed1 dA=+0.0754 dU=-0.5172
+[EVALUATED] evaluation/downtown_04__met_436121/cma_landscape/seed1 dA=+0.1267 dU=-0.2934
+[EVALUATED] evaluation/downtown_04__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 180/324] evaluation downtown_04__met_436121 seed=2 budget=80
+[evaluation/downtown_04__met_436121/risk/seed2] no_improvement J=0.999919 candidates=80 5.09s
+[evaluation/downtown_04__met_436121/cma_landscape/seed2] improved J=-2.150339 candidates=80 38.39s
+[evaluation/downtown_04__met_436121/cma_compensated/seed2] improved J=-2.058291 candidates=80 45.44s
+Saved 540 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_04__met_436121/cma_compensated/seed2 dA=+0.0337 dU=-0.4385
+[EVALUATED] evaluation/downtown_04__met_436121/cma_landscape/seed2 dA=+0.2184 dU=-0.5147
+[EVALUATED] evaluation/downtown_04__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 181/324] evaluation downtown_05__met_436535 seed=0 budget=80
+[evaluation/downtown_05__met_436535/risk/seed0] no_improvement J=0.999930 candidates=80 5.19s
+[evaluation/downtown_05__met_436535/cma_landscape/seed0] improved J=-1.866513 candidates=80 38.00s
+[evaluation/downtown_05__met_436535/cma_compensated/seed0] improved J=-1.888846 candidates=80 44.17s
+Saved 543 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_436535/cma_compensated/seed0 dA=+0.1882 dU=-1.2350
+[EVALUATED] evaluation/downtown_05__met_436535/cma_landscape/seed0 dA=+0.1089 dU=-1.2820
+[EVALUATED] evaluation/downtown_05__met_436535/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 182/324] evaluation downtown_05__met_436535 seed=1 budget=80
+[evaluation/downtown_05__met_436535/risk/seed1] no_improvement J=0.999930 candidates=80 5.08s
+[evaluation/downtown_05__met_436535/cma_landscape/seed1] improved J=-1.874258 candidates=80 38.67s
+[evaluation/downtown_05__met_436535/cma_compensated/seed1] improved J=-1.888645 candidates=80 44.52s
+Saved 546 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_436535/cma_compensated/seed1 dA=+0.1742 dU=-1.2603
+[EVALUATED] evaluation/downtown_05__met_436535/cma_landscape/seed1 dA=+0.2128 dU=-1.1433
+[EVALUATED] evaluation/downtown_05__met_436535/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 183/324] evaluation downtown_05__met_436535 seed=2 budget=80
+[evaluation/downtown_05__met_436535/risk/seed2] no_improvement J=0.999930 candidates=80 5.11s
+[evaluation/downtown_05__met_436535/cma_landscape/seed2] improved J=-1.916584 candidates=80 37.76s
+[evaluation/downtown_05__met_436535/cma_compensated/seed2] improved J=-1.905138 candidates=80 43.45s
+Saved 549 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_436535/cma_compensated/seed2 dA=+0.1852 dU=-1.3026
+[EVALUATED] evaluation/downtown_05__met_436535/cma_landscape/seed2 dA=+0.2226 dU=-1.2935
+[EVALUATED] evaluation/downtown_05__met_436535/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 184/324] evaluation downtown_05__met_45434 seed=0 budget=80
+[evaluation/downtown_05__met_45434/risk/seed0] improved J=0.982581 candidates=80 5.10s
+[evaluation/downtown_05__met_45434/cma_landscape/seed0] improved J=-1.922611 candidates=80 38.45s
+[evaluation/downtown_05__met_45434/cma_compensated/seed0] improved J=-1.929753 candidates=80 44.08s
+Saved 552 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_45434/cma_compensated/seed0 dA=+0.0439 dU=-0.3954
+[EVALUATED] evaluation/downtown_05__met_45434/cma_landscape/seed0 dA=+0.1000 dU=-0.2869
+[EVALUATED] evaluation/downtown_05__met_45434/risk/seed0 dA=+0.0207 dU=-0.0085
+[BATCH 185/324] evaluation downtown_05__met_45434 seed=1 budget=80
+[evaluation/downtown_05__met_45434/risk/seed1] improved J=0.982581 candidates=80 5.13s
+[evaluation/downtown_05__met_45434/cma_landscape/seed1] improved J=-1.955580 candidates=80 38.36s
+[evaluation/downtown_05__met_45434/cma_compensated/seed1] improved J=-1.958661 candidates=80 44.59s
+Saved 555 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_45434/cma_compensated/seed1 dA=+0.1301 dU=-0.3783
+[EVALUATED] evaluation/downtown_05__met_45434/cma_landscape/seed1 dA=+0.1172 dU=-0.3818
+[EVALUATED] evaluation/downtown_05__met_45434/risk/seed1 dA=+0.0207 dU=-0.0085
+[BATCH 186/324] evaluation downtown_05__met_45434 seed=2 budget=80
+[evaluation/downtown_05__met_45434/risk/seed2] improved J=0.982581 candidates=80 5.11s
+[evaluation/downtown_05__met_45434/cma_landscape/seed2] improved J=-1.978529 candidates=80 37.92s
+[evaluation/downtown_05__met_45434/cma_compensated/seed2] improved J=-1.935049 candidates=80 43.56s
+Saved 558 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_45434/cma_compensated/seed2 dA=+0.0507 dU=-0.3954
+[EVALUATED] evaluation/downtown_05__met_45434/cma_landscape/seed2 dA=+0.1672 dU=-0.3937
+[EVALUATED] evaluation/downtown_05__met_45434/risk/seed2 dA=+0.0207 dU=-0.0085
+[BATCH 187/324] evaluation downtown_05__met_437854 seed=0 budget=80
+[evaluation/downtown_05__met_437854/risk/seed0] no_improvement J=0.999921 candidates=80 5.09s
+[evaluation/downtown_05__met_437854/cma_landscape/seed0] improved J=-2.212069 candidates=80 38.26s
+[evaluation/downtown_05__met_437854/cma_compensated/seed0] improved J=-2.197870 candidates=80 44.34s
+Saved 561 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_437854/cma_compensated/seed0 dA=+0.8196 dU=+0.1572
+[EVALUATED] evaluation/downtown_05__met_437854/cma_landscape/seed0 dA=+0.8563 dU=+0.1616
+[EVALUATED] evaluation/downtown_05__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 188/324] evaluation downtown_05__met_437854 seed=1 budget=80
+[evaluation/downtown_05__met_437854/risk/seed1] no_improvement J=0.999921 candidates=80 5.07s
+[evaluation/downtown_05__met_437854/cma_landscape/seed1] improved J=-2.218063 candidates=80 38.12s
+[evaluation/downtown_05__met_437854/cma_compensated/seed1] improved J=-2.199774 candidates=80 44.43s
+Saved 564 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_437854/cma_compensated/seed1 dA=+0.8148 dU=+0.1401
+[EVALUATED] evaluation/downtown_05__met_437854/cma_landscape/seed1 dA=+0.8637 dU=+0.1518
+[EVALUATED] evaluation/downtown_05__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 189/324] evaluation downtown_05__met_437854 seed=2 budget=80
+[evaluation/downtown_05__met_437854/risk/seed2] no_improvement J=0.999921 candidates=80 5.08s
+[evaluation/downtown_05__met_437854/cma_landscape/seed2] improved J=-2.220613 candidates=80 38.32s
+[evaluation/downtown_05__met_437854/cma_compensated/seed2] improved J=-2.197930 candidates=80 43.76s
+Saved 567 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_437854/cma_compensated/seed2 dA=+0.8188 dU=+0.1536
+[EVALUATED] evaluation/downtown_05__met_437854/cma_landscape/seed2 dA=+0.8764 dU=+0.1546
+[EVALUATED] evaluation/downtown_05__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 190/324] evaluation downtown_05__met_436121 seed=0 budget=80
+[evaluation/downtown_05__met_436121/risk/seed0] no_improvement J=0.999927 candidates=80 5.19s
+[evaluation/downtown_05__met_436121/cma_landscape/seed0] improved J=-1.880426 candidates=80 37.57s
+[evaluation/downtown_05__met_436121/cma_compensated/seed0] improved J=-1.906796 candidates=80 43.54s
+Saved 570 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_436121/cma_compensated/seed0 dA=+0.1339 dU=-0.9615
+[EVALUATED] evaluation/downtown_05__met_436121/cma_landscape/seed0 dA=+0.1139 dU=-0.9066
+[EVALUATED] evaluation/downtown_05__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 191/324] evaluation downtown_05__met_436121 seed=1 budget=80
+[evaluation/downtown_05__met_436121/risk/seed1] no_improvement J=0.999927 candidates=80 5.01s
+[evaluation/downtown_05__met_436121/cma_landscape/seed1] improved J=-1.938385 candidates=80 38.04s
+[evaluation/downtown_05__met_436121/cma_compensated/seed1] improved J=-1.943721 candidates=80 44.06s
+Saved 573 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_436121/cma_compensated/seed1 dA=+0.2755 dU=-0.8917
+[EVALUATED] evaluation/downtown_05__met_436121/cma_landscape/seed1 dA=+0.2341 dU=-0.9284
+[EVALUATED] evaluation/downtown_05__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 192/324] evaluation downtown_05__met_436121 seed=2 budget=80
+[evaluation/downtown_05__met_436121/risk/seed2] no_improvement J=0.999927 candidates=80 5.13s
+[evaluation/downtown_05__met_436121/cma_landscape/seed2] improved J=-1.896348 candidates=80 38.35s
+[evaluation/downtown_05__met_436121/cma_compensated/seed2] improved J=-1.875139 candidates=80 44.16s
+Saved 576 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_05__met_436121/cma_compensated/seed2 dA=+0.1011 dU=-0.8902
+[EVALUATED] evaluation/downtown_05__met_436121/cma_landscape/seed2 dA=+0.1562 dU=-0.8863
+[EVALUATED] evaluation/downtown_05__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 193/324] evaluation downtown_06__met_436535 seed=0 budget=80
+[evaluation/downtown_06__met_436535/risk/seed0] improved J=0.995081 candidates=80 5.16s
+[evaluation/downtown_06__met_436535/cma_landscape/seed0] improved J=-1.739342 candidates=80 46.60s
+[evaluation/downtown_06__met_436535/cma_compensated/seed0] improved J=-1.793848 candidates=80 53.02s
+Saved 579 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_436535/cma_compensated/seed0 dA=+0.2125 dU=-2.1605
+[EVALUATED] evaluation/downtown_06__met_436535/cma_landscape/seed0 dA=+0.1823 dU=-1.9889
+[EVALUATED] evaluation/downtown_06__met_436535/risk/seed0 dA=-0.0134 dU=-0.6402
+[BATCH 194/324] evaluation downtown_06__met_436535 seed=1 budget=80
+[evaluation/downtown_06__met_436535/risk/seed1] improved J=0.995081 candidates=80 5.11s
+[evaluation/downtown_06__met_436535/cma_landscape/seed1] improved J=-1.820202 candidates=80 45.72s
+[evaluation/downtown_06__met_436535/cma_compensated/seed1] improved J=-1.685552 candidates=80 53.42s
+Saved 582 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_436535/cma_compensated/seed1 dA=+0.1624 dU=-1.8075
+[EVALUATED] evaluation/downtown_06__met_436535/cma_landscape/seed1 dA=+0.1359 dU=-2.3915
+[EVALUATED] evaluation/downtown_06__met_436535/risk/seed1 dA=-0.0134 dU=-0.6402
+[BATCH 195/324] evaluation downtown_06__met_436535 seed=2 budget=80
+[evaluation/downtown_06__met_436535/risk/seed2] improved J=0.995081 candidates=80 5.07s
+[evaluation/downtown_06__met_436535/cma_landscape/seed2] improved J=-1.786574 candidates=80 46.26s
+[evaluation/downtown_06__met_436535/cma_compensated/seed2] improved J=-1.872599 candidates=80 52.67s
+Saved 585 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_436535/cma_compensated/seed2 dA=+0.1616 dU=-2.5577
+[EVALUATED] evaluation/downtown_06__met_436535/cma_landscape/seed2 dA=+0.1138 dU=-2.2920
+[EVALUATED] evaluation/downtown_06__met_436535/risk/seed2 dA=-0.0134 dU=-0.6402
+[BATCH 196/324] evaluation downtown_06__met_45434 seed=0 budget=80
+[evaluation/downtown_06__met_45434/risk/seed0] improved J=0.990172 candidates=80 5.06s
+[evaluation/downtown_06__met_45434/cma_landscape/seed0] improved J=-1.198685 candidates=80 46.59s
+[evaluation/downtown_06__met_45434/cma_compensated/seed0] improved J=-1.152752 candidates=80 52.98s
+Saved 588 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_45434/cma_compensated/seed0 dA=+0.0909 dU=-2.7470
+[EVALUATED] evaluation/downtown_06__met_45434/cma_landscape/seed0 dA=+0.1646 dU=-2.7996
+[EVALUATED] evaluation/downtown_06__met_45434/risk/seed0 dA=+0.0854 dU=-0.0175
+[BATCH 197/324] evaluation downtown_06__met_45434 seed=1 budget=80
+[evaluation/downtown_06__met_45434/risk/seed1] improved J=0.990172 candidates=80 5.14s
+[evaluation/downtown_06__met_45434/cma_landscape/seed1] improved J=-1.243199 candidates=80 46.11s
+[evaluation/downtown_06__met_45434/cma_compensated/seed1] improved J=-1.228278 candidates=80 52.99s
+Saved 591 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_45434/cma_compensated/seed1 dA=+0.2285 dU=-2.7783
+[EVALUATED] evaluation/downtown_06__met_45434/cma_landscape/seed1 dA=+0.1913 dU=-2.8972
+[EVALUATED] evaluation/downtown_06__met_45434/risk/seed1 dA=+0.0854 dU=-0.0175
+[BATCH 198/324] evaluation downtown_06__met_45434 seed=2 budget=80
+[evaluation/downtown_06__met_45434/risk/seed2] improved J=0.990172 candidates=80 5.10s
+[evaluation/downtown_06__met_45434/cma_landscape/seed2] improved J=-1.578230 candidates=80 46.10s
+[evaluation/downtown_06__met_45434/cma_compensated/seed2] improved J=-1.208826 candidates=80 52.21s
+Saved 594 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_45434/cma_compensated/seed2 dA=+0.1948 dU=-2.7668
+[EVALUATED] evaluation/downtown_06__met_45434/cma_landscape/seed2 dA=+0.3208 dU=-4.0643
+[EVALUATED] evaluation/downtown_06__met_45434/risk/seed2 dA=+0.0854 dU=-0.0175
+[BATCH 199/324] evaluation downtown_06__met_437854 seed=0 budget=80
+[evaluation/downtown_06__met_437854/risk/seed0] no_improvement J=0.999919 candidates=80 5.14s
+[evaluation/downtown_06__met_437854/cma_landscape/seed0] improved J=-1.900424 candidates=80 46.48s
+[evaluation/downtown_06__met_437854/cma_compensated/seed0] improved J=-2.053445 candidates=80 52.84s
+Saved 597 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_437854/cma_compensated/seed0 dA=+0.1018 dU=-1.3462
+[EVALUATED] evaluation/downtown_06__met_437854/cma_landscape/seed0 dA=-0.1080 dU=-1.0889
+[EVALUATED] evaluation/downtown_06__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 200/324] evaluation downtown_06__met_437854 seed=1 budget=80
+[evaluation/downtown_06__met_437854/risk/seed1] no_improvement J=0.999919 candidates=80 5.05s
+[evaluation/downtown_06__met_437854/cma_landscape/seed1] improved J=-2.081256 candidates=80 46.80s
+[evaluation/downtown_06__met_437854/cma_compensated/seed1] improved J=-1.926419 candidates=80 54.93s
+Saved 600 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_437854/cma_compensated/seed1 dA=-0.0537 dU=-1.1048
+[EVALUATED] evaluation/downtown_06__met_437854/cma_landscape/seed1 dA=+0.2998 dU=-1.1459
+[EVALUATED] evaluation/downtown_06__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 201/324] evaluation downtown_06__met_437854 seed=2 budget=80
+[evaluation/downtown_06__met_437854/risk/seed2] no_improvement J=0.999919 candidates=80 5.02s
+[evaluation/downtown_06__met_437854/cma_landscape/seed2] improved J=-2.056273 candidates=80 46.45s
+[evaluation/downtown_06__met_437854/cma_compensated/seed2] improved J=-2.011958 candidates=80 53.86s
+Saved 603 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_437854/cma_compensated/seed2 dA=-0.0331 dU=-1.3991
+[EVALUATED] evaluation/downtown_06__met_437854/cma_landscape/seed2 dA=+0.1408 dU=-1.3007
+[EVALUATED] evaluation/downtown_06__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 202/324] evaluation downtown_06__met_436121 seed=0 budget=80
+[evaluation/downtown_06__met_436121/risk/seed0] no_improvement J=0.999922 candidates=80 5.07s
+[evaluation/downtown_06__met_436121/cma_landscape/seed0] improved J=-2.037646 candidates=80 46.12s
+[evaluation/downtown_06__met_436121/cma_compensated/seed0] improved J=-2.040363 candidates=80 52.92s
+Saved 606 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_436121/cma_compensated/seed0 dA=+0.2536 dU=-0.4969
+[EVALUATED] evaluation/downtown_06__met_436121/cma_landscape/seed0 dA=+0.3105 dU=-0.3929
+[EVALUATED] evaluation/downtown_06__met_436121/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 203/324] evaluation downtown_06__met_436121 seed=1 budget=80
+[evaluation/downtown_06__met_436121/risk/seed1] no_improvement J=0.999922 candidates=80 5.04s
+[evaluation/downtown_06__met_436121/cma_landscape/seed1] improved J=-1.948425 candidates=80 46.05s
+[evaluation/downtown_06__met_436121/cma_compensated/seed1] improved J=-2.024009 candidates=80 52.71s
+Saved 609 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_436121/cma_compensated/seed1 dA=+0.2401 dU=-0.4498
+[EVALUATED] evaluation/downtown_06__met_436121/cma_landscape/seed1 dA=+0.1496 dU=-0.2917
+[EVALUATED] evaluation/downtown_06__met_436121/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 204/324] evaluation downtown_06__met_436121 seed=2 budget=80
+[evaluation/downtown_06__met_436121/risk/seed2] no_improvement J=0.999922 candidates=80 5.13s
+[evaluation/downtown_06__met_436121/cma_landscape/seed2] improved J=-1.998879 candidates=80 46.14s
+[evaluation/downtown_06__met_436121/cma_compensated/seed2] improved J=-2.040577 candidates=80 52.62s
+Saved 612 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_06__met_436121/cma_compensated/seed2 dA=+0.2662 dU=-0.4847
+[EVALUATED] evaluation/downtown_06__met_436121/cma_landscape/seed2 dA=+0.2312 dU=-0.3661
+[EVALUATED] evaluation/downtown_06__met_436121/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 205/324] evaluation downtown_07__met_436535 seed=0 budget=80
+[evaluation/downtown_07__met_436535/risk/seed0] improved J=0.993901 candidates=80 5.01s
+[evaluation/downtown_07__met_436535/cma_landscape/seed0] improved J=-1.403823 candidates=80 43.20s
+[evaluation/downtown_07__met_436535/cma_compensated/seed0] improved J=-1.422716 candidates=80 49.08s
+Saved 615 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_436535/cma_compensated/seed0 dA=+0.0112 dU=-0.6188
+[EVALUATED] evaluation/downtown_07__met_436535/cma_landscape/seed0 dA=-0.0674 dU=-0.6633
+[EVALUATED] evaluation/downtown_07__met_436535/risk/seed0 dA=-0.0190 dU=-0.3008
+[BATCH 206/324] evaluation downtown_07__met_436535 seed=1 budget=80
+[evaluation/downtown_07__met_436535/risk/seed1] improved J=0.993901 candidates=80 5.31s
+[evaluation/downtown_07__met_436535/cma_landscape/seed1] improved J=-1.457741 candidates=80 43.89s
+[evaluation/downtown_07__met_436535/cma_compensated/seed1] improved J=-1.444079 candidates=80 48.74s
+Saved 618 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_436535/cma_compensated/seed1 dA=+0.0041 dU=-0.7155
+[EVALUATED] evaluation/downtown_07__met_436535/cma_landscape/seed1 dA=+0.1309 dU=-0.5692
+[EVALUATED] evaluation/downtown_07__met_436535/risk/seed1 dA=-0.0190 dU=-0.3008
+[BATCH 207/324] evaluation downtown_07__met_436535 seed=2 budget=80
+[evaluation/downtown_07__met_436535/risk/seed2] improved J=0.993901 candidates=80 5.06s
+[evaluation/downtown_07__met_436535/cma_landscape/seed2] improved J=-1.438851 candidates=80 43.38s
+[evaluation/downtown_07__met_436535/cma_compensated/seed2] improved J=-1.457502 candidates=80 49.18s
+Saved 621 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_436535/cma_compensated/seed2 dA=-0.0947 dU=-0.9372
+[EVALUATED] evaluation/downtown_07__met_436535/cma_landscape/seed2 dA=-0.0360 dU=-0.7537
+[EVALUATED] evaluation/downtown_07__met_436535/risk/seed2 dA=-0.0190 dU=-0.3008
+[BATCH 208/324] evaluation downtown_07__met_45434 seed=0 budget=80
+[evaluation/downtown_07__met_45434/risk/seed0] improved J=0.974487 candidates=80 5.36s
+[evaluation/downtown_07__met_45434/cma_landscape/seed0] improved J=-1.272906 candidates=80 42.58s
+[evaluation/downtown_07__met_45434/cma_compensated/seed0] improved J=-1.389610 candidates=80 48.96s
+Saved 624 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_45434/cma_compensated/seed0 dA=-0.0866 dU=-1.2903
+[EVALUATED] evaluation/downtown_07__met_45434/cma_landscape/seed0 dA=-0.0026 dU=-0.6713
+[EVALUATED] evaluation/downtown_07__met_45434/risk/seed0 dA=+0.0973 dU=-0.0137
+[BATCH 209/324] evaluation downtown_07__met_45434 seed=1 budget=80
+[evaluation/downtown_07__met_45434/risk/seed1] improved J=0.974487 candidates=80 5.10s
+[evaluation/downtown_07__met_45434/cma_landscape/seed1] improved J=-1.368497 candidates=80 42.78s
+[evaluation/downtown_07__met_45434/cma_compensated/seed1] improved J=-1.476614 candidates=80 48.78s
+Saved 627 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_45434/cma_compensated/seed1 dA=+0.0527 dU=-1.4123
+[EVALUATED] evaluation/downtown_07__met_45434/cma_landscape/seed1 dA=+0.1062 dU=-0.8763
+[EVALUATED] evaluation/downtown_07__met_45434/risk/seed1 dA=+0.0973 dU=-0.0137
+[BATCH 210/324] evaluation downtown_07__met_45434 seed=2 budget=80
+[evaluation/downtown_07__met_45434/risk/seed2] improved J=0.974487 candidates=80 5.12s
+[evaluation/downtown_07__met_45434/cma_landscape/seed2] improved J=-1.402758 candidates=80 42.78s
+[evaluation/downtown_07__met_45434/cma_compensated/seed2] improved J=-1.381290 candidates=80 51.88s
+Saved 630 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_45434/cma_compensated/seed2 dA=-0.0154 dU=-1.1285
+[EVALUATED] evaluation/downtown_07__met_45434/cma_landscape/seed2 dA=+0.1462 dU=-0.9880
+[EVALUATED] evaluation/downtown_07__met_45434/risk/seed2 dA=+0.0973 dU=-0.0137
+[BATCH 211/324] evaluation downtown_07__met_437854 seed=0 budget=80
+[evaluation/downtown_07__met_437854/risk/seed0] no_improvement J=0.999907 candidates=80 5.05s
+[evaluation/downtown_07__met_437854/cma_landscape/seed0] improved J=-2.127273 candidates=80 42.94s
+[evaluation/downtown_07__met_437854/cma_compensated/seed0] improved J=-2.150933 candidates=80 48.96s
+Saved 633 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_437854/cma_compensated/seed0 dA=+0.3130 dU=+0.0052
+[EVALUATED] evaluation/downtown_07__met_437854/cma_landscape/seed0 dA=+0.2533 dU=+0.0040
+[EVALUATED] evaluation/downtown_07__met_437854/risk/seed0 dA=+0.0000 dU=+0.0000
+[BATCH 212/324] evaluation downtown_07__met_437854 seed=1 budget=80
+[evaluation/downtown_07__met_437854/risk/seed1] no_improvement J=0.999907 candidates=80 4.93s
+[evaluation/downtown_07__met_437854/cma_landscape/seed1] improved J=-2.129582 candidates=80 42.85s
+[evaluation/downtown_07__met_437854/cma_compensated/seed1] improved J=-2.134626 candidates=80 48.45s
+Saved 636 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_437854/cma_compensated/seed1 dA=+0.1595 dU=-0.1732
+[EVALUATED] evaluation/downtown_07__met_437854/cma_landscape/seed1 dA=+0.1429 dU=-0.1740
+[EVALUATED] evaluation/downtown_07__met_437854/risk/seed1 dA=+0.0000 dU=+0.0000
+[BATCH 213/324] evaluation downtown_07__met_437854 seed=2 budget=80
+[evaluation/downtown_07__met_437854/risk/seed2] no_improvement J=0.999907 candidates=80 5.01s
+[evaluation/downtown_07__met_437854/cma_landscape/seed2] improved J=-2.145380 candidates=80 43.33s
+[evaluation/downtown_07__met_437854/cma_compensated/seed2] improved J=-2.167417 candidates=80 49.51s
+Saved 639 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_437854/cma_compensated/seed2 dA=+0.4110 dU=+0.0916
+[EVALUATED] evaluation/downtown_07__met_437854/cma_landscape/seed2 dA=+0.2862 dU=-0.0152
+[EVALUATED] evaluation/downtown_07__met_437854/risk/seed2 dA=+0.0000 dU=+0.0000
+[BATCH 214/324] evaluation downtown_07__met_436121 seed=0 budget=80
+[evaluation/downtown_07__met_436121/risk/seed0] improved J=0.998777 candidates=80 5.13s
+[evaluation/downtown_07__met_436121/cma_landscape/seed0] improved J=-1.628582 candidates=80 42.93s
+[evaluation/downtown_07__met_436121/cma_compensated/seed0] improved J=-1.659658 candidates=80 49.18s
+Saved 642 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_436121/cma_compensated/seed0 dA=+0.4498 dU=-2.3509
+[EVALUATED] evaluation/downtown_07__met_436121/cma_landscape/seed0 dA=+0.4836 dU=-2.1721
+[EVALUATED] evaluation/downtown_07__met_436121/risk/seed0 dA=+0.1620 dU=-0.5539
+[BATCH 215/324] evaluation downtown_07__met_436121 seed=1 budget=80
+[evaluation/downtown_07__met_436121/risk/seed1] improved J=0.998777 candidates=80 5.13s
+[evaluation/downtown_07__met_436121/cma_landscape/seed1] improved J=-1.503143 candidates=80 43.53s
+[evaluation/downtown_07__met_436121/cma_compensated/seed1] improved J=-1.512050 candidates=80 49.32s
+Saved 645 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_436121/cma_compensated/seed1 dA=+0.4764 dU=-1.7140
+[EVALUATED] evaluation/downtown_07__met_436121/cma_landscape/seed1 dA=+0.4237 dU=-1.7797
+[EVALUATED] evaluation/downtown_07__met_436121/risk/seed1 dA=+0.1620 dU=-0.5539
+[BATCH 216/324] evaluation downtown_07__met_436121 seed=2 budget=80
+[evaluation/downtown_07__met_436121/risk/seed2] improved J=0.998777 candidates=80 5.04s
+[evaluation/downtown_07__met_436121/cma_landscape/seed2] improved J=-1.648640 candidates=80 43.08s
+[evaluation/downtown_07__met_436121/cma_compensated/seed2] improved J=-1.479546 candidates=80 49.46s
+Saved 648 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\evaluation
+[EVALUATED] evaluation/downtown_07__met_436121/cma_compensated/seed2 dA=+0.2924 dU=-1.8934
+[EVALUATED] evaluation/downtown_07__met_436121/cma_landscape/seed2 dA=+0.4187 dU=-2.3717
+[EVALUATED] evaluation/downtown_07__met_436121/risk/seed2 dA=+0.1620 dU=-0.5539
+[BATCH 217/324] pilot beach_01__met_436535 seed=0 budget=40
+[pilot/beach_01__met_436535/cma_compensated/seed0] improved J=-1.493351 candidates=40 25.89s
+Saved 1 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_436535/cma_compensated/seed0 dA=+0.0047 dU=-0.1968
+[BATCH 218/324] pilot beach_01__met_436535 seed=1 budget=40
+[pilot/beach_01__met_436535/cma_compensated/seed1] improved J=-1.507807 candidates=40 26.34s
+Saved 2 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_436535/cma_compensated/seed1 dA=+0.0255 dU=-0.2280
+[BATCH 219/324] pilot beach_01__met_436535 seed=2 budget=40
+[pilot/beach_01__met_436535/cma_compensated/seed2] improved J=-1.500137 candidates=40 26.38s
+Saved 3 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_436535/cma_compensated/seed2 dA=+0.0206 dU=-0.1971
+[BATCH 220/324] pilot beach_01__met_45434 seed=0 budget=40
+[pilot/beach_01__met_45434/cma_compensated/seed0] improved J=-1.423413 candidates=40 25.64s
+Saved 4 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_45434/cma_compensated/seed0 dA=+0.0547 dU=-0.1048
+[BATCH 221/324] pilot beach_01__met_45434 seed=1 budget=40
+[pilot/beach_01__met_45434/cma_compensated/seed1] improved J=-1.436185 candidates=40 25.48s
+Saved 5 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_45434/cma_compensated/seed1 dA=+0.1105 dU=-0.0884
+[BATCH 222/324] pilot beach_01__met_45434 seed=2 budget=40
+[pilot/beach_01__met_45434/cma_compensated/seed2] improved J=-1.437654 candidates=40 25.75s
+Saved 6 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_45434/cma_compensated/seed2 dA=+0.0608 dU=-0.1549
+[BATCH 223/324] pilot beach_01__met_437854 seed=0 budget=40
+[pilot/beach_01__met_437854/cma_compensated/seed0] improved J=-1.750684 candidates=40 25.91s
+Saved 7 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_437854/cma_compensated/seed0 dA=+0.0879 dU=-0.1020
+[BATCH 224/324] pilot beach_01__met_437854 seed=1 budget=40
+[pilot/beach_01__met_437854/cma_compensated/seed1] improved J=-1.754364 candidates=40 26.58s
+Saved 8 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_437854/cma_compensated/seed1 dA=+0.0602 dU=-0.1600
+[BATCH 225/324] pilot beach_01__met_437854 seed=2 budget=40
+[pilot/beach_01__met_437854/cma_compensated/seed2] improved J=-1.777791 candidates=40 25.95s
+Saved 9 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_437854/cma_compensated/seed2 dA=+0.1158 dU=-0.1754
+[BATCH 226/324] pilot beach_01__met_436121 seed=0 budget=40
+[pilot/beach_01__met_436121/cma_compensated/seed0] improved J=-1.621297 candidates=40 26.27s
+Saved 10 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_436121/cma_compensated/seed0 dA=-0.1083 dU=-0.5738
+[BATCH 227/324] pilot beach_01__met_436121 seed=1 budget=40
+[pilot/beach_01__met_436121/cma_compensated/seed1] improved J=-1.616052 candidates=40 26.17s
+Saved 11 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_436121/cma_compensated/seed1 dA=-0.1164 dU=-0.5732
+[BATCH 228/324] pilot beach_01__met_436121 seed=2 budget=40
+[pilot/beach_01__met_436121/cma_compensated/seed2] improved J=-1.628440 candidates=40 25.61s
+Saved 12 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/beach_01__met_436121/cma_compensated/seed2 dA=-0.0612 dU=-0.5270
+[BATCH 229/324] pilot mountain_01__met_436535 seed=0 budget=40
+[pilot/mountain_01__met_436535/cma_compensated/seed0] improved J=-1.902333 candidates=40 24.00s
+Saved 13 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_436535/cma_compensated/seed0 dA=+0.0780 dU=-0.6553
+[BATCH 230/324] pilot mountain_01__met_436535 seed=1 budget=40
+[pilot/mountain_01__met_436535/cma_compensated/seed1] improved J=-1.920282 candidates=40 24.23s
+Saved 14 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_436535/cma_compensated/seed1 dA=+0.1413 dU=-0.6309
+[BATCH 231/324] pilot mountain_01__met_436535 seed=2 budget=40
+[pilot/mountain_01__met_436535/cma_compensated/seed2] improved J=-1.946896 candidates=40 24.28s
+Saved 15 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_436535/cma_compensated/seed2 dA=+0.1775 dU=-0.6813
+[BATCH 232/324] pilot mountain_01__met_45434 seed=0 budget=40
+[pilot/mountain_01__met_45434/cma_compensated/seed0] improved J=-1.727349 candidates=40 24.01s
+Saved 16 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_45434/cma_compensated/seed0 dA=+0.0610 dU=-0.3781
+[BATCH 233/324] pilot mountain_01__met_45434 seed=1 budget=40
+[pilot/mountain_01__met_45434/cma_compensated/seed1] improved J=-1.773963 candidates=40 23.88s
+Saved 17 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_45434/cma_compensated/seed1 dA=+0.1271 dU=-0.4479
+[BATCH 234/324] pilot mountain_01__met_45434 seed=2 budget=40
+[pilot/mountain_01__met_45434/cma_compensated/seed2] improved J=-1.737287 candidates=40 24.19s
+Saved 18 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_45434/cma_compensated/seed2 dA=+0.0354 dU=-0.4223
+[BATCH 235/324] pilot mountain_01__met_437854 seed=0 budget=40
+[pilot/mountain_01__met_437854/cma_compensated/seed0] improved J=-2.120649 candidates=40 23.88s
+Saved 19 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_437854/cma_compensated/seed0 dA=+0.3813 dU=-0.0099
+[BATCH 236/324] pilot mountain_01__met_437854 seed=1 budget=40
+[pilot/mountain_01__met_437854/cma_compensated/seed1] improved J=-2.098012 candidates=40 24.11s
+Saved 20 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_437854/cma_compensated/seed1 dA=+0.2951 dU=-0.0525
+[BATCH 237/324] pilot mountain_01__met_437854 seed=2 budget=40
+[pilot/mountain_01__met_437854/cma_compensated/seed2] improved J=-2.088603 candidates=40 23.94s
+Saved 21 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_437854/cma_compensated/seed2 dA=+0.2804 dU=-0.0356
+[BATCH 238/324] pilot mountain_01__met_436121 seed=0 budget=40
+[pilot/mountain_01__met_436121/cma_compensated/seed0] improved J=-2.041353 candidates=40 24.08s
+Saved 22 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_436121/cma_compensated/seed0 dA=+0.1469 dU=-0.5655
+[BATCH 239/324] pilot mountain_01__met_436121 seed=1 budget=40
+[pilot/mountain_01__met_436121/cma_compensated/seed1] improved J=-1.978385 candidates=40 24.14s
+Saved 23 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_436121/cma_compensated/seed1 dA=+0.0635 dU=-0.4507
+[BATCH 240/324] pilot mountain_01__met_436121 seed=2 budget=40
+[pilot/mountain_01__met_436121/cma_compensated/seed2] improved J=-2.026770 candidates=40 24.12s
+Saved 24 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/mountain_01__met_436121/cma_compensated/seed2 dA=+0.1205 dU=-0.5526
+[BATCH 241/324] pilot downtown_01__met_436535 seed=0 budget=40
+[pilot/downtown_01__met_436535/cma_compensated/seed0] improved J=-1.769926 candidates=40 25.91s
+Saved 25 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_436535/cma_compensated/seed0 dA=-0.0807 dU=-1.3980
+[BATCH 242/324] pilot downtown_01__met_436535 seed=1 budget=40
+[pilot/downtown_01__met_436535/cma_compensated/seed1] improved J=-1.663495 candidates=40 26.00s
+Saved 26 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_436535/cma_compensated/seed1 dA=+0.1423 dU=-0.6076
+[BATCH 243/324] pilot downtown_01__met_436535 seed=2 budget=40
+[pilot/downtown_01__met_436535/cma_compensated/seed2] improved J=-1.624888 candidates=40 26.05s
+Saved 27 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_436535/cma_compensated/seed2 dA=+0.0280 dU=-0.6412
+[BATCH 244/324] pilot downtown_01__met_45434 seed=0 budget=40
+[pilot/downtown_01__met_45434/cma_compensated/seed0] improved J=-1.656971 candidates=40 25.98s
+Saved 28 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_45434/cma_compensated/seed0 dA=+0.2412 dU=-0.3818
+[BATCH 245/324] pilot downtown_01__met_45434 seed=1 budget=40
+[pilot/downtown_01__met_45434/cma_compensated/seed1] improved J=-1.667887 candidates=40 26.24s
+Saved 29 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_45434/cma_compensated/seed1 dA=+0.2820 dU=-0.3852
+[BATCH 246/324] pilot downtown_01__met_45434 seed=2 budget=40
+[pilot/downtown_01__met_45434/cma_compensated/seed2] improved J=-1.652240 candidates=40 26.07s
+Saved 30 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_45434/cma_compensated/seed2 dA=+0.2830 dU=-0.3048
+[BATCH 247/324] pilot downtown_01__met_437854 seed=0 budget=40
+[pilot/downtown_01__met_437854/cma_compensated/seed0] improved J=-2.204985 candidates=40 26.04s
+Saved 31 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_437854/cma_compensated/seed0 dA=+0.4124 dU=-0.2272
+[BATCH 248/324] pilot downtown_01__met_437854 seed=1 budget=40
+[pilot/downtown_01__met_437854/cma_compensated/seed1] improved J=-2.111759 candidates=40 25.56s
+Saved 32 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_437854/cma_compensated/seed1 dA=+0.1880 dU=-0.2003
+[BATCH 249/324] pilot downtown_01__met_437854 seed=2 budget=40
+[pilot/downtown_01__met_437854/cma_compensated/seed2] improved J=-2.077145 candidates=40 26.06s
+Saved 33 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_437854/cma_compensated/seed2 dA=+0.1054 dU=-0.1878
+[BATCH 250/324] pilot downtown_01__met_436121 seed=0 budget=40
+[pilot/downtown_01__met_436121/cma_compensated/seed0] improved J=-1.931506 candidates=40 26.21s
+Saved 34 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_436121/cma_compensated/seed0 dA=-0.0513 dU=-0.4665
+[BATCH 251/324] pilot downtown_01__met_436121 seed=1 budget=40
+[pilot/downtown_01__met_436121/cma_compensated/seed1] improved J=-1.959775 candidates=40 26.02s
+Saved 35 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_436121/cma_compensated/seed1 dA=+0.0738 dU=-0.3802
+[BATCH 252/324] pilot downtown_01__met_436121 seed=2 budget=40
+[pilot/downtown_01__met_436121/cma_compensated/seed2] improved J=-1.899182 candidates=40 25.60s
+Saved 36 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget40\pilot
+[EVALUATED] pilot/downtown_01__met_436121/cma_compensated/seed2 dA=-0.0939 dU=-0.4052
+[BATCH 253/324] pilot beach_01__met_436535 seed=0 budget=80
+[pilot/beach_01__met_436535/cma_compensated/seed0] improved J=-1.540344 candidates=80 49.01s
+Saved 1 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_436535/cma_compensated/seed0 dA=+0.0769 dU=-0.2755
+[BATCH 254/324] pilot beach_01__met_436535 seed=1 budget=80
+[pilot/beach_01__met_436535/cma_compensated/seed1] improved J=-1.531015 candidates=80 48.50s
+Saved 2 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_436535/cma_compensated/seed1 dA=+0.0952 dU=-0.2181
+[BATCH 255/324] pilot beach_01__met_436535 seed=2 budget=80
+[pilot/beach_01__met_436535/cma_compensated/seed2] improved J=-1.536046 candidates=80 48.16s
+Saved 3 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_436535/cma_compensated/seed2 dA=+0.0457 dU=-0.3044
+[BATCH 256/324] pilot beach_01__met_45434 seed=0 budget=80
+[pilot/beach_01__met_45434/cma_compensated/seed0] improved J=-1.466207 candidates=80 48.24s
+Saved 4 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_45434/cma_compensated/seed0 dA=+0.1776 dU=-0.0929
+[BATCH 257/324] pilot beach_01__met_45434 seed=1 budget=80
+[pilot/beach_01__met_45434/cma_compensated/seed1] improved J=-1.493867 candidates=80 48.47s
+Saved 5 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_45434/cma_compensated/seed1 dA=+0.1646 dU=-0.2263
+[BATCH 258/324] pilot beach_01__met_45434 seed=2 budget=80
+[pilot/beach_01__met_45434/cma_compensated/seed2] improved J=-1.479751 candidates=80 48.25s
+Saved 6 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_45434/cma_compensated/seed2 dA=+0.1759 dU=-0.1530
+[BATCH 259/324] pilot beach_01__met_437854 seed=0 budget=80
+[pilot/beach_01__met_437854/cma_compensated/seed0] improved J=-1.768307 candidates=80 48.79s
+Saved 7 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_437854/cma_compensated/seed0 dA=+0.1203 dU=-0.1249
+[BATCH 260/324] pilot beach_01__met_437854 seed=1 budget=80
+[pilot/beach_01__met_437854/cma_compensated/seed1] improved J=-1.784540 candidates=80 48.08s
+Saved 8 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_437854/cma_compensated/seed1 dA=+0.1167 dU=-0.1939
+[BATCH 261/324] pilot beach_01__met_437854 seed=2 budget=80
+[pilot/beach_01__met_437854/cma_compensated/seed2] improved J=-1.810156 candidates=80 48.16s
+Saved 9 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_437854/cma_compensated/seed2 dA=+0.1841 dU=-0.2046
+[BATCH 262/324] pilot beach_01__met_436121 seed=0 budget=80
+[pilot/beach_01__met_436121/cma_compensated/seed0] improved J=-1.649435 candidates=80 48.70s
+Saved 10 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_436121/cma_compensated/seed0 dA=-0.0419 dU=-0.5828
+[BATCH 263/324] pilot beach_01__met_436121 seed=1 budget=80
+[pilot/beach_01__met_436121/cma_compensated/seed1] improved J=-1.630624 candidates=80 48.54s
+Saved 11 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_436121/cma_compensated/seed1 dA=-0.1111 dU=-0.6263
+[BATCH 264/324] pilot beach_01__met_436121 seed=2 budget=80
+[pilot/beach_01__met_436121/cma_compensated/seed2] improved J=-1.639502 candidates=80 48.50s
+Saved 12 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/beach_01__met_436121/cma_compensated/seed2 dA=-0.0404 dU=-0.5393
+[BATCH 265/324] pilot mountain_01__met_436535 seed=0 budget=80
+[pilot/mountain_01__met_436535/cma_compensated/seed0] improved J=-1.964909 candidates=80 44.46s
+Saved 13 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_436535/cma_compensated/seed0 dA=+0.1700 dU=-0.7642
+[BATCH 266/324] pilot mountain_01__met_436535 seed=1 budget=80
+[pilot/mountain_01__met_436535/cma_compensated/seed1] improved J=-1.988373 candidates=80 44.88s
+Saved 14 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_436535/cma_compensated/seed1 dA=+0.1776 dU=-0.8459
+[BATCH 267/324] pilot mountain_01__met_436535 seed=2 budget=80
+[pilot/mountain_01__met_436535/cma_compensated/seed2] improved J=-1.991436 candidates=80 44.51s
+Saved 15 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_436535/cma_compensated/seed2 dA=+0.2011 dU=-0.8246
+[BATCH 268/324] pilot mountain_01__met_45434 seed=0 budget=80
+[pilot/mountain_01__met_45434/cma_compensated/seed0] improved J=-1.787327 candidates=80 45.21s
+Saved 16 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_45434/cma_compensated/seed0 dA=+0.0891 dU=-0.5775
+[BATCH 269/324] pilot mountain_01__met_45434 seed=1 budget=80
+[pilot/mountain_01__met_45434/cma_compensated/seed1] improved J=-1.826744 candidates=80 43.52s
+Saved 17 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_45434/cma_compensated/seed1 dA=+0.1886 dU=-0.5893
+[BATCH 270/324] pilot mountain_01__met_45434 seed=2 budget=80
+[pilot/mountain_01__met_45434/cma_compensated/seed2] improved J=-1.792792 candidates=80 44.81s
+Saved 18 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_45434/cma_compensated/seed2 dA=+0.0705 dU=-0.6378
+[BATCH 271/324] pilot mountain_01__met_437854 seed=0 budget=80
+[pilot/mountain_01__met_437854/cma_compensated/seed0] improved J=-2.146528 candidates=80 44.38s
+Saved 19 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_437854/cma_compensated/seed0 dA=+0.4492 dU=-0.0037
+[BATCH 272/324] pilot mountain_01__met_437854 seed=1 budget=80
+[pilot/mountain_01__met_437854/cma_compensated/seed1] improved J=-2.108287 candidates=80 44.10s
+Saved 20 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_437854/cma_compensated/seed1 dA=+0.3561 dU=-0.0014
+[BATCH 273/324] pilot mountain_01__met_437854 seed=2 budget=80
+[pilot/mountain_01__met_437854/cma_compensated/seed2] improved J=-2.136716 candidates=80 44.28s
+Saved 21 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_437854/cma_compensated/seed2 dA=+0.4288 dU=+0.0005
+[BATCH 274/324] pilot mountain_01__met_436121 seed=0 budget=80
+[pilot/mountain_01__met_436121/cma_compensated/seed0] improved J=-2.094393 candidates=80 44.87s
+Saved 22 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_436121/cma_compensated/seed0 dA=+0.2576 dU=-0.6017
+[BATCH 275/324] pilot mountain_01__met_436121 seed=1 budget=80
+[pilot/mountain_01__met_436121/cma_compensated/seed1] improved J=-2.066586 candidates=80 44.45s
+Saved 23 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_436121/cma_compensated/seed1 dA=+0.2158 dU=-0.5603
+[BATCH 276/324] pilot mountain_01__met_436121 seed=2 budget=80
+[pilot/mountain_01__met_436121/cma_compensated/seed2] improved J=-2.082800 candidates=80 44.34s
+Saved 24 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/mountain_01__met_436121/cma_compensated/seed2 dA=+0.2342 dU=-0.5936
+[BATCH 277/324] pilot downtown_01__met_436535 seed=0 budget=80
+[pilot/downtown_01__met_436535/cma_compensated/seed0] improved J=-1.925550 candidates=80 48.27s
+Saved 25 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_436535/cma_compensated/seed0 dA=+0.1356 dU=-1.6728
+[BATCH 278/324] pilot downtown_01__met_436535 seed=1 budget=80
+[pilot/downtown_01__met_436535/cma_compensated/seed1] improved J=-1.877015 candidates=80 47.94s
+Saved 26 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_436535/cma_compensated/seed1 dA=+0.1085 dU=-1.5208
+[BATCH 279/324] pilot downtown_01__met_436535 seed=2 budget=80
+[pilot/downtown_01__met_436535/cma_compensated/seed2] improved J=-1.788949 candidates=80 48.06s
+Saved 27 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_436535/cma_compensated/seed2 dA=-0.0523 dU=-1.4187
+[BATCH 280/324] pilot downtown_01__met_45434 seed=0 budget=80
+[pilot/downtown_01__met_45434/cma_compensated/seed0] improved J=-1.672892 candidates=80 47.44s
+Saved 28 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_45434/cma_compensated/seed0 dA=+0.3286 dU=-0.3373
+[BATCH 281/324] pilot downtown_01__met_45434 seed=1 budget=80
+[pilot/downtown_01__met_45434/cma_compensated/seed1] improved J=-1.787435 candidates=80 47.61s
+Saved 29 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_45434/cma_compensated/seed1 dA=+0.5749 dU=-0.3792
+[BATCH 282/324] pilot downtown_01__met_45434 seed=2 budget=80
+[pilot/downtown_01__met_45434/cma_compensated/seed2] improved J=-1.697035 candidates=80 48.56s
+Saved 30 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_45434/cma_compensated/seed2 dA=+0.2945 dU=-0.4709
+[BATCH 283/324] pilot downtown_01__met_437854 seed=0 budget=80
+[pilot/downtown_01__met_437854/cma_compensated/seed0] improved J=-2.204985 candidates=80 47.43s
+Saved 31 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_437854/cma_compensated/seed0 dA=+0.4124 dU=-0.2272
+[BATCH 284/324] pilot downtown_01__met_437854 seed=1 budget=80
+[pilot/downtown_01__met_437854/cma_compensated/seed1] improved J=-2.173998 candidates=80 47.70s
+Saved 32 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_437854/cma_compensated/seed1 dA=+0.3369 dU=-0.2208
+[BATCH 285/324] pilot downtown_01__met_437854 seed=2 budget=80
+[pilot/downtown_01__met_437854/cma_compensated/seed2] improved J=-2.129571 candidates=80 48.18s
+Saved 33 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_437854/cma_compensated/seed2 dA=+0.2655 dU=-0.1507
+[BATCH 286/324] pilot downtown_01__met_436121 seed=0 budget=80
+[pilot/downtown_01__met_436121/cma_compensated/seed0] improved J=-2.010160 candidates=80 48.04s
+Saved 34 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_436121/cma_compensated/seed0 dA=+0.1133 dU=-0.5225
+[BATCH 287/324] pilot downtown_01__met_436121 seed=1 budget=80
+[pilot/downtown_01__met_436121/cma_compensated/seed1] improved J=-1.991762 candidates=80 48.55s
+Saved 35 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_436121/cma_compensated/seed1 dA=+0.1904 dU=-0.3249
+[BATCH 288/324] pilot downtown_01__met_436121 seed=2 budget=80
+[pilot/downtown_01__met_436121/cma_compensated/seed2] improved J=-1.959479 candidates=80 48.41s
+Saved 36 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget80\pilot
+[EVALUATED] pilot/downtown_01__met_436121/cma_compensated/seed2 dA=-0.0606 dU=-0.5946
+[BATCH 289/324] pilot beach_01__met_436535 seed=0 budget=160
+[pilot/beach_01__met_436535/cma_compensated/seed0] improved J=-1.553678 candidates=160 93.15s
+Saved 1 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_436535/cma_compensated/seed0 dA=+0.1206 dU=-0.2632
+[BATCH 290/324] pilot beach_01__met_436535 seed=1 budget=160
+[pilot/beach_01__met_436535/cma_compensated/seed1] improved J=-1.552972 candidates=160 94.01s
+Saved 2 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_436535/cma_compensated/seed1 dA=+0.1277 dU=-0.2543
+[BATCH 291/324] pilot beach_01__met_436535 seed=2 budget=160
+[pilot/beach_01__met_436535/cma_compensated/seed2] improved J=-1.549319 candidates=160 91.95s
+Saved 3 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_436535/cma_compensated/seed2 dA=+0.1082 dU=-0.2639
+[BATCH 292/324] pilot beach_01__met_45434 seed=0 budget=160
+[pilot/beach_01__met_45434/cma_compensated/seed0] improved J=-1.507559 candidates=160 92.43s
+Saved 4 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_45434/cma_compensated/seed0 dA=+0.1998 dU=-0.2120
+[BATCH 293/324] pilot beach_01__met_45434 seed=1 budget=160
+[pilot/beach_01__met_45434/cma_compensated/seed1] improved J=-1.535743 candidates=160 93.05s
+Saved 5 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_45434/cma_compensated/seed1 dA=+0.2425 dU=-0.2684
+[BATCH 294/324] pilot beach_01__met_45434 seed=2 budget=160
+[pilot/beach_01__met_45434/cma_compensated/seed2] improved J=-1.507516 candidates=160 92.40s
+Saved 6 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_45434/cma_compensated/seed2 dA=+0.2087 dU=-0.2045
+[BATCH 295/324] pilot beach_01__met_437854 seed=0 budget=160
+[pilot/beach_01__met_437854/cma_compensated/seed0] improved J=-1.798739 candidates=160 92.99s
+Saved 7 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_437854/cma_compensated/seed0 dA=+0.2236 dU=-0.0854
+[BATCH 296/324] pilot beach_01__met_437854 seed=1 budget=160
+[pilot/beach_01__met_437854/cma_compensated/seed1] improved J=-1.808663 candidates=160 93.50s
+Saved 8 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_437854/cma_compensated/seed1 dA=+0.1877 dU=-0.1804
+[BATCH 297/324] pilot beach_01__met_437854 seed=2 budget=160
+[pilot/beach_01__met_437854/cma_compensated/seed2] improved J=-1.828714 candidates=160 92.76s
+Saved 9 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_437854/cma_compensated/seed2 dA=+0.2885 dU=-0.1034
+[BATCH 298/324] pilot beach_01__met_436121 seed=0 budget=160
+[pilot/beach_01__met_436121/cma_compensated/seed0] improved J=-1.670500 candidates=160 94.05s
+Saved 10 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_436121/cma_compensated/seed0 dA=-0.0318 dU=-0.6566
+[BATCH 299/324] pilot beach_01__met_436121 seed=1 budget=160
+[pilot/beach_01__met_436121/cma_compensated/seed1] improved J=-1.643323 candidates=160 92.92s
+Saved 11 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_436121/cma_compensated/seed1 dA=-0.0960 dU=-0.6567
+[BATCH 300/324] pilot beach_01__met_436121 seed=2 budget=160
+[pilot/beach_01__met_436121/cma_compensated/seed2] improved J=-1.654418 candidates=160 92.77s
+Saved 12 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/beach_01__met_436121/cma_compensated/seed2 dA=-0.0465 dU=-0.6110
+[BATCH 301/324] pilot mountain_01__met_436535 seed=0 budget=160
+[pilot/mountain_01__met_436535/cma_compensated/seed0] improved J=-2.020381 candidates=160 85.58s
+Saved 13 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_436535/cma_compensated/seed0 dA=+0.2413 dU=-0.8764
+[BATCH 302/324] pilot mountain_01__met_436535 seed=1 budget=160
+[pilot/mountain_01__met_436535/cma_compensated/seed1] improved J=-2.026322 candidates=160 85.41s
+Saved 14 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_436535/cma_compensated/seed1 dA=+0.2615 dU=-0.8696
+[BATCH 303/324] pilot mountain_01__met_436535 seed=2 budget=160
+[pilot/mountain_01__met_436535/cma_compensated/seed2] improved J=-2.031578 candidates=160 85.92s
+Saved 15 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_436535/cma_compensated/seed2 dA=+0.2903 dU=-0.8430
+[BATCH 304/324] pilot mountain_01__met_45434 seed=0 budget=160
+[pilot/mountain_01__met_45434/cma_compensated/seed0] improved J=-1.900045 candidates=160 84.82s
+Saved 16 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_45434/cma_compensated/seed0 dA=+0.2121 dU=-0.8160
+[BATCH 305/324] pilot mountain_01__met_45434 seed=1 budget=160
+[pilot/mountain_01__met_45434/cma_compensated/seed1] improved J=-1.914931 candidates=160 85.37s
+Saved 17 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_45434/cma_compensated/seed1 dA=+0.2079 dU=-0.8846
+[BATCH 306/324] pilot mountain_01__met_45434 seed=2 budget=160
+[pilot/mountain_01__met_45434/cma_compensated/seed2] improved J=-1.920863 candidates=160 85.03s
+Saved 18 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_45434/cma_compensated/seed2 dA=+0.2101 dU=-0.9251
+[BATCH 307/324] pilot mountain_01__met_437854 seed=0 budget=160
+[pilot/mountain_01__met_437854/cma_compensated/seed0] improved J=-2.146528 candidates=160 85.43s
+Saved 19 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_437854/cma_compensated/seed0 dA=+0.4492 dU=-0.0037
+[BATCH 308/324] pilot mountain_01__met_437854 seed=1 budget=160
+[pilot/mountain_01__met_437854/cma_compensated/seed1] improved J=-2.123220 candidates=160 84.48s
+Saved 20 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_437854/cma_compensated/seed1 dA=+0.3861 dU=-0.0127
+[BATCH 309/324] pilot mountain_01__met_437854 seed=2 budget=160
+[pilot/mountain_01__met_437854/cma_compensated/seed2] improved J=-2.149411 candidates=160 84.91s
+Saved 21 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_437854/cma_compensated/seed2 dA=+0.4539 dU=-0.0117
+[BATCH 310/324] pilot mountain_01__met_436121 seed=0 budget=160
+[pilot/mountain_01__met_436121/cma_compensated/seed0] improved J=-2.146641 candidates=160 85.58s
+Saved 22 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_436121/cma_compensated/seed0 dA=+0.4136 dU=-0.5601
+[BATCH 311/324] pilot mountain_01__met_436121 seed=1 budget=160
+[pilot/mountain_01__met_436121/cma_compensated/seed1] improved J=-2.130641 candidates=160 85.40s
+Saved 23 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_436121/cma_compensated/seed1 dA=+0.3995 dU=-0.5197
+[BATCH 312/324] pilot mountain_01__met_436121 seed=2 budget=160
+[pilot/mountain_01__met_436121/cma_compensated/seed2] improved J=-2.119370 candidates=160 86.08s
+Saved 24 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/mountain_01__met_436121/cma_compensated/seed2 dA=+0.3224 dU=-0.5998
+[BATCH 313/324] pilot downtown_01__met_436535 seed=0 budget=160
+[pilot/downtown_01__met_436535/cma_compensated/seed0] improved J=-2.101881 candidates=160 92.99s
+Saved 25 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_436535/cma_compensated/seed0 dA=+0.4021 dU=-1.9592
+[BATCH 314/324] pilot downtown_01__met_436535 seed=1 budget=160
+[pilot/downtown_01__met_436535/cma_compensated/seed1] improved J=-2.008312 candidates=160 92.36s
+Saved 26 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_436535/cma_compensated/seed1 dA=+0.3102 dU=-1.7182
+[BATCH 315/324] pilot downtown_01__met_436535 seed=2 budget=160
+[pilot/downtown_01__met_436535/cma_compensated/seed2] improved J=-1.951559 candidates=160 93.42s
+Saved 27 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_436535/cma_compensated/seed2 dA=+0.2058 dU=-1.6574
+[BATCH 316/324] pilot downtown_01__met_45434 seed=0 budget=160
+[pilot/downtown_01__met_45434/cma_compensated/seed0] improved J=-1.762893 candidates=160 92.64s
+Saved 28 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_45434/cma_compensated/seed0 dA=+0.4602 dU=-0.4593
+[BATCH 317/324] pilot downtown_01__met_45434 seed=1 budget=160
+[pilot/downtown_01__met_45434/cma_compensated/seed1] improved J=-1.790720 candidates=160 92.90s
+Saved 29 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_45434/cma_compensated/seed1 dA=+0.5913 dU=-0.3832
+[BATCH 318/324] pilot downtown_01__met_45434 seed=2 budget=160
+[pilot/downtown_01__met_45434/cma_compensated/seed2] improved J=-1.732020 candidates=160 92.50s
+Saved 30 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_45434/cma_compensated/seed2 dA=+0.3168 dU=-0.5659
+[BATCH 319/324] pilot downtown_01__met_437854 seed=0 budget=160
+[pilot/downtown_01__met_437854/cma_compensated/seed0] improved J=-2.205333 candidates=160 92.71s
+Saved 31 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_437854/cma_compensated/seed0 dA=+0.4050 dU=-0.2476
+[BATCH 320/324] pilot downtown_01__met_437854 seed=1 budget=160
+[pilot/downtown_01__met_437854/cma_compensated/seed1] improved J=-2.189088 candidates=160 92.66s
+Saved 32 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_437854/cma_compensated/seed1 dA=+0.3759 dU=-0.2147
+[BATCH 321/324] pilot downtown_01__met_437854 seed=2 budget=160
+[pilot/downtown_01__met_437854/cma_compensated/seed2] improved J=-2.160605 candidates=160 91.73s
+Saved 33 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_437854/cma_compensated/seed2 dA=+0.3537 dU=-0.1366
+[BATCH 322/324] pilot downtown_01__met_436121 seed=0 budget=160
+[pilot/downtown_01__met_436121/cma_compensated/seed0] improved J=-2.051051 candidates=160 92.49s
+Saved 34 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_436121/cma_compensated/seed0 dA=+0.1343 dU=-0.6515
+[BATCH 323/324] pilot downtown_01__met_436121 seed=1 budget=160
+[pilot/downtown_01__met_436121/cma_compensated/seed1] improved J=-2.033654 candidates=160 93.18s
+Saved 35 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_436121/cma_compensated/seed1 dA=+0.2143 dU=-0.4566
+[BATCH 324/324] pilot downtown_01__met_436121 seed=2 budget=160
+[pilot/downtown_01__met_436121/cma_compensated/seed2] improved J=-2.054800 candidates=160 92.79s
+Saved 36 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-gpu-20261130\budget160\pilot
+[EVALUATED] pilot/downtown_01__met_436121/cma_compensated/seed2 dA=+0.1597 dU=-0.6310
+[COMPLETE] Main study, final evaluation and all scheduled reports finished.

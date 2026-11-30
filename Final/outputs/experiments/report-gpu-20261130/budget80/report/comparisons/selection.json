@@ -1,0 +1,119 @@
+[
+  {
+    "scene": "beach",
+    "role": "largest_U_reduction",
+    "pair_id": "beach_01__met_436121",
+    "seed": 0,
+    "crop_box": [
+      210,
+      384,
+      338,
+      512
+    ],
+    "file": "comparisons/beach_largest_U_reduction.png"
+  },
+  {
+    "scene": "beach",
+    "role": "median_U_change",
+    "pair_id": "beach_01__met_437854",
+    "seed": 0,
+    "crop_box": [
+      384,
+      0,
+      512,
+      128
+    ],
+    "file": "comparisons/beach_median_U_change.png"
+  },
+  {
+    "scene": "beach",
+    "role": "least_U_reduction",
+    "pair_id": "beach_01__met_45434",
+    "seed": 0,
+    "crop_box": [
+      384,
+      248,
+      512,
+      376
+    ],
+    "file": "comparisons/beach_least_U_reduction.png"
+  },
+  {
+    "scene": "downtown",
+    "role": "largest_U_reduction",
+    "pair_id": "downtown_01__met_436535",
+    "seed": 0,
+    "crop_box": [
+      0,
+      65,
+      128,
+      193
+    ],
+    "file": "comparisons/downtown_largest_U_reduction.png"
+  },
+  {
+    "scene": "downtown",
+    "role": "median_U_change",
+    "pair_id": "downtown_01__met_45434",
+    "seed": 0,
+    "crop_box": [
+      344,
+      384,
+      472,
+      512
+    ],
+    "file": "comparisons/downtown_median_U_change.png"
+  },
+  {
+    "scene": "downtown",
+    "role": "least_U_reduction",
+    "pair_id": "downtown_01__met_437854",
+    "seed": 0,
+    "crop_box": [
+      316,
+      236,
+      444,
+      364
+    ],
+    "file": "comparisons/downtown_least_U_reduction.png"
+  },
+  {
+    "scene": "mountain",
+    "role": "largest_U_reduction",
+    "pair_id": "mountain_01__met_436535",
+    "seed": 0,
+    "crop_box": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "file": "comparisons/mountain_largest_U_reduction.png"
+  },
+  {
+    "scene": "mountain",
+    "role": "median_U_change",
+    "pair_id": "mountain_01__met_45434",
+    "seed": 0,
+    "crop_box": [
+      384,
+      384,
+      512,
+      512
+    ],
+    "file": "comparisons/mountain_median_U_change.png"
+  },
+  {
+    "scene": "mountain",
+    "role": "least_U_reduction",
+    "pair_id": "mountain_01__met_437854",
+    "seed": 0,
+    "crop_box": [
+      0,
+      253,
+      128,
+      381
+    ],
+    "file": "comparisons/mountain_least_U_reduction.png"
+  }
+]

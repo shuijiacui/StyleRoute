@@ -1,0 +1,1481 @@
+{
+  "scope": "Report, figures, metrics, raw trajectories and metadata; full per-run image/tensor artifacts remain local.",
+  "archives": [
+    {
+      "file": "records/main_search_records.zip",
+      "record_files": 1656,
+      "bytes": 11533709
+    },
+    {
+      "file": "records/budget40_search_records.zip",
+      "record_files": 132,
+      "bytes": 504054
+    },
+    {
+      "file": "records/budget80_search_records.zip",
+      "record_files": 132,
+      "bytes": 875663
+    },
+    {
+      "file": "records/budget160_search_records.zip",
+      "record_files": 132,
+      "bytes": 1613214
+    }
+  ],
+  "files": [
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/pilot/runs.csv",
+      "bytes": 33871,
+      "sha256": "c3c2cc0c9e4944b74825a64b13d32278ab4176720d9519e4129cf3d83ec49e6a",
+      "git_blob_sha": "135c018a5ca7e166bca4b96fc4c9735d93ffd5d1"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/pilot/summary.json",
+      "bytes": 56644,
+      "sha256": "fc8038833d2a19354171ea6c07d93fe1ff78f425dfa1139d0576e045218701f0",
+      "git_blob_sha": "97e778c78f3a680e66afd855bd5642d0fcc48461"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/comparisons/beach_largest_U_reduction.png",
+      "bytes": 875160,
+      "sha256": "8c73d51b7a1fd6b950eb5326d7c8a24c56a23bbbfe6725a032e2843690ccb4c4",
+      "git_blob_sha": "ebaa6b0a5d42f399132d58dd93123d52cb0501ed"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/comparisons/beach_least_U_reduction.png",
+      "bytes": 827192,
+      "sha256": "f9a893d63bd40c87673336869a7d884c35155c3d0b5cee19c58ff206972768f8",
+      "git_blob_sha": "4599795ff55de6ff554cbeab07837e6af425b015"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/comparisons/beach_median_U_change.png",
+      "bytes": 912995,
+      "sha256": "b6931aa8a85f9353c7e212d04c3f0a5b36c625822fe2cb4aaeae2ce2f9733fb1",
+      "git_blob_sha": "000a9dec75e23d3aae828f44e16336a9d7d4d3d7"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/comparisons/downtown_largest_U_reduction.png",
+      "bytes": 675966,
+      "sha256": "609822546020aedf8166a67c59ed7a9bf3c3df8c9e2e28ea0029d7c8830abb78",
+      "git_blob_sha": "8fad4240bbfbe8ac312da1d6b010a61c4b08097e"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/comparisons/downtown_least_U_reduction.png",
+      "bytes": 758488,
+      "sha256": "e9933642d63a083da9d4e33f4416769cc02ba1d4ac8d9813761a6c53edce8fd6",
+      "git_blob_sha": "ed9cb63cbb007a6da47f2fa6f7cce03467d79660"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/comparisons/downtown_median_U_change.png",
+      "bytes": 627775,
+      "sha256": "d681e320e212a2904d5a0a3545143b5c83a156c430814f112d0077312545f395",
+      "git_blob_sha": "c2f12c77641c71a6d55affc74ff60f247b7d9898"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/comparisons/mountain_largest_U_reduction.png",
+      "bytes": 743445,
+      "sha256": "8c3a0d7d53be6855e918b48dda0d3e8515a9213c144c59c6332b6c15d7144d39",
+      "git_blob_sha": "d6c8ae24ca7097039104e868af8b74e702abd92f"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/comparisons/mountain_least_U_reduction.png",
+      "bytes": 738442,
+      "sha256": "7961fa57616461827e6df99eb6e799af1e64d352fda68a1381700d657964ea8f",
+      "git_blob_sha": "607d1de2f36f295ad333fc3e6bf65156c77707ae"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/comparisons/mountain_median_U_change.png",
+      "bytes": 693750,
+      "sha256": "3abe3384f15b5d9d32cbfc3b8c4910aea7f0ff29772db793030a0a4ce9100aca",
+      "git_blob_sha": "64a68739dd71b2b052062ae54ff08d67826b7255"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/comparisons/selection.json",
+      "bytes": 2319,
+      "sha256": "2fded7c7998c8abb565ce65eecff510155e535defa9351cf6636947ac6263c94",
+      "git_blob_sha": "a4adf0ed3fb13828f39f308a6ff16f1b8d1b6578"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/quality_distributions.pdf",
+      "bytes": 23406,
+      "sha256": "ce33c0b1b85a664c54110f03b027805f69a73ac526fe814d89cf4d725ef35303",
+      "git_blob_sha": "e3c04558de6b9b3cb2d5e7057701603e26661194"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/quality_distributions.png",
+      "bytes": 176911,
+      "sha256": "953fa43d68de84ffb7acc238ff2a7c41cbe08feb653d91af420f7879af99797d",
+      "git_blob_sha": "4fb54d00e136aa98432f2a4e8935ed3a224c1b0c"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/quality_tradeoffs.pdf",
+      "bytes": 21974,
+      "sha256": "68056a9bba279383056210651ed60ada7b2c849f959ab537061fd7bf16821173",
+      "git_blob_sha": "5b10b35a1bbbe91467a76e20d53b091a296034a4"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/quality_tradeoffs.png",
+      "bytes": 97229,
+      "sha256": "96801863c4af8130aa76123b68596bde5ccb1909b9b36a93971a62bf97095728",
+      "git_blob_sha": "e3c5a85979026a8c72d5cfadbfd47414899a9291"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/reliability_and_cost.pdf",
+      "bytes": 14539,
+      "sha256": "ab49eb6cdb42cd5eafababfd8c20fbdf618ea9b29849a98049c97e50dd4a28c3",
+      "git_blob_sha": "354c4314a8ccac9c804a1b71a4b6d2c96d5bde98"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/reliability_and_cost.png",
+      "bytes": 64348,
+      "sha256": "c1811fb2d1f7ce999bd2b022a4d4fdb592c813190c4b6f0d6a04b76a99fb6173",
+      "git_blob_sha": "d9977d9016a24367c95351e0dff5c8b4a427f610"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/scene_comparison.pdf",
+      "bytes": 16151,
+      "sha256": "8bda271a669f00eb6876a2dddea8c51e9f27f2faaa86d0c374b44a1087a7de9e",
+      "git_blob_sha": "d713548fa1fb8262124de0e5e8b72f5c6afb02bb"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/scene_comparison.png",
+      "bytes": 45832,
+      "sha256": "c04e35a9ef99ceb8077ac7e8747bb9bf8d62e93830f970694613597d9e61a3c4",
+      "git_blob_sha": "d74f6af3ec599e1132cf46c3f0e00f479789d5de"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/search_curves.pdf",
+      "bytes": 20632,
+      "sha256": "d74c5054a94daa98665bbc97c88e0ea93952fc83ce2d9809068800298015d6cb",
+      "git_blob_sha": "8374382096a5729e21e1212a8779f30544a91919"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/search_curves.png",
+      "bytes": 102919,
+      "sha256": "d632eb45cf5aea7e9a967acdeefa42940ec15b5a20b3dd18310b351a89174f83",
+      "git_blob_sha": "365aa836d9aac90b33fc88455ee1519cf459dcb4"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/style_id_comparison.pdf",
+      "bytes": 17237,
+      "sha256": "b6f0adde7e306cdebc0409e343f3fe14df370debd9bfc5e580ff544bdd215cd4",
+      "git_blob_sha": "96a8e96a7e4018453843aff62130baf7def645d8"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/figures/style_id_comparison.png",
+      "bytes": 62216,
+      "sha256": "19e252531587603115f991c2ab8064097e531be7fd84368278b3886713dcf523",
+      "git_blob_sha": "4f27a14c56c87fc18260e19d235b03421a27f051"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/index.html",
+      "bytes": 6664,
+      "sha256": "f503f9a2b87e94e2ba233188c789141333aef024aa21c72d93f3f2c7cf926913",
+      "git_blob_sha": "c2babb1f3ec3f37e5a39dd5a2eec8f0b48f59b7c"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/measurements.json",
+      "bytes": 57913,
+      "sha256": "4d8487e594ae0781d70a3869a2c21a4b16a09bfc419b5d946b1f056c9ffb7f03",
+      "git_blob_sha": "bd9b30942435cb6e253764c8958d8f2375e11f26"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/overall_results.csv",
+      "bytes": 1506,
+      "sha256": "2f9bbe38c5fc7908522b218982c14682dac4a945f4f00324d6616535291acba1",
+      "git_blob_sha": "ff7f754803127557126f8d900cd403321488e783"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/pair_metrics.csv",
+      "bytes": 9254,
+      "sha256": "3519045b3fd95d164b511c68bcc06a7be6caf6d356bed54f31e43d6ae71e111d",
+      "git_blob_sha": "b38a048c3f866b98ce87a429f81527825544fbaa"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/paired_ablations.csv",
+      "bytes": 647,
+      "sha256": "ac49f5df95ef38da86bcfef3dc48a50dda6e955235b75eb1cf9dbe1e95c0d657",
+      "git_blob_sha": "f648080e56b56d224175e5b319273f33cfa34a19"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/progress.json",
+      "bytes": 261,
+      "sha256": "dfa9527335834a059b772d6e4beef9ff5780b8d655b0f09910237b6c628994d9",
+      "git_blob_sha": "f5c3b506a0980bb47a761efb49ab031f7764bead"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/reliability_and_cost.csv",
+      "bytes": 544,
+      "sha256": "d7e52f9d205228a94b19308728b3b97b3368c0a52a3954ac63d2dd4968e50151",
+      "git_blob_sha": "2670920d0f9800e9a63f24a30b87fde384339548"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/run_metrics.csv",
+      "bytes": 26627,
+      "sha256": "086ef5cbbe0630036cbdcb119b558d99d1aaf37582e7123f5cdf862094d30b0f",
+      "git_blob_sha": "fb523a9df6ccf4f97999c29613f0ef88a4de45d3"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/scene_results.csv",
+      "bytes": 2646,
+      "sha256": "2b1a26a5680f52517b554a9f9eed12d92621b0f6c1d98e21f46761152e25fbb6",
+      "git_blob_sha": "213b2187af053a3d2628cd0348e5154cf750282a"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget160/report/style_results.csv",
+      "bytes": 4449,
+      "sha256": "049d31d9c8f9697069dc24770045c31fd34afcfd89bf2df8df514bbf605644c7",
+      "git_blob_sha": "2ce344996d20fff495045b497c785b621d042527"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/pilot/runs.csv",
+      "bytes": 33610,
+      "sha256": "55ac4e2b8c74eee1af183802eaaf537e074360fafed229dc253173515be731b4",
+      "git_blob_sha": "7cdf6e75030f4b531881fc8bab9e87d0cd401a99"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/pilot/summary.json",
+      "bytes": 56383,
+      "sha256": "fb65b045be57cc2af4eed1d601427e5215421681b9f6dcaa11f53df998c6217d",
+      "git_blob_sha": "0e0f6ed9597339ee1e4fa877530853bc95be2909"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/comparisons/beach_largest_U_reduction.png",
+      "bytes": 847282,
+      "sha256": "aeddeeb3f1f846645b14c3075f4159b675ced98894b4626eb4331f64a4be17af",
+      "git_blob_sha": "3b752a651e3b4c2a2b60265322930a8a9d81445e"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/comparisons/beach_least_U_reduction.png",
+      "bytes": 819780,
+      "sha256": "740bd1c65a711f3de812c0e3aa3dba310e41e3c7621397ff3cfee3ed170596ed",
+      "git_blob_sha": "ea3a1d2976d580f5249456e0d45c2ad3197094ae"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/comparisons/beach_median_U_change.png",
+      "bytes": 928177,
+      "sha256": "667aa16c7f0fcc3dd2529b3ad4c4b6c4f2ef25cfc1df1cb8a69fa6dd2900199e",
+      "git_blob_sha": "b3ee49d57a21a6ecd5ae35eb94c3f41c29c3bed6"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/comparisons/downtown_largest_U_reduction.png",
+      "bytes": 640700,
+      "sha256": "bb61941e7dc820c57d3eb81c55cb316cb94fadeb34c94aef8e0929010efca1e1",
+      "git_blob_sha": "3304cabb5dd7745ff7b3bd4e17e0cc9704577084"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/comparisons/downtown_least_U_reduction.png",
+      "bytes": 760516,
+      "sha256": "7b4c952b3bd672b6b48fbd5b8c0b42b9efe2b6218c7b940178903a7e2b4bd2a6",
+      "git_blob_sha": "2b82a10b6a0a9de6e6d253dc7d4d45705529cc93"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/comparisons/downtown_median_U_change.png",
+      "bytes": 643749,
+      "sha256": "b41089b698d88621405540820ea5d5fd3f29c90f54a0ee5cb3d3f9425b7360f6",
+      "git_blob_sha": "5d3fa496de1078486f03484b07d00e90c7158541"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/comparisons/mountain_largest_U_reduction.png",
+      "bytes": 747150,
+      "sha256": "fc70fabcbb3377a9f3482ed47704742a61b9172c5172dcad1639b57d43177cfc",
+      "git_blob_sha": "f0610c46306000ded6b66b0e05d0a64e1c8cf5fb"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/comparisons/mountain_least_U_reduction.png",
+      "bytes": 750070,
+      "sha256": "4a0421273e0a5c755d5f8d9cc82e19a3033a2fd1e1fa1057cc3bf16972adb6b2",
+      "git_blob_sha": "c38e890704f87de99fecab31ef84f165f52bdba6"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/comparisons/mountain_median_U_change.png",
+      "bytes": 879296,
+      "sha256": "9e1e18b8b67ebbba7a4b445793302b69e8ea3ea62e6a6f08031d2b5dbeffc3dd",
+      "git_blob_sha": "b3a8522a26b0714191ab61fcf3c619eb4b979cfe"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/comparisons/selection.json",
+      "bytes": 2321,
+      "sha256": "1131929ad8eef902682be6c6411e29258b674f1da9f09c9eb29751d5108a4c02",
+      "git_blob_sha": "fa5c2bf0e3ea5360439005a5ca92d644c2579126"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/quality_distributions.pdf",
+      "bytes": 23444,
+      "sha256": "e3367a11d51c47bf61b2a61939c596bc958f9a63fce9bac8b36bcf356112eefb",
+      "git_blob_sha": "37585639115cd0c839b842703481eac3b8fb4d26"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/quality_distributions.png",
+      "bytes": 173711,
+      "sha256": "a790682648996dc73456debf3a9eee015d39d3a610c389cab8185d94fa6a435f",
+      "git_blob_sha": "405690fd58b05bcd3775e773b330c31d59a9fac9"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/quality_tradeoffs.pdf",
+      "bytes": 21346,
+      "sha256": "6779195e5567859767c7aabe39e7f6661ca864d3b9818b7fd9ed35815bf685ac",
+      "git_blob_sha": "675dd91d9cab7d9ced32c762233c61accd47b063"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/quality_tradeoffs.png",
+      "bytes": 91930,
+      "sha256": "372c618abe29f14074edfcf38c54d2b40496198dd7f6ac1136de110d840c717d",
+      "git_blob_sha": "8180046f9e89348e3be8bf5f3a32d690ae526dc8"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/reliability_and_cost.pdf",
+      "bytes": 14935,
+      "sha256": "854c73e227d9b5532205c3c327885d7ad7c54473916078034ce121696438b63c",
+      "git_blob_sha": "d959d15a3d250997f0ccfcc73792746fa607f850"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/reliability_and_cost.png",
+      "bytes": 64173,
+      "sha256": "81e78d73d39125186a365b6a16bf734cf061b83ef1dfbd13106f5f44d451ca38",
+      "git_blob_sha": "347ce967380b797afd8236b694a7262579a823f5"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/scene_comparison.pdf",
+      "bytes": 16342,
+      "sha256": "6a80f3291dcff5a071bf32e42a79ac96844dadb7a0917242b4f88566c15d5ef0",
+      "git_blob_sha": "12fbdcb3c09a33f02de9b556b810e909a24b97f3"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/scene_comparison.png",
+      "bytes": 46624,
+      "sha256": "c2dd506526c263acce59120e7236ae4a8258d68bc335698d01820cfdad3d2d26",
+      "git_blob_sha": "3a302da051793db29f29a64037f047bf76f2ff9c"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/search_curves.pdf",
+      "bytes": 20002,
+      "sha256": "b21404a1b258a727492554124eccef48f25bdcfe5f826bcf7d7aa4db3b740e49",
+      "git_blob_sha": "32fd2c816c927a1750b405cb019a05ddaffcbf30"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/search_curves.png",
+      "bytes": 107121,
+      "sha256": "8df9d1028ee237dd24766c7bac658f39ed7f6113494df9f017cdc628119aa25c",
+      "git_blob_sha": "849963302c47c86b31a86928bb2cba6a1d0f22b3"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/style_id_comparison.pdf",
+      "bytes": 17241,
+      "sha256": "47e2d336607ebbc0c4dcaed615f45b9da4388e1239a459f003dcf27361e906ca",
+      "git_blob_sha": "14270995868e73b31b1a71222a46feddad82bf46"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/figures/style_id_comparison.png",
+      "bytes": 60484,
+      "sha256": "cd6a51bb3ef9bc24e62aacb9eb8d7d2c102ef0558437f03cdb9cbdec072af226",
+      "git_blob_sha": "8ee1ced10148b449a9ba7dc8797c2187ad30d2a1"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/index.html",
+      "bytes": 6662,
+      "sha256": "ca75fdb00c867f558ded2a0d97508d7b54f33ac66ea3a64112728028653c725c",
+      "git_blob_sha": "e3cb88e70b45ca0aac6e47574dc159236c52cf8f"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/measurements.json",
+      "bytes": 57807,
+      "sha256": "fbe2698caffeac849223c17e5117ad3fd8dc611c3b110a677e31c7343f2d9d58",
+      "git_blob_sha": "2e9b78f54491db3918435c52d708b413a7091824"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/overall_results.csv",
+      "bytes": 1517,
+      "sha256": "fb9f52ae940d8d96b0ec11fcd69d0cfc747a1eb9f0bae0c1899fa26b4bc5adb8",
+      "git_blob_sha": "d959df1cc350e81dd6a856d2f3bce9050d9d7fe9"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/pair_metrics.csv",
+      "bytes": 9314,
+      "sha256": "5ed6e36e3920b5c694089b087d750b0ff5ac96d1a183b28088e5b975f0658727",
+      "git_blob_sha": "c241788f43eb2e4f470bf8280bfb31d23453d486"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/paired_ablations.csv",
+      "bytes": 653,
+      "sha256": "1674e1d75475ed4bedbb91bf303c759ebbcdfac9c4a8b547a15f081b8de726b1",
+      "git_blob_sha": "14a482f2888e00582bb8902b57a0281b1ceb6036"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/progress.json",
+      "bytes": 261,
+      "sha256": "c2e27b60108dec8a82cf69197e2cef1d440431911cc4767167028ad4b2ecb6b9",
+      "git_blob_sha": "4b3b9463ebdd815ecc122640e72a08f99d1b6644"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/reliability_and_cost.csv",
+      "bytes": 571,
+      "sha256": "dcad7091a4e9337606278d5a67a369babb74ca867320a53c395d441316a8f534",
+      "git_blob_sha": "0c0475b9180648469347b07d2c7ef261f1494af5"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/run_metrics.csv",
+      "bytes": 26521,
+      "sha256": "56d15a6c9820d76e144159a7a5260fb1de5dd7432ff9b20bfb1f0cfc5d3df786",
+      "git_blob_sha": "3e6bf0c4dcf4fec24e4d63f73e36593f448b6cb9"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/scene_results.csv",
+      "bytes": 2647,
+      "sha256": "d7a7e9d1ba54d5d4097fc4613ded0795c4e2eaba0d367ce59c8f2c36ef5fe0d0",
+      "git_blob_sha": "95ee486da1d874bd1162104b513b0d89141fabf8"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget40/report/style_results.csv",
+      "bytes": 4441,
+      "sha256": "a065d7e4655082c7b4e8c6ce036ffc472a33958bf1a588eb1da134a3fd07318e",
+      "git_blob_sha": "862c0c774ea4059a8cbb2af42074646a3e47e0f5"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/pilot/runs.csv",
+      "bytes": 33624,
+      "sha256": "76fe336bcc8ea9c1a28042f788ef41512ee867a796b92dbcafa99699db08b88b",
+      "git_blob_sha": "35303b5666ae0b042bcb844ed10d297d2980716d"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/pilot/summary.json",
+      "bytes": 56397,
+      "sha256": "9b1b9094ea888287e4cceb3cfcc1b04d92da136420c927cb04409faa5ef90da7",
+      "git_blob_sha": "07f9e74bbd247d0208819b930fb2710ae33cfd07"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/comparisons/beach_largest_U_reduction.png",
+      "bytes": 876999,
+      "sha256": "3716487e18b0ffc89311d81fbca8b529e3898085a7d484efe42ed374d01cec51",
+      "git_blob_sha": "f52a6d19c4c0fab33288ed97ab0406f2e02fd574"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/comparisons/beach_least_U_reduction.png",
+      "bytes": 930420,
+      "sha256": "28f9083e36bbcfbb8ba8ce6c6eaf758c6a808e846f62db0c785f559cea082bbd",
+      "git_blob_sha": "e5d83e4666cd8d79eb028a94461a022334a40c8c"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/comparisons/beach_median_U_change.png",
+      "bytes": 822665,
+      "sha256": "134862e422c92adc09d0fe2a772d38a3d04a5b290e1e2bfd0b8acfa4dc4801d6",
+      "git_blob_sha": "2828dae9352f5f690423ce5b5310fbc06b006ac0"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/comparisons/downtown_largest_U_reduction.png",
+      "bytes": 629737,
+      "sha256": "1f572f979bb893c1ebb44ec266ffc7e6006c6e7a823517ccaeeef83206e88254",
+      "git_blob_sha": "a981df6f5a8e02ae560e02759f529a949773424a"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/comparisons/downtown_least_U_reduction.png",
+      "bytes": 760516,
+      "sha256": "7b4c952b3bd672b6b48fbd5b8c0b42b9efe2b6218c7b940178903a7e2b4bd2a6",
+      "git_blob_sha": "2b82a10b6a0a9de6e6d253dc7d4d45705529cc93"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/comparisons/downtown_median_U_change.png",
+      "bytes": 775143,
+      "sha256": "372bf913f42d1dbf2bb04889adc83e442844ef658320b144e0d1d742d52b1bfa",
+      "git_blob_sha": "95290b0b18fef846d2752fceb16ff63526b7c1ce"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/comparisons/mountain_largest_U_reduction.png",
+      "bytes": 747138,
+      "sha256": "7366403981961fa8908116f055b043c3707e361b817b8858bc1d56b24d6f555d",
+      "git_blob_sha": "8c9b9eaedb7787d354eb231f142e06b4fd0c3714"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/comparisons/mountain_least_U_reduction.png",
+      "bytes": 738442,
+      "sha256": "7961fa57616461827e6df99eb6e799af1e64d352fda68a1381700d657964ea8f",
+      "git_blob_sha": "607d1de2f36f295ad333fc3e6bf65156c77707ae"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/comparisons/mountain_median_U_change.png",
+      "bytes": 874783,
+      "sha256": "9ab55000dec0e6ab32e210812cfc2b6314f4bf6fcc4237659c14b4f1b7df419b",
+      "git_blob_sha": "e51225c10b64906c1b1ef14301fe38e5d1f44d38"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/comparisons/selection.json",
+      "bytes": 2322,
+      "sha256": "c99c664ca91eed462d651a9affd3756925a4ba4f8532541afab136e5426e31c7",
+      "git_blob_sha": "f58e7fd16a78ae783c49c2b4432733fde7c5677b"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/quality_distributions.pdf",
+      "bytes": 23425,
+      "sha256": "0608320035eed264823e19fd1bc51bd7ade0e0459adf5e4edd7f114c9d111ce1",
+      "git_blob_sha": "09c8db4344f263a1d2b64db51e5e5e6925bc6040"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/quality_distributions.png",
+      "bytes": 175794,
+      "sha256": "4d9d42b8aed4e3f9196fe57acea22d7490f4fe6d30d18ad69aea743ca92a0412",
+      "git_blob_sha": "5c0e2ed87305c1e1039f549ee38b21c12fb3e06c"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/quality_tradeoffs.pdf",
+      "bytes": 21995,
+      "sha256": "0eb38d4089066ed9200c781459f9ec43fe304fa8ebb570cadfe63dc855ea9ee2",
+      "git_blob_sha": "a938ad15056bd20029908f6a00989a7f038840c0"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/quality_tradeoffs.png",
+      "bytes": 96487,
+      "sha256": "388ddc06f6936c61b3484c11c873fa7823f796c2fe78981241c94e9678e57354",
+      "git_blob_sha": "074007f01516aecddcdffd36bc8e575224eadce4"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/reliability_and_cost.pdf",
+      "bytes": 14894,
+      "sha256": "20c4813f7b90d2cabdb7203123c0c533914d286fe9ecb8d126a3de78cdfd1f15",
+      "git_blob_sha": "d7b1299d69b28e01a9722eb2f29d2f5c77fb610b"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/reliability_and_cost.png",
+      "bytes": 64114,
+      "sha256": "682fb65d4f14857810938576caa31011bc1457ad4feceb3d1a16abccbe484465",
+      "git_blob_sha": "8b48215292d785494b78529a5835aefdf9f48fce"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/scene_comparison.pdf",
+      "bytes": 16596,
+      "sha256": "37b40f4c73ca5298bac61a27b233b69dabd48d2f4aa25a1f2176c09eef3d781c",
+      "git_blob_sha": "a92f23d8858f87beb85a4c130d1dcf44e5d0489f"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/scene_comparison.png",
+      "bytes": 46680,
+      "sha256": "e38a87324fa7b2fd985d9afc155545d01f7ee903cd3b30d66abc70f52937d82d",
+      "git_blob_sha": "ec30a6151f80fe629974935a3b79e132785b8986"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/search_curves.pdf",
+      "bytes": 20663,
+      "sha256": "d29623ba9613bffe346c0929f0a75b531fa013e6f35a826e1229e109d785af43",
+      "git_blob_sha": "8026d37df83a0a0113bd5c16bebf535f97d904d1"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/search_curves.png",
+      "bytes": 108452,
+      "sha256": "d97228318f6850460771ad677413e706d47fc722ecb5510799f1f325d13d5487",
+      "git_blob_sha": "a86819f6462185c9f5180335afad8fec3b311358"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/style_id_comparison.pdf",
+      "bytes": 17240,
+      "sha256": "7994dc9bc64ff1ba9889f183c1c398cb9a466223bf38dcfe185b916ea42d8985",
+      "git_blob_sha": "43c7059cc53c48b4afce01811e0f32bfc77f8aa7"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/figures/style_id_comparison.png",
+      "bytes": 61281,
+      "sha256": "a67d5c891f959011349bef21754a0a7c72d24a247437b6a84ae4f9d2177199eb",
+      "git_blob_sha": "29b526dc44bb279db40b3eab363678d493408184"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/index.html",
+      "bytes": 6662,
+      "sha256": "b26047954082fde25e5f2bae43727cf9db4fcbcd1245e407b72014a60a859bc1",
+      "git_blob_sha": "c92b56f261a5963b06e10b068e25dff1c07999db"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/measurements.json",
+      "bytes": 57861,
+      "sha256": "6f44c8734623486b1eb9dcb0970229fed544506dd616bcc6d9c0b257fa9c740d",
+      "git_blob_sha": "c61e3eeb60b91793b8ebded2deea55086971b068"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/overall_results.csv",
+      "bytes": 1515,
+      "sha256": "96cfe1ee072d5423749e47ebaefdbe8e66507196ddee3b62287a23e919c6c6aa",
+      "git_blob_sha": "f39f03eb0169b668302b18b1314f9275061a3fee"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/pair_metrics.csv",
+      "bytes": 9296,
+      "sha256": "f7fe51027e56ffe9dd49afe1f7d4d52d3af70bc6612685cb1ab28b2b9317dbac",
+      "git_blob_sha": "798c65941f756387b03d0e43091e8f77888278c9"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/paired_ablations.csv",
+      "bytes": 654,
+      "sha256": "143a9adf06fe21ba9a41ac409925240ee3c0e87ad16b12eb61bf106a557c70fd",
+      "git_blob_sha": "e074d3cc358ca3891342350d3aab5ac43cf68222"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/progress.json",
+      "bytes": 261,
+      "sha256": "39325b94cbbfcd69acc30de1425b0a3dcaaa74e91ffbe8965664526085693372",
+      "git_blob_sha": "7f471420ca0a3e20b99f2be07f33bf7101da4d86"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/reliability_and_cost.csv",
+      "bytes": 551,
+      "sha256": "0f6fe8adf0cb680469a15b176416953fe5c7fd8409d534a07bf7a0e24bd2b160",
+      "git_blob_sha": "d97d8ad770b1024bc5f93243b68272a4454524fd"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/run_metrics.csv",
+      "bytes": 26575,
+      "sha256": "9211aef6da9e894d35e61a8b4e1b4985a3946f1c692d07c7c5528ff3fb40889f",
+      "git_blob_sha": "38cb3f2a61321fa5b6020bcf2ac6e8de451c41f9"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/scene_results.csv",
+      "bytes": 2663,
+      "sha256": "deab5504f197aab7178c9043399c4b16d24ebf84032430249bcc7290450fafba",
+      "git_blob_sha": "08ead6f65babe4badd3f41cf53330a170bcf5e25"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/budget80/report/style_results.csv",
+      "bytes": 4456,
+      "sha256": "67ccd59d0131303749355b60f28054ec1f842963315f408d594c2787d0b4d6aa",
+      "git_blob_sha": "f5df345285adbe4a90ef950a397fbe007181e39f"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/evaluation/runs.csv",
+      "bytes": 553475,
+      "sha256": "f671cc7400b5cf40c7ce1caecd57a138982c18d085891fce92e83045ee2608f1",
+      "git_blob_sha": "ff464114a2af75c101a9b60ee15b536c00fec0d6"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/evaluation/summary.json",
+      "bytes": 946904,
+      "sha256": "b4ed83ec1ba00f950372c7faada6b25affe363e2b3dbf3cd1ec6bea94be8446a",
+      "git_blob_sha": "5abe19863b39387fc104a981d02355700cd1a385"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/IMAGE_ATTRIBUTIONS.csv",
+      "bytes": 6229,
+      "sha256": "2ba7314367b6d5e334c47f3362086f29e9ffb38424fa897ebfc6d7ed108b4a6d",
+      "git_blob_sha": "8f3353d3dc92c5d65d27f1d8a59e90ebe72ebdf6"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/LICENSES/AdaIN-MIT.txt",
+      "bytes": 1068,
+      "sha256": "cac60b351360e641823e739fa9701bc22dc0547d300d1c54c4a0c040fc6e6e2b",
+      "git_blob_sha": "82c7b41af6e01f19c7aa154c8a8f0fae72eddb96"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/LICENSES/PyIQA-license.txt",
+      "bytes": 4659,
+      "sha256": "7cfe4165a261b8f7fb71331f68da011c583e28c3dc3208e934ae7ccc4441cc46",
+      "git_blob_sha": "d59a7f2fc20f089d584d444ecff562e209ba0881"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/pipeline-errors.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/pipeline.log",
+      "bytes": 198114,
+      "sha256": "338259b96a42b014d1808530c936cb014f6dbd1f524fc843915b3f9e24e5f4bb",
+      "git_blob_sha": "5fd414e7e079a8ea3b63158803f38015f5acd465"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/protocol.json",
+      "bytes": 1329,
+      "sha256": "6a29c585db3723308a16773aeaaab732e3885edc267fba1f4cf3bdb9e45e8566",
+      "git_blob_sha": "0a3b20e078370f55954e954879f17d73f6990d72"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/cuda_check.json",
+      "bytes": 347,
+      "sha256": "cbc02b8d893e96c4381a6a505ba84900deed262f73e1d4af2a4a1864aa3ca530",
+      "git_blob_sha": "f61b9d9337a2d12aae9aa74cccb0f663f002b746"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/experiment.json",
+      "bytes": 1227,
+      "sha256": "6b7cf57faf09a1c00ca718b0234364e01235fc040d415c6437a819b49337eac3",
+      "git_blob_sha": "8ee97d6be07e6fa129c42abcba57672a45a7e55c"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/package_versions.json",
+      "bytes": 299,
+      "sha256": "acc06cc5531d8753a6446464a0d14dc33b8414b9a38e24155018e526b8879c7a",
+      "git_blob_sha": "d3acf8871d47dcff429a38004851d5d729f6fb33"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/performance_comparison.json",
+      "bytes": 1107,
+      "sha256": "e15b13a2cf6f7dc36ef8bef1aa2d9a9cff9d03f1310b257052613bc4faa8ca79",
+      "git_blob_sha": "f623e4d440f42869ed4bdc49cea34c5f6c95d3ff"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/pilot_gpu_verification.json",
+      "bytes": 1386,
+      "sha256": "f343b05ae7dfd8e2845803d4b2dc79dbf1b85739f1e32f853217fd19ca75ca9e",
+      "git_blob_sha": "a940b438892d11df24732c2db8146f80bc86ff82"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/runtime.json",
+      "bytes": 733,
+      "sha256": "6d3feee95b0fca6f72c00ce5b7a3823782b60f037edcfaeba7822ec8b593ff59",
+      "git_blob_sha": "9d5798ec0e1132882b8b693574a7eb3f8d78962d"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/outputs/validation/landscape/calibration.json",
+      "bytes": 4497,
+      "sha256": "1956fe1fb189bd74518f3d9eea56e06d5abd9804f317316d45d2c094c7e4851b",
+      "git_blob_sha": "a98727baf9e06642955db48164a1d469a973939f"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/configs/default.json",
+      "bytes": 1436,
+      "sha256": "3727c6061576e4ab7def1dbff18739f385a4d12347708a404b2e40d29052e114",
+      "git_blob_sha": "5638cb630565e3d719e17b5dd8792ff13a0f373a"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/configs/experiment.json",
+      "bytes": 834,
+      "sha256": "9d8dd59ddc88ad7d94d9d5ddf05a05c74f43542e5ebd52a9d306d62aa342f736",
+      "git_blob_sha": "f89b3dddda21b1ce06021e29ecafa86b67e18bf4"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/configs/experiment_lam0.json",
+      "bytes": 792,
+      "sha256": "c84ad73069f2e879f098d6b24e882d114b4b1b539779eb53eff006532ccdaf1d",
+      "git_blob_sha": "3e84def00d2c54efa1f579fea95093f877311e56"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/configs/landscape_experiment.json",
+      "bytes": 1211,
+      "sha256": "1a6aba876eb59490e3059344527f2cf8d2d4feeb8f4006bc3289337d9c52d444",
+      "git_blob_sha": "d1f489e4338675ba0acb55933d085a8fefc67c3c"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/configs/regions.json",
+      "bytes": 530,
+      "sha256": "9056c5a81e96617700a9178d96a0ca5501de983488be3b781c501c0358faa4b5",
+      "git_blob_sha": "7c8c65098e52b72dbece9b107c4301f2d9eb7451"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/images/ATTRIBUTION.md",
+      "bytes": 13337,
+      "sha256": "8ce6880808772b572752318f02d86b1b27e1284e321d8a163094980d959bb871",
+      "git_blob_sha": "4cfe1e34e8838291de6920cef612bd85b5faf1cf"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/images/manifest.json",
+      "bytes": 67125,
+      "sha256": "e320a81542b9385fa653bac91a563dc5617de1f3a8a304b29865a9f8632be341",
+      "git_blob_sha": "7b5338d61cfb830b034cf4795fa5b58c0451cc4e"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/weights/manifest.json",
+      "bytes": 2246,
+      "sha256": "526f900f4b309ea27f103567bb06672923af5463ce20c9748e45bc5338f7d18e",
+      "git_blob_sha": "5bb8647f1704bec65775d706dd52b9414789dd12"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/weights/musiq_ava_ckpt-e8d3f067.json",
+      "bytes": 417,
+      "sha256": "f8efe74b1abf36142293dd10ff25011ceb639a3c227ecf93a09d579471b8a8e7",
+      "git_blob_sha": "9e5253c275ac75cbf48ee60da00ae5238d1fd0e8"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/weights/NIMA_VGG16_ava-dc4e8265.json",
+      "bytes": 481,
+      "sha256": "2aa9a9f0d695fc99f1d3e7d855d766efe732a464f0ed1819d128057b17d2f4b4",
+      "git_blob_sha": "f496f925385b1913d88c2133433a542a0e8b71de"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/resources/weights/vgg19_features.json",
+      "bytes": 454,
+      "sha256": "b929288dca9a0617711d45ebbbb11a4f5dfd95d169ce005c4792b0d2739294d1",
+      "git_blob_sha": "8f833e5c25c99f9dba5f4e8bbb253193a2d6f261"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/__init__.py",
+      "bytes": 38,
+      "sha256": "568a261ec153f71acd9709af8fa62fc137f2cb8acf92eba8798c3efae6cf1e31",
+      "git_blob_sha": "3f9e2dc7ff9a41e4ff8086e96407ce60617b10b4"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/analysis/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/analysis/failure_analysis.py",
+      "bytes": 1477,
+      "sha256": "09545bb8a37c991680e8be33c5fa0e2548476b395e18845560c41fd6294f5886",
+      "git_blob_sha": "30b6ce4baea829c1bc6bd97122571d7294ea4470"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/analysis/make_comparison_figures.py",
+      "bytes": 1819,
+      "sha256": "7fe3baf178ab6d502c87b6eeff0030b91701173b0ff7a6872fdf323843713a7c",
+      "git_blob_sha": "9da8374e98775aad1fbe0a093198392005481348"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/analysis/metrics_batch.py",
+      "bytes": 2133,
+      "sha256": "765f7982d318a5dce5b67d30c304237354b4732091b93cbb93988ecf43ae5b61",
+      "git_blob_sha": "77b58b6008bf9fdf772815ec598cf0056362a1b2"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/analysis/perf_measure.py",
+      "bytes": 6392,
+      "sha256": "50fccb6f5efd56611f024c9b2ba90839b019f3a3d2d8efd79f66df8e842a3790",
+      "git_blob_sha": "3867049e1438136d75189a58aaa6518137d98700"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/analysis/report_bundle.py",
+      "bytes": 29051,
+      "sha256": "0daaf65dfa628d94160dddcc64d09d4bf7e0c9778caffaf09b0ed85cffeb679c",
+      "git_blob_sha": "79f5cd5b314c5900f58db8f4ce88905244218822"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/analysis/search_budget.py",
+      "bytes": 2105,
+      "sha256": "1508452caba5b78431534650ba5d85a14982f7c29bdd6c11127a3b7099ddfe70",
+      "git_blob_sha": "fe2d7b877c48c6051f49fe6f0ecec1b140ef4878"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/analysis/summarize.py",
+      "bytes": 10664,
+      "sha256": "80676567f929b017e54f258e29a9e2a132e15e1285efb5184c0d02dd875beaef",
+      "git_blob_sha": "5de6b382e39d1a9282460b3b2bf2e3be6911f92f"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/app.py",
+      "bytes": 11457,
+      "sha256": "27ef62d1ab810d058cc1a130920500243404ae70ce5f22713b63c5ea9b6eaa94",
+      "git_blob_sha": "e4da28a21a143495bec178f8d9955fcdac19f100"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/bench/__init__.py",
+      "bytes": 67,
+      "sha256": "b4cd1683033a4701157bbfa101729df44c6183898db093c4957b133c77c84728",
+      "git_blob_sha": "f931a22bb28968c4c94e9a2d50629f8cf4116209"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/bench/profile.py",
+      "bytes": 10291,
+      "sha256": "3672a6b5cf65e2d8f6707f39d5986c602938edce4b298690f3a2351839f36149",
+      "git_blob_sha": "726df1fd70ba1f1feaa929629aea20a67429f245"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/contracts.py",
+      "bytes": 2355,
+      "sha256": "9d6c6a24128840bf17d055c500012adb9e87046d3dc965e65ff302ed0ce40420",
+      "git_blob_sha": "d18f49430ba7c4d74da260169d7c840e3c84953b"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/experiments/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/experiments/ablation_batch.py",
+      "bytes": 196,
+      "sha256": "2400720ce12788b6078e5b2586f8c8b3bd3a628e753fa816b7b330d2f7797b22",
+      "git_blob_sha": "1a7ba4acbcaa62ce1d9a7b98801651ab2fb0cf04"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/experiments/artifacts.py",
+      "bytes": 1659,
+      "sha256": "35084cc7371066981d2e3dab7ddaea01f73c624b836c659db788f82936ebd894",
+      "git_blob_sha": "5cad05f3a43be6cea33ef93363da72d8eb5b8ba3"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/experiments/calibrate_landscape.py",
+      "bytes": 3338,
+      "sha256": "f49f2a3696a7effc67ef6014857e59932812942d2fc7a2fe6f680e74e2ea0a46",
+      "git_blob_sha": "86b5eaa71265b3db8cbf563ce5bab59eb12a6ac9"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/experiments/eval_batch.py",
+      "bytes": 209,
+      "sha256": "28a931471223474ca822b42076a355ccbd8d21dc6877472e035bee589ff85c1d",
+      "git_blob_sha": "c0232fda7b17c9811282f71bdd9239bfc7057a1b"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/experiments/landscape_report.py",
+      "bytes": 5847,
+      "sha256": "ffa1a68abca17749247269c16b180ca93165be8cc540e5432eea3ab010a58719",
+      "git_blob_sha": "bd62534560016e2e6a89c28e043dff57038ad84a"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/experiments/pilot_probe.py",
+      "bytes": 4783,
+      "sha256": "c05b7f307b2b0f2c0f6b5937f21276f8fdef38d7b72fa7b97e1c58e12fb7571a",
+      "git_blob_sha": "a41caf7b88880894be3599f98f1a9f08dadce7dd"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/experiments/report_pipeline.py",
+      "bytes": 19627,
+      "sha256": "97e8d3d7d4716a0e855baffa98f74a5b8307262ca29b9f74823f38515c7e9d22",
+      "git_blob_sha": "33247bf62990ce4625762bb66c80f8c2bc38e20f"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/experiments/run.py",
+      "bytes": 13719,
+      "sha256": "6fb3c3723be5fb576f29134e03f6aa8b27b7766239ecf594efb0d430dedb4b40",
+      "git_blob_sha": "f5ef78cd61943508674561866d3c5fbfebd80a64"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/integration.py",
+      "bytes": 8745,
+      "sha256": "aec356a11563f89d617a883b38a28bd4b5d9bf3ee3a737a94bcdcad5b080c250",
+      "git_blob_sha": "89e3881763aad9af6b974bd1a3870e78ab492663"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/models/__init__.py",
+      "bytes": 93,
+      "sha256": "9ced788f982cff3bb64abb46c4eafaa04ba9620297d99ce259f2bc7b67902036",
+      "git_blob_sha": "86c4c7b25e2a32b977488bbf1482165e7ca00d27"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/models/adain.py",
+      "bytes": 9879,
+      "sha256": "f68befff30e89af9bc7ec1bdd1240de688344987aa38bdedf125d13e265c1a1d",
+      "git_blob_sha": "f014ec8b2bae749e54a25b487e8e5b842a7cc870"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/models/cli.py",
+      "bytes": 4386,
+      "sha256": "902315806159331cd251a2e6d638c738b39ebf3e2087ed8f11715cd25f866d54",
+      "git_blob_sha": "2e49dbf2b1b791e3e74e46f0434336edf329164b"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/models/compensation.py",
+      "bytes": 3490,
+      "sha256": "a50803837f57e207581164212765b42a2496da378d6359fef59caa949a152c75",
+      "git_blob_sha": "5a52e87992a05dd8e7566c0092a14c61e8101443"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/models/fusion.py",
+      "bytes": 3353,
+      "sha256": "7d28b676bc050773154d92f983582fd515a6542697de0d8b65b226cb678a79a6",
+      "git_blob_sha": "032ce8f4898c40447a7ce09b902647290d6e3d2e"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/models/networks.py",
+      "bytes": 1292,
+      "sha256": "819760d9e5121939f3bf24b54c41b5f809594ee76fab3ea7ee15b45a530c6ed3",
+      "git_blob_sha": "edac05e95ff03eaf11a570db1bd1dee341667b2e"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/models/preprocessing.py",
+      "bytes": 4547,
+      "sha256": "e3618e6474160d84081161470d4a3741cf2ca334488331f87fd1ebe4073c137f",
+      "git_blob_sha": "36fe635b136114b82c0dcc7588ad0b8652bee7fc"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/outputs.py",
+      "bytes": 6249,
+      "sha256": "953d138fa7e75834fa4e2024b7055b6917ce7ebd44844db504ba4d3794863e11",
+      "git_blob_sha": "c37c141296604daaba9f518d1da69b60142ccd42"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/postcard/__init__.py",
+      "bytes": 67,
+      "sha256": "a35ceff74462a6c6328aad0783e5e6407651b0ff944ccb08e501cbe85b1c673e",
+      "git_blob_sha": "81738566efd58bb1e507e6597f248838a112a888"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/postcard/render.py",
+      "bytes": 9184,
+      "sha256": "ef8789838318d522580724658c81fa15fe48f3e74b61843a414d15dca7658fc3",
+      "git_blob_sha": "ab35e9b8ff9d2d196af3e0f79c31933d2a211744"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/project.py",
+      "bytes": 3869,
+      "sha256": "ff33aea7c244009eea8b0a216ba73436abe386cdf8ce218da9cf4586f7d90c01",
+      "git_blob_sha": "35d470708293a4537b846af01d13dee02cd5bdad"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/regions/__init__.py",
+      "bytes": 710,
+      "sha256": "947310a616a93a451321174e4d8f115d42ce84bfd9019d634ef99649fcd61fc2",
+      "git_blob_sha": "1b3cd6d6d2b65c65478adde60d340568f51b79ba"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/regions/adapter.py",
+      "bytes": 2557,
+      "sha256": "c615e6585968bc383f99404a7c40c2ce9cc20b7b32b9f31ae610f04752606b70",
+      "git_blob_sha": "f243ea704480e1251443a994fcf28fddf3c7fca9"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/regions/baselines.py",
+      "bytes": 3842,
+      "sha256": "7416db736bc7a4c9b6dc3d51e9897258e62d533d69842e640369cbbe0440a51c",
+      "git_blob_sha": "8d1023f9277ad5b0a46805e42f417a3722000b23"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/regions/cli.py",
+      "bytes": 7590,
+      "sha256": "81173e9a71eb93753cfad8ef1dfdd6056ca24ef79e5c252715c3f86284daf534",
+      "git_blob_sha": "616f0adc59e9cd120455334d1a845413cc87674e"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/regions/graph.py",
+      "bytes": 5390,
+      "sha256": "c9a01376e6b057a93bb6f045e6da1f0a56ff832543bd72298039ae75089f3c46",
+      "git_blob_sha": "6eda80e72ac3e56ba61685dea2736ba12e7b3864"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/regions/grid.py",
+      "bytes": 2630,
+      "sha256": "6379bd6548d058130c91746b0052a60f1f55378aa31de867af50fc1df03b922e",
+      "git_blob_sha": "dfaf8ae70ce93e36ef9ea9b2fab75ad3a51e52c0"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/regions/masks.py",
+      "bytes": 6645,
+      "sha256": "3f2189fdad0e0d9ff84fda5a8d97dfbb2b59a50b0d12b15bb21188d0b5d2edfe",
+      "git_blob_sha": "0e49c54b3cb64ad7440d631eb213adfbb3ba0b7e"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/regions/partition.py",
+      "bytes": 6590,
+      "sha256": "2fc98f614bf9b46de6aeaed705e7744fd520aa9f270b780e80a0f6d5b5c41a90",
+      "git_blob_sha": "62cdbadebde5f1e92ba86f61c6e858ff0514af1f"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/regions/region_types.py",
+      "bytes": 4014,
+      "sha256": "01ebfc1a11a2370de485b8772d4272d2de1e403e2d2fc48f9f6ad503bfe07a62",
+      "git_blob_sha": "81e6dda0333d99cd95cee248a23375ee228a3e27"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/regions/visualize.py",
+      "bytes": 8197,
+      "sha256": "c14839930c9b0d98b1cd30349ebd18fe79e2c9cfadecd16b1a3b03e4eb7bc9f4",
+      "git_blob_sha": "09b9dfa71e72b779279081f73a73cc217fde06c1"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/search/__init__.py",
+      "bytes": 87,
+      "sha256": "a778678a2aee76ff1aafe4aad1643b6a7ed61e30d064181f3cf56af87b2fbae1",
+      "git_blob_sha": "7403bb6b88294dfe2c28464afa9d27d14845af20"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/search/adapter.py",
+      "bytes": 7321,
+      "sha256": "45d2b8a90d4926784b1d71d5090eb818f57d97877c841bae9ee5d671b63f0b03",
+      "git_blob_sha": "06ec6d1d679073371d9c458fe1052883022e1e11"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/search/aesthetics.py",
+      "bytes": 2627,
+      "sha256": "a87f20a622e1f87508d026c7d910621263c2943f5286d59feb91e594038541b7",
+      "git_blob_sha": "87b79e40b70412298ca5941ad5a136692a9c67dc"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/search/baselines.py",
+      "bytes": 2908,
+      "sha256": "e69f703b846eeb935b445ca71ac83c4c974bada362269b79b95c1de746add676",
+      "git_blob_sha": "92a6c3b762832f06236cf2563f0e568a911ffb9c"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/search/cma_search.py",
+      "bytes": 10135,
+      "sha256": "2fc1fd71ac2530d4cb3b9dd9852273c206c9ab1e65288d4045413b48e9d69d10",
+      "git_blob_sha": "18f337dc6e3b9540395e90dfb22ea2b9cf49cb7e"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/search/landscape.py",
+      "bytes": 2873,
+      "sha256": "f654c2a5a507240649d7c289c6eff85b31bf406d556c04a00efbe08342c7a929",
+      "git_blob_sha": "1468927ba5246ac8fce3b4dfa15345eb53377fd4"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/search/metrics.py",
+      "bytes": 5321,
+      "sha256": "8ec9cb8bc92e7f34da2b76dbdda0334d25ee1a55e04c0e334492147dcd66c1a8",
+      "git_blob_sha": "e0a73db53ac93d200b2cea46c949315c9ce1d2b3"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/search/objective.py",
+      "bytes": 17444,
+      "sha256": "a1075fd60de604b81d898b40e132880ca12d61180f6530c9979904ed35f455f4",
+      "git_blob_sha": "ea5bbf3cd70bd9589ad62c5fb756ee66959b6249"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/search/solver.py",
+      "bytes": 20226,
+      "sha256": "924c5c684cb94d4cf7198a5c4c5c75b134b7f800a0ddc678783dcc48f47c43bb",
+      "git_blob_sha": "04c7d7f52066cd06b6079247d711691e00414233"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/tools/__init__.py",
+      "bytes": 83,
+      "sha256": "91626bb6b02325dc5bf6af09a523e7aa5be6ccac501afb7fc30ac48d41c1756f",
+      "git_blob_sha": "7d4e02aec90f73c96e0cc10920f99de0a49568cf"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/tools/build_webfonts.py",
+      "bytes": 1837,
+      "sha256": "a6d709c7b42649a486bc0ba7b96d277e5acab4631f082641202c68f465eb5db7",
+      "git_blob_sha": "aba24b613fbb7b47829cb573a2389ceefc744c15"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/tools/check_frontend.py",
+      "bytes": 8647,
+      "sha256": "9d281a9db56094d53946c567a55bba32fcc2e097f18ebbf8d3651fa6c0b3e2a3",
+      "git_blob_sha": "9100b905ba6e0c2f90cd580b5e131c9bf3e17436"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/tools/check_handoff.py",
+      "bytes": 4361,
+      "sha256": "4eb1584e3cf398ee84645255b3c40af0b5fe4f7291dc146a7c13d61e0ce99e63",
+      "git_blob_sha": "112b8df199039f40161cb922bd918705589337df"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/tools/freeze_environment.py",
+      "bytes": 2010,
+      "sha256": "77d3df7c4250442a19c7006a530e4c24928f3b12fa55e1531c23b8a9c8750c98",
+      "git_blob_sha": "aaa220a308261c5ee1c7d378263d0b769be1d619"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/tools/package_submission.py",
+      "bytes": 3391,
+      "sha256": "a8b20758b53b74c42f5f478b7cbe45fa84e5884836c0371273cbf56cc4be8903",
+      "git_blob_sha": "0edda3a1f7ffac7ab0d005bc98c50e83e296a729"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/tools/prepare_aesthetics.py",
+      "bytes": 3005,
+      "sha256": "604a773d305836819cdfca9dd669a19257c4a2b65005d1b5937a0c79039ced01",
+      "git_blob_sha": "f5e46838db788e5807e908b7fbdd462b9e80edec"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/tools/prepare_data.py",
+      "bytes": 7145,
+      "sha256": "9e0e2ca37691f419a993045fe795f67d14a2f0a49b93d73a270e2bd91fbcb18b",
+      "git_blob_sha": "da1d7753fed4785ad30602e4384363a10ebad5cd"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/tools/prepare_evaluator.py",
+      "bytes": 4974,
+      "sha256": "5aa35ae24d10d09a9651312d8dbe7301aa02ba4779bee3270414d33e53bda993",
+      "git_blob_sha": "1312e9ec46eb35b11786a20231b13a42ac85f008"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/tools/validate_integrated.py",
+      "bytes": 3257,
+      "sha256": "30476c7ed3a2e0b5d01cdb00559e9811753d7cb12238e846489b4404f892e892",
+      "git_blob_sha": "ef0fbaf5cf7504cb4b5de043121f2b7315a42de0"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/ui/__init__.py",
+      "bytes": 76,
+      "sha256": "0618a020cd38c7d91be550a200e7967357e0545d1a0eb743fd4c3f38c0d7e478",
+      "git_blob_sha": "166901a9cada7f6c22a2d36e87db71de9cfe43ef"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/ui/comparison.py",
+      "bytes": 4775,
+      "sha256": "7f7e96754e13b974ae208d9f7e59f4f130559eb2e970cc30564c0fea41d458a9",
+      "git_blob_sha": "2e717d537aa44d08565b5ef9f5cfca51b8c40d9b"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/ui/postcard.py",
+      "bytes": 4940,
+      "sha256": "6084b1c29485d690c6c60c020142d63e4935030da168cf94ff766ffc9098878b",
+      "git_blob_sha": "e2ca21454e34a4ed0e1b4cc83dee18a66b7b62e4"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/snapshot/src/ui/theme.py",
+      "bytes": 1060,
+      "sha256": "3e51bd3ebaef4647a017778a78787fa4b2044fa3f503bbbbac923db953fafa4e",
+      "git_blob_sha": "836e7c24301ba96458aa1e17fa0c6ecc6668e962"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/source_hashes.json",
+      "bytes": 8548,
+      "sha256": "eb883157aa3414ec99c0b5abf9d0878bd7c29c637d2268938164df4a17a2f53d",
+      "git_blob_sha": "83fe6a4b7dbf1822d85d8bd5e409278d3846b4d3"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/team.json",
+      "bytes": 1436,
+      "sha256": "21fa8ec4adb520015fbba140b198f72f167c95ba9eadfd2f90931d0255ad80d5",
+      "git_blob_sha": "1425f34540a70aa052bf46e4caa2e7ba0b09eadd"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/provenance/verification.json",
+      "bytes": 446,
+      "sha256": "817846179957bc3cad6c12278175b158ac19c9f930166e6cf1a2015301e7d20c",
+      "git_blob_sha": "f9ef2080890c4247c7af21536146e62598b13849"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/README.md",
+      "bytes": 6155,
+      "sha256": "619192cd2136d8dbfc02194ae2e0e9d3a15aa9b2039420fabd263dbaf9e0e4d3",
+      "git_blob_sha": "be5799daf1821a66155efbc2b73cc5bb2492dc3e"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/records/budget160_search_records.zip",
+      "bytes": 1613214,
+      "sha256": "1917080e183ea50e527fac67e565b291368cc8c172649eb8187e15c16d66157e",
+      "git_blob_sha": "1427b0c76f759916a1702ce2770191b6beac4970"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/records/budget40_search_records.zip",
+      "bytes": 504054,
+      "sha256": "3c0e9722cafa7827b9e5e7cd1e0b6bf2b22b2075898af3f49669133f5757b904",
+      "git_blob_sha": "2b253151fd6794c601568e6b98333ef0dd588c3d"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/records/budget80_search_records.zip",
+      "bytes": 875663,
+      "sha256": "842a268a1d4f515385219ff36a48431d771a3cea6c30f750e30cb1b49a75b7cb",
+      "git_blob_sha": "3ec15564f0a734c22a903b413eed2bd2cf434f42"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/records/main_search_records.zip",
+      "bytes": 11533709,
+      "sha256": "23ae60b5d4b06d9b0083fab9e5a3af25b1b3cef3aa9d6b1aca8f0b27bf07854a",
+      "git_blob_sha": "fe14f01aafa944d0e847117fb401c68d55120244"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/budget_results.csv",
+      "bytes": 2682,
+      "sha256": "09a2e425105cd5148a86d4537d6861e932da8e9283e0c2bd56b5bf339f047cf1",
+      "git_blob_sha": "b729238e22d73b7dc27d4885d438df4d88140217"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/comparisons/beach_largest_U_reduction.png",
+      "bytes": 764838,
+      "sha256": "85f60508b12576df37eb0a13e6c5ff420b9f2700f8d78a451d256efa61cf7312",
+      "git_blob_sha": "6aa84113a5fd040704c44dd02a438021b12ace44"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/comparisons/beach_least_U_reduction.png",
+      "bytes": 917972,
+      "sha256": "9971300726e516264dd297042830305746d59d68295f4cd4c87b8098b6717884",
+      "git_blob_sha": "2ba21047d53e0b81cd10a501232dbd863e6454e1"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/comparisons/beach_median_U_change.png",
+      "bytes": 1386776,
+      "sha256": "bc2b8a902d6d50906962d3654552020018e752e9d37b31e60fae74f9baa04f18",
+      "git_blob_sha": "7f6fc185273d493e8c51978216e7837b1df30810"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/comparisons/downtown_largest_U_reduction.png",
+      "bytes": 889123,
+      "sha256": "17dc81de5a66ef34d071688fc49f18efdf060de1bb361ef287c64f3a322b86d6",
+      "git_blob_sha": "816c1578f695810fdef56883e1f76f455b5608f4"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/comparisons/downtown_least_U_reduction.png",
+      "bytes": 714940,
+      "sha256": "491e70f916c7e88f64a8900e9b35e43176a46c71922622e9114aff9890a2f6e1",
+      "git_blob_sha": "3f24dd909d843156b034732ad275fe04119ac234"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/comparisons/downtown_median_U_change.png",
+      "bytes": 1131865,
+      "sha256": "d8fd5dd5cc6411053066cbd501c99c5b2f387f5fb61a7d41b288c8906842001d",
+      "git_blob_sha": "ad8376aff3071b9a16e8d881b2a4408ec77b546f"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/comparisons/mountain_largest_U_reduction.png",
+      "bytes": 799680,
+      "sha256": "5a9f66417a8c76b2ed70095545e078bfe20929228e0c2715be351f43ef84131b",
+      "git_blob_sha": "da74e5c63f70c74591cb692348df64f9e607a7a1"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/comparisons/mountain_least_U_reduction.png",
+      "bytes": 951439,
+      "sha256": "6f73f1f02b445b1426d5535bc97a227650fc5393608590743cff56850a5eb8ee",
+      "git_blob_sha": "c2df8f582c2d751b5e2b486df8b7a9e32d2f352e"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/comparisons/mountain_median_U_change.png",
+      "bytes": 792742,
+      "sha256": "b2540edf677a70ebe2755adc7f06d9dccd500cca9b8d1b732f9da769fc66d393",
+      "git_blob_sha": "6100d1d5a37ab3f74db92072a5aa358568dcd9db"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/comparisons/selection.json",
+      "bytes": 2320,
+      "sha256": "4ea2864c8e66349b7987afe13c4aa541eb061ff57b8f53caacec93d0ea7fda1c",
+      "git_blob_sha": "f45f64fea6d95e7cb74136e544ea1bf232e47e66"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/completion_audit.json",
+      "bytes": 494,
+      "sha256": "fa72353cc84e43fc510a0cbb208488860e95127dcc575f729703fdfef92b0869",
+      "git_blob_sha": "db5be3cc97b66e45761e24295cc927c75f81583c"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/budget_comparison.pdf",
+      "bytes": 19036,
+      "sha256": "422fb43beaefbd851112e29cdfd999c750ac97b8bfda2d65bf50b1befeecb6aa",
+      "git_blob_sha": "4c9f8863ca8db014aaf80e9f59db6ede78ba88be"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/budget_comparison.png",
+      "bytes": 115447,
+      "sha256": "d595d54aac02e792a5be7350d8ab68a30015c5902bb78b6315a539243fbad446",
+      "git_blob_sha": "0d99aac95490405d12630f9d517cd49be31ad609"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/quality_distributions.pdf",
+      "bytes": 31488,
+      "sha256": "48d03eb2b16ff77ceeba260f62eb468d37051ba7fff39b2fec7d87a06a0f4b29",
+      "git_blob_sha": "f108e3a97ae81ab2fac4d3a13efe75f375f465ed"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/quality_distributions.png",
+      "bytes": 255236,
+      "sha256": "be34adbceec58074997ce75b5da762b8f62ce5fe0f8927ebe7ed541d1ea2e52b",
+      "git_blob_sha": "0450d194a47c20964b53b82c87fd134e43d53ce3"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/quality_tradeoffs.pdf",
+      "bytes": 29702,
+      "sha256": "12c2e70c50deb2b7df79a99e8f5c7de96cba04dd047ed40bb18796a3220d5f92",
+      "git_blob_sha": "2c64f625cb77487f8a2647cba1f3cebdb776855d"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/quality_tradeoffs.png",
+      "bytes": 194217,
+      "sha256": "7c973f92620eb80270f15dc90fa0f2d73af7870b1f13512f24ca0bb043fddc1f",
+      "git_blob_sha": "f249407b1a77a74b51d62b5ce15b813c9ab962d0"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/reliability_and_cost.pdf",
+      "bytes": 15779,
+      "sha256": "ff3bf179e877e5934f7a6e1fb0790b6741c9bb9b0629168bf240a1568aa0a5e0",
+      "git_blob_sha": "4c66c4fc1ca8cd16fd5cab020b5d53ce013342c6"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/reliability_and_cost.png",
+      "bytes": 87177,
+      "sha256": "4bb1024ca67704034182e1d7c5d7afc500c08d09659fe831241bd04d4ec33705",
+      "git_blob_sha": "a2032f28a5cb133021752cc9eba62cfb5dd0be62"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/scene_comparison.pdf",
+      "bytes": 18832,
+      "sha256": "31f2abc33fcaa8014d33983941335a8159b4d51caa367d8e56e96db14d14e508",
+      "git_blob_sha": "45aebb4beda36321a8fffab9d9b9e97ab31249f9"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/scene_comparison.png",
+      "bytes": 76736,
+      "sha256": "f895517fbb897ad06f0663591347b1b0903d1b2688e9074e63086010bb0d741d",
+      "git_blob_sha": "19f3b409c9044f7af6bfb76115cbaea0e0543676"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/search_curves.pdf",
+      "bytes": 22313,
+      "sha256": "81db58b0467ffc874cb6a44972636ad08d7755008026bf570ccdaf965707bc74",
+      "git_blob_sha": "f8ef3d1b16ec4af79237100ccb14eb5071c0bf8b"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/search_curves.png",
+      "bytes": 130948,
+      "sha256": "0e6aaa0640f037569ebc459b6a76066ea32b3f430f381ad91269c0d929cae515",
+      "git_blob_sha": "f8c006a61e94a0bb8517fcce396e67473316011c"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/style_id_comparison.pdf",
+      "bytes": 19366,
+      "sha256": "e7714266b5d3d68571428c02b0d6498b9d5f391c501711799c804bf94053dd1e",
+      "git_blob_sha": "f59fe67e4e45fd9ae29d3a2e16db97af99e0d514"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/figures/style_id_comparison.png",
+      "bytes": 92660,
+      "sha256": "39cef38ea995fd5c42414dbbc0b409b8d54a5fb9f8e3e16ab36c2268ca2ef761",
+      "git_blob_sha": "4fecd54df6e19679426f902d866afc602578a296"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/index.html",
+      "bytes": 8152,
+      "sha256": "bf45cc643f8ee3faa8fdd2ab221d13c820daa1aaf6e2df23e6c936a1959e20ec",
+      "git_blob_sha": "74a60a66d02d1efcf3d381d97ff85326d73716ee"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/measurements.json",
+      "bytes": 853796,
+      "sha256": "ef0c5d38bc000fae4407848df629a2f0aaad765da46b97ba183f71c274e4bdb3",
+      "git_blob_sha": "7164cc61ff886355ae619c28360e033a8a572a98"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/overall_results.csv",
+      "bytes": 2807,
+      "sha256": "59ce925d95804a13f7ef30a4b6335ad7f8f27b908cc2ccd57b49736b64d078f9",
+      "git_blob_sha": "18a4e15ac9223e941a0faf88871b0a36ad89d33a"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/pair_metrics.csv",
+      "bytes": 113430,
+      "sha256": "b9fe8ccfc39cee878bd76e9b2e1de04df7f7a9676e3bd7e37c102917a5c5e22e",
+      "git_blob_sha": "1a0598ad30065e5b69100a6c946830434d01eb25"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/paired_ablations.csv",
+      "bytes": 2405,
+      "sha256": "964abc2ad96df6bebe8f3f5e056e2f8c22b642570061db721325c40300e188fa",
+      "git_blob_sha": "33fbc40ebeb30b555fcecae87129486681df5049"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/progress.json",
+      "bytes": 269,
+      "sha256": "530cd2e7c70a749b19264bd49a084995e7de751c2ff7036e0d896dfbb6c18748",
+      "git_blob_sha": "548e01f5287e2e673ec925e70a2d10912a9aa5d0"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/reliability_and_cost.csv",
+      "bytes": 1056,
+      "sha256": "76549ee6f9c8260012f6fedbff8f9775bbab06e25f0f4b3c1f67aabf1aa803c6",
+      "git_blob_sha": "fafb8cef3993b4ca37571f3fb7dd1df52200b8f2"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/run_metrics.csv",
+      "bytes": 395790,
+      "sha256": "cca81083d4c53f6bfedc3fa945247984247c404dfbc0acd17f18f40d08b96818",
+      "git_blob_sha": "4e8b7cfdeb0ece3686e254248a4672b70fe711e4"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/scene_results.csv",
+      "bytes": 7407,
+      "sha256": "52f3b5646f99febefb4438a50087b9ae3be8f42c36f86fd00cf8a250cf9e7504",
+      "git_blob_sha": "b1bbf01a475ddbbec03b7a338a946cc34cb97071"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/report/style_results.csv",
+      "bytes": 9492,
+      "sha256": "2ecd0280786ca80f3ca6f03a4789cac640f126bf80dd130d93902b42a47ef4e3",
+      "git_blob_sha": "9780da396cf4b7c2076b4fd9fb5ef26e1498f06f"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/status.json",
+      "bytes": 457,
+      "sha256": "b1b8d5beb77dd785bea4575e18f982cbc3527dca5fc5eef31b609ee6ce343021",
+      "git_blob_sha": "6973d60edc8d7c88b1869323f1a97513ed81f2ea"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/STUDY_README.txt",
+      "bytes": 2785,
+      "sha256": "b32ec70bc41c973604756ee551c69bba89c1d86124e61c748eec4312d01af49b",
+      "git_blob_sha": "37d8226dd3c01e037115a03cc95896032230d2a6"
+    },
+    {
+      "path": "Final/outputs/experiments/report-gpu-20261130/THIRD_PARTY.md",
+      "bytes": 4555,
+      "sha256": "e9640ba5a363a344544da2b678903569229ebd4656c0189ce8c00c4b59ec3b8a",
+      "git_blob_sha": "eca493a0594516d81b09ae14e967f6a6de0795aa"
+    }
+  ],
+  "file_count": 242,
+  "total_bytes": 51191754
+}

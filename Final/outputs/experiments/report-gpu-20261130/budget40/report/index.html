@@ -1,0 +1,33 @@
+<!doctype html><html lang='en'><meta charset='utf-8'><title>StyleRoute experiment report</title>
+<style>body{font:16px Arial,sans-serif;max-width:1250px;margin:35px auto;padding:0 20px;color:#24313a}table{border-collapse:collapse;margin:20px 0;width:100%}td,th{padding:9px;border:1px solid #ccd4db;text-align:right}th:first-child,td:first-child{text-align:left}img{max-width:100%;margin:15px 0}code{background:#eef2f4;padding:2px 5px}.status{padding:16px;background:#eaf2f6}</style>
+<h1>StyleRoute: Regional Style Transfer Experiments</h1>
+<p class='status'><b>COMPLETE</b><br>Completed searches: 36 / 36; evaluated outputs: 36. Updated: 2026-11-30T00:48:21.611970+00:00.</p>
+<h2>Protocol</h2>
+<p>Search backend: <b>Recorded in run artifacts</b>. Independent final evaluation backend: <b>cpu</b>. CPU and GPU experiment roots are analyzed separately.</p>
+<p>Split: pilot; planned pairs: 12; seeds per pair: 3. Search methods: CMA-Compensated. The shared baseline is global AdaIN at alpha 0.6. Content: 512 x 512; style reference: long side 512; FP32. Maximum search budget: 40 real candidate evaluations, including baseline and warmup.</p>
+<p>All final outputs are re-evaluated with common NIMA, nonuniformity, MUSIQ-AVA and contour metrics. MUSIQ is excluded from search. NIMA and MUSIQ both use AVA data; these proxies do not establish human preference. Style feasibility: T &lt;= 1.05 T0. Objective J is not compared between legacy and landscape scoring.</p>
+<h2>Overall quantitative results</h2>
+<p>Seeds are averaged within each pair before overall aggregation. Baseline rows occur once per pair. In-progress tables contain available data only; missing outputs are never replaced by zero. Confidence intervals in the CSV tables use 2,000 stratified content-cluster bootstrap samples, preserving shared styles. Intervals with fewer than two content clusters are unavailable. Pair-level results from partially completed contents are preliminary.</p>
+<table><tr><th>Method</th><th>Pairs</th><th>NIMA change</th><th>U change</th><th>Q / Q0</th><th>T / T0</th><th>MUSIQ change</th><th>Contour F1 change</th></tr><tr><td>AdaIN</td><td>12</td><td>0.0000</td><td>0.0000</td><td>1.0000</td><td>1.0000</td><td>0.0000</td><td>0.0000</td></tr><tr><td>CMA-Compensated</td><td>12</td><td>0.1026</td><td>-0.3764</td><td>1.0077</td><td>0.9286</td><td>0.0872</td><td>-0.0185</td></tr></table>
+<h2>Reliability and computational cost</h2>
+<p>Improvement/decline thresholds are 0.01 score units; they are reporting conventions, not perceptual thresholds. Fallback uses each method's own objective and threshold, so it is not a common quality success criterion. Fallback outputs remain in all quality summaries. Search wall time excludes pipeline initialization, disk export and final independent evaluation; runtime metadata records CPU/GPU details.</p>
+<table><tr><th>Method</th><th>Runs</th><th>Fallback rate</th><th>Final feasible rate</th><th>Search time (s)</th><th>Candidate evaluations</th></tr><tr><td>CMA-Compensated</td><td>36</td><td>0.0000</td><td>1.0000</td><td>25.3492</td><td>40.0000</td></tr></table>
+<h2>Ablation interpretation</h2><p>AdaIN versus the full method measures total benefit. CMA-Landscape versus CMA-Compensated measures adding local compensation and joint optimization of one shared beta, including the extra dimension and warmup candidates. Risk differs in both search space and objective; it is a historical-system baseline, not an isolated search-algorithm ablation. Optional CMA-Legacy additionally differs from CMA-Landscape in objective terms and fallback threshold. Paired contrasts include only pairs with all planned seeds for both searched methods.</p>
+<h2>Figures</h2>
+<figure><img src='figures/quality_distributions.png' alt='quality distributions'><figcaption>Quality Distributions (PNG and vector PDF available)</figcaption></figure>
+<figure><img src='figures/quality_tradeoffs.png' alt='quality tradeoffs'><figcaption>Quality Tradeoffs (PNG and vector PDF available)</figcaption></figure>
+<figure><img src='figures/reliability_and_cost.png' alt='reliability and cost'><figcaption>Reliability And Cost (PNG and vector PDF available)</figcaption></figure>
+<figure><img src='figures/scene_comparison.png' alt='scene comparison'><figcaption>Scene Comparison (PNG and vector PDF available)</figcaption></figure>
+<figure><img src='figures/search_curves.png' alt='search curves'><figcaption>Search Curves (PNG and vector PDF available)</figcaption></figure>
+<figure><img src='figures/style_id_comparison.png' alt='style id comparison'><figcaption>Style Id Comparison (PNG and vector PDF available)</figcaption></figure>
+<h2>Exact saved-image comparisons</h2><p>Seed zero only. For each scene, cases are selected by largest reduction, median change and least reduction in U. These labels do not assert overall perceptual quality. All methods use identical crop coordinates, selected by largest pixel change from the AdaIN baseline. Duplicate cases are omitted. Selection and crop coordinates are stored in comparisons/selection.json.</p>
+<img src='comparisons/beach_largest_U_reduction.png' alt='beach largest_U_reduction'>
+<img src='comparisons/beach_median_U_change.png' alt='beach median_U_change'>
+<img src='comparisons/beach_least_U_reduction.png' alt='beach least_U_reduction'>
+<img src='comparisons/downtown_largest_U_reduction.png' alt='downtown largest_U_reduction'>
+<img src='comparisons/downtown_median_U_change.png' alt='downtown median_U_change'>
+<img src='comparisons/downtown_least_U_reduction.png' alt='downtown least_U_reduction'>
+<img src='comparisons/mountain_largest_U_reduction.png' alt='mountain largest_U_reduction'>
+<img src='comparisons/mountain_median_U_change.png' alt='mountain median_U_change'>
+<img src='comparisons/mountain_least_U_reduction.png' alt='mountain least_U_reduction'>
+<h2>Limitations</h2><p>The curated dataset is small and non-random. Pilot and evaluation share four style references; unseen-style generalization is not tested. Urban scenes contain more low-light examples. SLIC regions need not be semantic. Lower nonuniformity may suppress desired artistic texture. Finite-budget heuristic optimization cannot guarantee a global optimum. Final feasibility is checked separately from the fraction of feasible search candidates.</p><h2>Reproducibility</h2><p>See protocol.json and provenance/ for frozen configurations, source snapshots and SHA256 hashes. Per-run FP32 outputs, PNGs, trajectories, region artifacts and metadata are under the experiment split directory. Tables use UTF-8 CSV. All report text, annotations, legends and axes are English.</p></html>

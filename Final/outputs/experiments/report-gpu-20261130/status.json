@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "pid": 56652,
+  "started_at": "2026-11-29T18:00:48.576028+00:00",
+  "expected_main_searches": 648,
+  "updated_at": "2026-11-30T02:30:09.085406+00:00",
+  "batch": 324,
+  "total_batches": 324,
+  "split": "pilot",
+  "pair_id": "downtown_01__met_436121",
+  "seed": 2,
+  "budget": 160,
+  "methods": [
+    "cma_compensated"
+  ],
+  "completed_main_searches": 648,
+  "finished_at": "2026-11-30T02:30:09.085406+00:00"
+}

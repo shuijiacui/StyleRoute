@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-11-29T18:00:48.928144+00:00",
+  "requested_device": "cuda",
+  "search_device": "cuda",
+  "final_evaluation_device": "cpu",
+  "main_split": "evaluation",
+  "main_pairs": 72,
+  "methods": [
+    "risk",
+    "cma_landscape",
+    "cma_compensated"
+  ],
+  "baseline": "Global AdaIN alpha=0.6",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "budget": 80,
+  "expected_main_searches": 648,
+  "with_budget_study": true,
+  "budget_study": {
+    "split": "pilot",
+    "pairs": 12,
+    "method": "cma_compensated",
+    "budgets": [
+      40,
+      80,
+      160
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "role": "exploratory"
+  },
+  "main_statistics": "Seed means within pair; stratified content-cluster bootstrap, 2000 samples",
+  "case_selection": "Seed 0; largest, median and least U reduction per scene; shared difference crop",
+  "report_language": "English",
+  "independent_metric": "MUSIQ-AVA, excluded from search",
+  "timing": "Sequential searches; final evaluation and figure export run between search batches",
+  "source_hash_file": "provenance/source_hashes.json",
+  "experiment_sha256": "6b7cf57faf09a1c00ca718b0234364e01235fc040d415c6437a819b49337eac3",
+  "team_config_sha256": "21fa8ec4adb520015fbba140b198f72f167c95ba9eadfd2f90931d0255ad80d5"
+}

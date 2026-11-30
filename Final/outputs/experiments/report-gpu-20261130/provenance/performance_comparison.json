@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "method": "cma_compensated",
+      "cpu_reference_seconds": 93.457,
+      "gpu_seconds": 22.563,
+      "observed_ratio": 4.142046713646235,
+      "selected_image_mean_absolute_difference": 2.4586196900600044e-07,
+      "selected_image_max_absolute_difference": 9.059906005859375e-06
+    },
+    {
+      "method": "cma_landscape",
+      "cpu_reference_seconds": 127.103,
+      "gpu_seconds": 19.718,
+      "observed_ratio": 6.446039152043817,
+      "selected_image_mean_absolute_difference": 2.351506083186905e-07,
+      "selected_image_max_absolute_difference": 8.046627044677734e-06
+    },
+    {
+      "method": "risk",
+      "cpu_reference_seconds": 80.981,
+      "gpu_seconds": 4.281,
+      "observed_ratio": 18.916374678813362,
+      "selected_image_mean_absolute_difference": 2.394384637227631e-07,
+      "selected_image_max_absolute_difference": 1.2636184692382812e-05
+    }
+  ],
+  "scope": "One pilot pair, one seed, budget 80. CPU values are earlier saved runs, not a new repeated matched benchmark. Search times exclude final report export."
+}

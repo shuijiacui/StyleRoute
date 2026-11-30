@@ -1,0 +1,13 @@
+{
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "torch_file": "D:\\AI\\Intro to AI\\project\\.venv-gpu\\Lib\\site-packages\\torch\\__init__.py",
+  "cuda_runtime": "13.0",
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "capability": [
+    12,
+    0
+  ],
+  "convolution_passed": true,
+  "output_device": "cuda:0"
+}

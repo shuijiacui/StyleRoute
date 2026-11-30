@@ -1,0 +1,129 @@
+{
+  "split": "pilot",
+  "count": 12,
+  "rows": [
+    {
+      "pair_id": "beach_01__met_436535",
+      "A": 5.209924697875977,
+      "U": 1.7711742487540534,
+      "U_L": 0.7706914738569624,
+      "U_ab": 2.000965549794182,
+      "pair_cache_key": "ac93c27b14ec784f6cc95d3f90d52fbe575b7c10b6e3d37a4b85f30eb48f6aa2"
+    },
+    {
+      "pair_id": "beach_01__met_45434",
+      "A": 5.130395412445068,
+      "U": 1.9186331038651157,
+      "U_L": 1.3149977780199642,
+      "U_ab": 1.207270651690303,
+      "pair_cache_key": "c3e4815ef7238b9c2b405ad5a08c3629621ac356e3ff935734cd55da0db66f9c"
+    },
+    {
+      "pair_id": "beach_01__met_437854",
+      "A": 5.409644603729248,
+      "U": 1.0739553426283965,
+      "U_L": 0.6484772554131639,
+      "U_ab": 0.8509561744304652,
+      "pair_cache_key": "a9960fd286f422233c74a7df8a60883a20afe1a32db1f98feec9f834196fc30f"
+    },
+    {
+      "pair_id": "beach_01__met_436121",
+      "A": 5.633788585662842,
+      "U": 2.083770176162725,
+      "U_L": 1.549142935426267,
+      "U_ab": 1.0692544814729168,
+      "pair_cache_key": "fb2c0a7fa92a52b12fe3040766d14296534b7280359e03a9c355a587b975eebb"
+    },
+    {
+      "pair_id": "mountain_01__met_436535",
+      "A": 5.7445478439331055,
+      "U": 1.573145664822728,
+      "U_L": 1.0028004644032624,
+      "U_ab": 1.1406904008389311,
+      "pair_cache_key": "719bc5172c6bc86cba44c5b4965d3494ee489cee1c2e59ed88dcdd5d33aff03b"
+    },
+    {
+      "pair_id": "mountain_01__met_45434",
+      "A": 5.549368381500244,
+      "U": 1.6286762450303693,
+      "U_L": 1.0646499426067446,
+      "U_ab": 1.1280526048472492,
+      "pair_cache_key": "2ff2c73cdbef3f8fedbc4d72cf6fdf337330112bffc70928f83f6efa1bf57d93"
+    },
+    {
+      "pair_id": "mountain_01__met_437854",
+      "A": 5.7713446617126465,
+      "U": 0.5631466579710547,
+      "U_L": 0.3738744112775628,
+      "U_ab": 0.37854449338698376,
+      "pair_cache_key": "05a12464691299a1d1a994239161fd0495923603ac9dfbf1327640f16ae8bc85"
+    },
+    {
+      "pair_id": "mountain_01__met_436121",
+      "A": 5.871679306030273,
+      "U": 1.2370783422901683,
+      "U_L": 0.9189799545890982,
+      "U_ab": 0.6361967754021403,
+      "pair_cache_key": "80887fd6afa13d380f7a36977e410725b9945dd75610f39b5acc4e933f9346c9"
+    },
+    {
+      "pair_id": "downtown_01__met_436535",
+      "A": 5.979267597198486,
+      "U": 2.9530548928777183,
+      "U_L": 1.8389511443585171,
+      "U_ab": 2.2282074970384027,
+      "pair_cache_key": "940e3d75a73883a0d16b7874edb744ec736e3486f588b25bf7bc3b1cd5e16496"
+    },
+    {
+      "pair_id": "downtown_01__met_45434",
+      "A": 5.737545013427734,
+      "U": 2.5363042887317304,
+      "U_L": 1.530916081156922,
+      "U_ab": 2.010776415149617,
+      "pair_cache_key": "2d89860aa8df92a01138a97810c5bdcbc8a1fa0921a72e6ef900a200c9494d46"
+    },
+    {
+      "pair_id": "downtown_01__met_437854",
+      "A": 6.084584712982178,
+      "U": 0.9811191762533433,
+      "U_L": 0.6554068432907171,
+      "U_ab": 0.6514246659252525,
+      "pair_cache_key": "dead97d6db62872f0c497d8c5ef35353dd8e09042fa6a2f5258d8ec9322050df"
+    },
+    {
+      "pair_id": "downtown_01__met_436121",
+      "A": 5.968814849853516,
+      "U": 1.4086292871167239,
+      "U_L": 0.8839989232329998,
+      "U_ab": 1.0492607277674482,
+      "pair_cache_key": "e1f89934ade02df713bf3dd10ab8b362963d5bc7fb71584f39710e569e174747"
+    }
+  ],
+  "scales": {
+    "aesthetic_scale": 1.0,
+    "uniformity_scale": 1.6009109549265488,
+    "structure_scale": 1.0
+  },
+  "manifest_sha256": "e320a81542b9385fa653bac91a563dc5617de1f3a8a304b29865a9f8632be341",
+  "aesthetic": {
+    "model": "nima-vgg16-ava",
+    "dataset": "AVA",
+    "range": [
+      1,
+      10
+    ],
+    "source": "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/NIMA_VGG16_ava-dc4e8265.pth",
+    "download_source": "https://hf-mirror.com/chaofengc/IQA-PyTorch-Weights/resolve/main/NIMA_VGG16_ava-dc4e8265.pth",
+    "sha256": "dc4e8265bee9475027f321adcb4241bb0ec15722c955d53e3869492b7f33ab34",
+    "implementation": "IQA-PyTorch reproduction; not original authors' weights"
+  },
+  "rule": "A=max(1,p85-p15); U=max(.25,median baseline U); Q=baseline-relative",
+  "weights": {
+    "A": 0.4,
+    "U": 0.4,
+    "Q": 0.2
+  },
+  "style_slack": 0.05,
+  "weights_status": "prespecified, not human-fitted",
+  "calibration_id": "63b1e793219e666c221c9c98092e28fc3d403922a8e028f6d7db7ed503989b28"
+}

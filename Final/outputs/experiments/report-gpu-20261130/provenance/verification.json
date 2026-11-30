@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-29T18:01:28.808134+00:00",
+  "cpu_regression_tests_passed": 59,
+  "lint": "passed",
+  "cuda_convolution": "passed",
+  "full_cuda_pilot_searches": 3,
+  "cuda_pilot_candidate_budget": 80,
+  "cpu_archive_root": "outputs/experiments/report-main-20261130",
+  "cpu_archive_searches": 24,
+  "scope": "The CUDA pilot is excluded from formal evaluation. Earlier CPU timing references are not a repeated matched benchmark."
+}
