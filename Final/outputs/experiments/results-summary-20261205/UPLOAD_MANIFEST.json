@@ -1,0 +1,266 @@
+{
+  "scope": "New global alpha supplement and six-method summary; frozen code; no active source replacement",
+  "file_count": 37,
+  "files": [
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/build_summary.py",
+      "bytes": 27595,
+      "sha256": "a83f21b445f9b0cd72b6f6179df14748a5d728bcbff0126670983eb676becc49",
+      "git_blob_sha": "3a4c03642d25f2be36abbf39cc8844c94e290921",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/data.json",
+      "bytes": 2070235,
+      "sha256": "42e2dfa17e8c4f941ae3e9f5e307e5eb1782efd4136c98d2d9195dec771b02cc",
+      "git_blob_sha": "4333a99dffc2703088b4ff94a207717720fdad8c",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/IMAGE_ATTRIBUTIONS.csv",
+      "bytes": 6229,
+      "sha256": "2ba7314367b6d5e334c47f3362086f29e9ffb38424fa897ebfc6d7ed108b4a6d",
+      "git_blob_sha": "8f3353d3dc92c5d65d27f1d8a59e90ebe72ebdf6",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/index.html",
+      "bytes": 24249,
+      "sha256": "0bd1d773e621724ca56ee1ee64a8fac3f766d5687a2e87d04161eced42aa17f0",
+      "git_blob_sha": "1b083ab92f9d6e6b79f1ea73855d5aa55189f7bc",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/LICENSES/AdaIN-MIT.txt",
+      "bytes": 1068,
+      "sha256": "cac60b351360e641823e739fa9701bc22dc0547d300d1c54c4a0c040fc6e6e2b",
+      "git_blob_sha": "82c7b41af6e01f19c7aa154c8a8f0fae72eddb96",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/LICENSES/PyIQA-license.txt",
+      "bytes": 4659,
+      "sha256": "7cfe4165a261b8f7fb71331f68da011c583e28c3dc3208e934ae7ccc4441cc46",
+      "git_blob_sha": "d59a7f2fc20f089d584d444ecff562e209ba0881",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/README.md",
+      "bytes": 18421,
+      "sha256": "35ef833b72ff8f6671b604dd9f28dbd0a60d0aeaf49fb3f36c959d08905ee719",
+      "git_blob_sha": "c54eace7ee40fb73d1b0e5d99100b8ca5483324b",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/comparisons/beach_largest_U_reduction.png",
+      "bytes": 1110549,
+      "sha256": "b47db40f9a03e94c655db7741eb6aef440f74a420dcdda63670a27ab990a88e8",
+      "git_blob_sha": "6caef62edce82a3e85d1aa4ca19bbab1f3e7583b",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/comparisons/beach_least_U_reduction.png",
+      "bytes": 1114559,
+      "sha256": "a456fc5129f8a412a82b693daf8e2c26e7f9e69b62be5ffa6b01c80ed315b194",
+      "git_blob_sha": "6f02b43df8150d08da68f8bc5c776f8e66da0ffc",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/comparisons/beach_median_U_change.png",
+      "bytes": 1917181,
+      "sha256": "e28773a7e8461d023264db71f3a75c66ba001a53fa7329a5be2ccd9e017360a7",
+      "git_blob_sha": "c1ace8c40c69432f3d635d2a470d6b2a97b03a85",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/comparisons/downtown_largest_U_reduction.png",
+      "bytes": 1295880,
+      "sha256": "f1af77de2a04c4c9d365386aaab2e4c6c51179c953eb97a6ef63dd8421d62cad",
+      "git_blob_sha": "b00fb7b3aab497ca8ed73dbd4f7409e27d502da4",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/comparisons/downtown_least_U_reduction.png",
+      "bytes": 862512,
+      "sha256": "5530ce9af7ac37e109691f006ef20a57899105efe388d19d4db16a6ad20dc17f",
+      "git_blob_sha": "002115d9785d2145075535bc36d64d28484f90dd",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/comparisons/downtown_median_U_change.png",
+      "bytes": 1598690,
+      "sha256": "c8846d6a3fc0856c6e12fc14d09caf3cf556c12f9c4d1653358678fd3caaff0e",
+      "git_blob_sha": "f184ca7d1c8b349a12943aea8e66c241a20e506e",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/comparisons/mountain_largest_U_reduction.png",
+      "bytes": 815817,
+      "sha256": "9454b84c52c9ceb1a6e492b4aaadc898b8830dd8437f210090122163d9d37c53",
+      "git_blob_sha": "cc67b8b2e65583b6a721f903376119fe2acae85c",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/comparisons/mountain_least_U_reduction.png",
+      "bytes": 1160624,
+      "sha256": "f1d311adc8468100056d4ab590fa8a10f07c0e2b138bf38acd78ead976ce1c70",
+      "git_blob_sha": "77058ca3953f56e174bdb825fc9bc39e5658a19b",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/comparisons/mountain_median_U_change.png",
+      "bytes": 968764,
+      "sha256": "1c4fb5b2b77cbcddd372f017ff76b448dedabf0fb61205fa38a18bb72d94150d",
+      "git_blob_sha": "4209ca88615aad78be787cd19fdaeb33c6102760",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/comparisons/selection.json",
+      "bytes": 2320,
+      "sha256": "4ea2864c8e66349b7987afe13c4aa541eb061ff57b8f53caacec93d0ea7fda1c",
+      "git_blob_sha": "f45f64fea6d95e7cb74136e544ea1bf232e47e66",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/budget_comparison.pdf",
+      "bytes": 19507,
+      "sha256": "71126028ca3a4c7e0500ee42367b027e32774f1da0d8bf05e5d9575e96eac87b",
+      "git_blob_sha": "9e2a978a2ecf878c743bbfe91fc174bd3e14f6e0",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/budget_comparison.png",
+      "bytes": 117509,
+      "sha256": "e8e39b8d06d4e08b9dcacda40e6502461f04b3deab05b917fa4a370d7499fbfb",
+      "git_blob_sha": "b11ac5e408aeacfcf040dde9cfdc22b2b9595862",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/paired_contrasts.pdf",
+      "bytes": 20255,
+      "sha256": "2f89ae5d5a34dd91111f4b31af3c123ca81cc8925145af340f765d234f522697",
+      "git_blob_sha": "6f55dbbde40f4f4a3fa7667a8afa633a0a6a2250",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/paired_contrasts.png",
+      "bytes": 73706,
+      "sha256": "7650455af2e0197266b3004c89a7df19a75a6cbed58f0bd7091ad8cd98b17be5",
+      "git_blob_sha": "ac143eefd7e35a75351240e94283077ae971960c",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/quality_distributions.pdf",
+      "bytes": 38072,
+      "sha256": "bf5b37bf2353bff3d05048c9779496786cd4735f2a8f7441dd1d024239f9fa4f",
+      "git_blob_sha": "3851fd5fa76e5f564e2daa2407707479134281ee",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/quality_distributions.png",
+      "bytes": 318328,
+      "sha256": "0dbbaf39c302aa320d5e0b7cf71d12497acf4f7645089e547d612cf66bea5e65",
+      "git_blob_sha": "e249fb3c57af75569e491478b87b7460b5d77c61",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/quality_tradeoffs.pdf",
+      "bytes": 33131,
+      "sha256": "99c0978e87a38530d27805e9d15c2dd714993e54983fb287d97728b21e16d677",
+      "git_blob_sha": "c7ba8eedc30aa15cb37382f66528d1b65c8e40ab",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/quality_tradeoffs.png",
+      "bytes": 217733,
+      "sha256": "215f66dac40f53daaad5c5553117bcddee0dbae6fd83c08387a33e597c7650c0",
+      "git_blob_sha": "d57330194c9a15c187c8afaf9a8264b6ac860ed8",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/reliability_and_cost.pdf",
+      "bytes": 17877,
+      "sha256": "ef6be0a2c8a7487e24756d0c623e2691373a592b66c27e143745e7f8ed03821b",
+      "git_blob_sha": "c04ec5e2380b4681213922f0c67df190f7ba4b67",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/reliability_and_cost.png",
+      "bytes": 114247,
+      "sha256": "5a4190288a7e98b5192fdfaa5e53954fc1dfab30c8caedce854b9a223bc74bd6",
+      "git_blob_sha": "d5cf5537d6c390457327a4002453d61bde517943",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/scene_comparison.pdf",
+      "bytes": 19837,
+      "sha256": "1e76c580c02a10b58899711021b3eb9763f1d05594e235dee6eaf38e44882934",
+      "git_blob_sha": "1ff67f9becd7cbd5404af4bb83bd2c1c2924a06a",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/scene_comparison.png",
+      "bytes": 110173,
+      "sha256": "901ff857137f3ad5c006e1aa8122ce02828487d805c19abf437a9b8e74de8245",
+      "git_blob_sha": "7b251acb69204732b66df7d17db084c0a7afa977",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/search_curves.pdf",
+      "bytes": 24017,
+      "sha256": "3ebd41fe871b3c1691873c9424cd361ac06d8508af0d0d6224cbcd26521a54ae",
+      "git_blob_sha": "bb03b84c37f6ade9f4e5e73406da259a8e7b0d36",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/search_curves.png",
+      "bytes": 156183,
+      "sha256": "e307fde659bdf882f3490ca996f770bf63bcdbb19e4392cbdfc8617ec400abd7",
+      "git_blob_sha": "e1d790276ca082afff0ada190b9f2bb679791f4a",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/style_id_comparison.pdf",
+      "bytes": 21163,
+      "sha256": "91397f43a3ba883d50fe0bb364371584bd73a3e51520644f043cb187c608e732",
+      "git_blob_sha": "97689de14515377b12fddf2202568360908b2dd2",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/report/figures/style_id_comparison.png",
+      "bytes": 132036,
+      "sha256": "ad5e01c8cd09b6855a71bb662dd5966c53e5b66c7b063e3553a1dc70c5dc49a9",
+      "git_blob_sha": "ff35a6414ec6fed71fdea5c224437d5224f8e5ba",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/run_index.json",
+      "bytes": 1748884,
+      "sha256": "ef4ef8646f698997182ac9ba8597acb712353f216164cc7958697e39b8344ea4",
+      "git_blob_sha": "e606737a5d727aa53a8d4267392d0fc3e3f04870",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/THIRD_PARTY.md",
+      "bytes": 4555,
+      "sha256": "e9640ba5a363a344544da2b678903569229ebd4656c0189ce8c00c4b59ec3b8a",
+      "git_blob_sha": "eca493a0594516d81b09ae14e967f6a6de0795aa",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/validation.json",
+      "bytes": 2810,
+      "sha256": "3a7694cb5bc76eb74307690389fc8e433296b873005431b568c42daceda07913",
+      "git_blob_sha": "c1de469a71f273a2636f8a71f26beefa907ccc74",
+      "existing_sha": null
+    },
+    {
+      "path": "Final/outputs/experiments/results-summary-20261205/汇总.md",
+      "bytes": 17454,
+      "sha256": "90ae4553899e2d049ff43e2210cd837cc3fcec88e31572981d762b6b14c33053",
+      "git_blob_sha": "ca4963ca21ea6c44e979653049bbcd4139f09080",
+      "existing_sha": null
+    }
+  ],
+  "binary_artifacts": "Full per-run PNG/FP32 arrays, region arrays and weights remain local; selected report image comparisons are included."
+}

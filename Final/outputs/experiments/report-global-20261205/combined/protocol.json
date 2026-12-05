@@ -1,0 +1,17 @@
+{
+  "search_device": "cuda",
+  "final_evaluation_device": "cpu",
+  "methods": [
+    "risk",
+    "cma_landscape",
+    "cma_compensated",
+    "cma_global_landscape"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "reference_root": "D:\\AI\\Intro to AI\\project\\outputs\\experiments\\report-gpu-20261130",
+  "scope": "Complete matched pairs only; existing regional results reused."
+}

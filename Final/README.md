@@ -61,3 +61,10 @@ $py = ".\.venv\Scripts\python.exe"
 
 [架构和评分](docs/architecture.md) · [图像来源与清单](resources/images/README.md) · [第三方许可](docs/THIRD_PARTY.md)
 
+## 最新正式实验结果
+
+已完成正式主实验、旧评分对照、全局 α 对照与预算实验，共 **1,188 次搜索**。正式集 72 个图对、三个种子，五种搜索方法各 216 次；另有 108 次独立 pilot 预算实验。AdaIN α=0.6 为共享基准，不重复计入搜索次数。
+
+[最新完整结果汇总](outputs/experiments/results-summary-20261205/README.md) 包含六方法结果、配对置信区间、场景与风格分组、预算实验和真实图像对照；[全局 α 对照](outputs/experiments/report-global-20261205/README.md)附完整搜索记录与冻结代码。
+
+相对相同新评分的全局 α 搜索，区域搜索的配对差异为 NIMA +0.2031、U −0.4874、MUSIQ +0.0615；结构与轮廓保持略差。补偿进一步降低 U，但 NIMA 略降、耗时增加。两种区域新方法相对 AdaIN 的 MUSIQ 改善区间均跨零，不能声称所有指标全面提升。详细结果和适用边界见完整汇总。

@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "checked_at": "2026-12-05T10:23:59.620944+00:00",
+  "formal_outputs_verified": 1080,
+  "budget_outputs_verified": 108,
+  "checks": [
+    "Exact expected pair/method/seed sets; no duplicates or missing runs",
+    "Selected tensor and metadata SHA256 match the independent evaluation cache",
+    "Shared baseline tensors, partitions, inputs and generation settings agree",
+    "All formal runs use 80 candidates; all saved final outputs are style-feasible",
+    "Original frozen GPU shared code/weights and global frozen snapshot verified"
+  ],
+  "source_sha256": {
+    "outputs\\experiments\\report-gpu-20261130\\protocol.json": "6a29c585db3723308a16773aeaaab732e3885edc267fba1f4cf3bdb9e45e8566",
+    "outputs\\experiments\\report-gpu-20261130\\report\\measurements.json": "ef0c5d38bc000fae4407848df629a2f0aaad765da46b97ba183f71c274e4bdb3",
+    "outputs\\experiments\\report-gpu-20261130\\evaluation\\summary.json": "b4ed83ec1ba00f950372c7faada6b25affe363e2b3dbf3cd1ec6bea94be8446a",
+    "outputs\\experiments\\report-legacy-20261130\\protocol.json": "86dd60691018b8ecebfa0a6ac7b648bb44190638d8bd3636d22ad83b096a42ed",
+    "outputs\\experiments\\report-legacy-20261130\\report\\measurements.json": "9a953e8127a8c805718d2ca45eb32380e235eeb16dea154a89c355c270913b28",
+    "outputs\\experiments\\report-legacy-20261130\\evaluation\\summary.json": "c0714119241a4194bc0f19cd0f0faaf140178766b3cad417db5285a16d696428",
+    "outputs\\experiments\\report-global-20261205\\protocol.json": "f71114cf08ee7400d7622acc11556d16408ccf794404ebc6b918a991de46534a",
+    "outputs\\experiments\\report-global-20261205\\report\\measurements.json": "7c7ceae8e8992c7f9d28c65c9aa77a281251b55cf0ffce246bd6f9a994d8a194",
+    "outputs\\experiments\\report-global-20261205\\evaluation\\summary.json": "5fc639feae4105b778c304c556ec76e531932154bf3926a2c97e09f077629c45",
+    "outputs\\experiments\\report-gpu-20261130\\budget40\\report\\measurements.json": "fbe2698caffeac849223c17e5117ad3fd8dc611c3b110a677e31c7343f2d9d58",
+    "outputs\\experiments\\report-gpu-20261130\\budget40\\pilot\\summary.json": "fb65b045be57cc2af4eed1d601427e5215421681b9f6dcaa11f53df998c6217d",
+    "outputs\\experiments\\report-gpu-20261130\\budget80\\report\\measurements.json": "6f44c8734623486b1eb9dcb0970229fed544506dd616bcc6d9c0b257fa9c740d",
+    "outputs\\experiments\\report-gpu-20261130\\budget80\\pilot\\summary.json": "9b1b9094ea888287e4cceb3cfcc1b04d92da136420c927cb04409faa5ef90da7",
+    "outputs\\experiments\\report-gpu-20261130\\budget160\\report\\measurements.json": "4d8487e594ae0781d70a3869a2c21a4b16a09bfc419b5d946b1f056c9ffb7f03",
+    "outputs\\experiments\\report-gpu-20261130\\budget160\\pilot\\summary.json": "fc8038833d2a19354171ea6c07d93fe1ff78f425dfa1139d0576e045218701f0"
+  }
+}

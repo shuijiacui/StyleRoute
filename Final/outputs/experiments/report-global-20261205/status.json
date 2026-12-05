@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "pid": 11920,
+  "started_at": "2026-12-05T08:41:07.215271+00:00",
+  "expected_searches": 216,
+  "updated_at": "2026-12-05T10:09:54.589404+00:00",
+  "pair_id": "downtown_07__met_436121",
+  "batch": 72,
+  "total_batches": 72,
+  "completed_searches": 216,
+  "matched_pairs": 72,
+  "finished_at": "2026-12-05T10:09:54.589404+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "reference_root": "D:\\AI\\Intro to AI\\project\\outputs\\experiments\\report-gpu-20261130",
+  "methods": [
+    "cma_global_landscape"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "budget": 80,
+  "expected_searches": 216,
+  "extension_files": {
+    "src/analysis/report_bundle.py": {
+      "reference_sha256": "0daaf65dfa628d94160dddcc64d09d4bf7e0c9778caffaf09b0ed85cffeb679c",
+      "current_sha256": "a52729ef80748adffcc78be895ee25492d9a246afc45a635ee34e3c0d2b26bf5"
+    },
+    "src/experiments/run.py": {
+      "reference_sha256": "6fb3c3723be5fb576f29134e03f6aa8b27b7766239ecf594efb0d430dedb4b40",
+      "current_sha256": "aecb3b3101c0862e248fe4b76c91e0ad916a1c737fdee89a4b6f5de85a17e4bb"
+    },
+    "src/search/cma_search.py": {
+      "reference_sha256": "2fc1fd71ac2530d4cb3b9dd9852273c206c9ab1e65288d4045413b48e9d69d10",
+      "current_sha256": "f30476144b2d07299fba7a046d1091f2f773515925df0b8f31cd7d1b998249b0"
+    }
+  },
+  "parameterization": "one shared alpha; beta=0",
+  "comparison": "CMA-Landscape minus CMA-Global-Landscape; matched seed means",
+  "scoring_support": "Identical frozen content-adaptive masks for both methods"
+}

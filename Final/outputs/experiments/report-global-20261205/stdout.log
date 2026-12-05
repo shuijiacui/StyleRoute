@@ -1,0 +1,577 @@
+Loading pretrained model MUSIQ from D:\AI\Intro to AI\project\resources\weights\musiq_ava_ckpt-e8d3f067.pth
+[evaluation/beach_02__met_436535/cma_global_landscape/seed0] improved J=-1.358316 candidates=80 21.28s
+[evaluation/beach_02__met_436535/cma_global_landscape/seed1] improved J=-1.353477 candidates=80 18.93s
+[evaluation/beach_02__met_436535/cma_global_landscape/seed2] improved J=-1.357534 candidates=80 18.77s
+Saved 3 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_02__met_436535/cma_global_landscape/seed0 dA=-0.0493 dU=-0.5443
+[EVALUATED] evaluation/beach_02__met_436535/cma_global_landscape/seed1 dA=-0.0465 dU=-0.5211
+[EVALUATED] evaluation/beach_02__met_436535/cma_global_landscape/seed2 dA=-0.0488 dU=-0.5404
+[GLOBAL] 3/216 searches; 1/72 pairs
+[evaluation/beach_02__met_45434/cma_global_landscape/seed0] improved J=-1.593202 candidates=80 21.12s
+[evaluation/beach_02__met_45434/cma_global_landscape/seed1] improved J=-1.592526 candidates=80 19.08s
+[evaluation/beach_02__met_45434/cma_global_landscape/seed2] improved J=-1.593468 candidates=80 18.52s
+Saved 6 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_02__met_45434/cma_global_landscape/seed0 dA=+0.0046 dU=-0.1128
+[EVALUATED] evaluation/beach_02__met_45434/cma_global_landscape/seed1 dA=+0.0046 dU=-0.1107
+[EVALUATED] evaluation/beach_02__met_45434/cma_global_landscape/seed2 dA=+0.0046 dU=-0.1136
+[GLOBAL] 6/216 searches; 2/72 pairs
+[evaluation/beach_02__met_437854/cma_global_landscape/seed0] improved J=-1.730228 candidates=80 20.09s
+[evaluation/beach_02__met_437854/cma_global_landscape/seed1] no_improvement J=-1.726048 candidates=80 18.49s
+[evaluation/beach_02__met_437854/cma_global_landscape/seed2] improved J=-1.730245 candidates=80 18.38s
+Saved 9 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_02__met_437854/cma_global_landscape/seed0 dA=+0.0019 dU=-0.0126
+[EVALUATED] evaluation/beach_02__met_437854/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_02__met_437854/cma_global_landscape/seed2 dA=+0.0020 dU=-0.0127
+[GLOBAL] 9/216 searches; 3/72 pairs
+[evaluation/beach_02__met_436121/cma_global_landscape/seed0] improved J=-1.564135 candidates=80 20.20s
+[evaluation/beach_02__met_436121/cma_global_landscape/seed1] improved J=-1.579152 candidates=80 18.37s
+[evaluation/beach_02__met_436121/cma_global_landscape/seed2] improved J=-1.579154 candidates=80 18.63s
+Saved 12 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_02__met_436121/cma_global_landscape/seed0 dA=+0.1765 dU=+0.1103
+[EVALUATED] evaluation/beach_02__met_436121/cma_global_landscape/seed1 dA=+0.2306 dU=+0.1399
+[EVALUATED] evaluation/beach_02__met_436121/cma_global_landscape/seed2 dA=+0.2305 dU=+0.1397
+[GLOBAL] 12/216 searches; 4/72 pairs
+[evaluation/beach_03__met_436535/cma_global_landscape/seed0] improved J=-1.669362 candidates=80 19.31s
+[evaluation/beach_03__met_436535/cma_global_landscape/seed1] improved J=-1.669325 candidates=80 17.17s
+[evaluation/beach_03__met_436535/cma_global_landscape/seed2] improved J=-1.669544 candidates=80 17.16s
+Saved 15 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_03__met_436535/cma_global_landscape/seed0 dA=-0.0240 dU=-0.0876
+[EVALUATED] evaluation/beach_03__met_436535/cma_global_landscape/seed1 dA=-0.0239 dU=-0.0874
+[EVALUATED] evaluation/beach_03__met_436535/cma_global_landscape/seed2 dA=-0.0242 dU=-0.0886
+[GLOBAL] 15/216 searches; 5/72 pairs
+[evaluation/beach_03__met_45434/cma_global_landscape/seed0] improved J=-1.608680 candidates=80 18.55s
+[evaluation/beach_03__met_45434/cma_global_landscape/seed1] improved J=-1.608409 candidates=80 17.45s
+[evaluation/beach_03__met_45434/cma_global_landscape/seed2] improved J=-1.608811 candidates=80 18.16s
+Saved 18 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_03__met_45434/cma_global_landscape/seed0 dA=+0.0782 dU=-0.0681
+[EVALUATED] evaluation/beach_03__met_45434/cma_global_landscape/seed1 dA=+0.0779 dU=-0.0677
+[EVALUATED] evaluation/beach_03__met_45434/cma_global_landscape/seed2 dA=+0.0783 dU=-0.0683
+[GLOBAL] 18/216 searches; 6/72 pairs
+[evaluation/beach_03__met_437854/cma_global_landscape/seed0] improved J=-1.961068 candidates=80 19.64s
+[evaluation/beach_03__met_437854/cma_global_landscape/seed1] improved J=-1.961069 candidates=80 18.47s
+[evaluation/beach_03__met_437854/cma_global_landscape/seed2] improved J=-1.961069 candidates=80 18.52s
+Saved 21 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_03__met_437854/cma_global_landscape/seed0 dA=+0.0632 dU=-0.0631
+[EVALUATED] evaluation/beach_03__met_437854/cma_global_landscape/seed1 dA=+0.0632 dU=-0.0631
+[EVALUATED] evaluation/beach_03__met_437854/cma_global_landscape/seed2 dA=+0.0632 dU=-0.0631
+[GLOBAL] 21/216 searches; 7/72 pairs
+[evaluation/beach_03__met_436121/cma_global_landscape/seed0] no_improvement J=-1.794175 candidates=80 19.80s
+[evaluation/beach_03__met_436121/cma_global_landscape/seed1] no_improvement J=-1.794175 candidates=80 18.30s
+[evaluation/beach_03__met_436121/cma_global_landscape/seed2] no_improvement J=-1.794175 candidates=80 18.12s
+Saved 24 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_03__met_436121/cma_global_landscape/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_03__met_436121/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_03__met_436121/cma_global_landscape/seed2 dA=+0.0000 dU=+0.0000
+[GLOBAL] 24/216 searches; 8/72 pairs
+[evaluation/beach_04__met_436535/cma_global_landscape/seed0] improved J=-0.888354 candidates=80 21.71s
+[evaluation/beach_04__met_436535/cma_global_landscape/seed1] improved J=-0.889232 candidates=80 20.28s
+[evaluation/beach_04__met_436535/cma_global_landscape/seed2] improved J=-0.888728 candidates=80 20.12s
+Saved 27 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_04__met_436535/cma_global_landscape/seed0 dA=-0.0040 dU=-0.4584
+[EVALUATED] evaluation/beach_04__met_436535/cma_global_landscape/seed1 dA=-0.0042 dU=-0.4621
+[EVALUATED] evaluation/beach_04__met_436535/cma_global_landscape/seed2 dA=-0.0041 dU=-0.4599
+[GLOBAL] 27/216 searches; 9/72 pairs
+[evaluation/beach_04__met_45434/cma_global_landscape/seed0] improved J=-1.072051 candidates=80 21.21s
+[evaluation/beach_04__met_45434/cma_global_landscape/seed1] improved J=-1.071298 candidates=80 19.46s
+[evaluation/beach_04__met_45434/cma_global_landscape/seed2] improved J=-1.072269 candidates=80 19.31s
+Saved 30 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_04__met_45434/cma_global_landscape/seed0 dA=+0.0294 dU=-0.3729
+[EVALUATED] evaluation/beach_04__met_45434/cma_global_landscape/seed1 dA=+0.0291 dU=-0.3705
+[EVALUATED] evaluation/beach_04__met_45434/cma_global_landscape/seed2 dA=+0.0294 dU=-0.3736
+[GLOBAL] 30/216 searches; 10/72 pairs
+[evaluation/beach_04__met_437854/cma_global_landscape/seed0] improved J=-1.808351 candidates=80 21.61s
+[evaluation/beach_04__met_437854/cma_global_landscape/seed1] no_improvement J=-1.788460 candidates=80 19.66s
+[evaluation/beach_04__met_437854/cma_global_landscape/seed2] improved J=-1.808154 candidates=80 19.71s
+Saved 33 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_04__met_437854/cma_global_landscape/seed0 dA=+0.0247 dU=-0.0351
+[EVALUATED] evaluation/beach_04__met_437854/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_04__met_437854/cma_global_landscape/seed2 dA=+0.0246 dU=-0.0346
+[GLOBAL] 33/216 searches; 11/72 pairs
+[evaluation/beach_04__met_436121/cma_global_landscape/seed0] improved J=-0.692760 candidates=80 21.84s
+[evaluation/beach_04__met_436121/cma_global_landscape/seed1] improved J=-0.692743 candidates=80 20.10s
+[evaluation/beach_04__met_436121/cma_global_landscape/seed2] improved J=-0.734295 candidates=80 19.62s
+Saved 36 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_04__met_436121/cma_global_landscape/seed0 dA=+0.1182 dU=+0.0121
+[EVALUATED] evaluation/beach_04__met_436121/cma_global_landscape/seed1 dA=+0.1160 dU=+0.0083
+[EVALUATED] evaluation/beach_04__met_436121/cma_global_landscape/seed2 dA=+0.0789 dU=-0.0958
+[GLOBAL] 36/216 searches; 12/72 pairs
+[evaluation/beach_05__met_436535/cma_global_landscape/seed0] improved J=-1.680022 candidates=80 14.80s
+[evaluation/beach_05__met_436535/cma_global_landscape/seed1] improved J=-1.679957 candidates=80 13.06s
+[evaluation/beach_05__met_436535/cma_global_landscape/seed2] improved J=-1.680490 candidates=80 12.99s
+Saved 39 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_05__met_436535/cma_global_landscape/seed0 dA=+0.0470 dU=-0.3310
+[EVALUATED] evaluation/beach_05__met_436535/cma_global_landscape/seed1 dA=+0.0470 dU=-0.3308
+[EVALUATED] evaluation/beach_05__met_436535/cma_global_landscape/seed2 dA=+0.0473 dU=-0.3323
+[GLOBAL] 39/216 searches; 13/72 pairs
+[evaluation/beach_05__met_45434/cma_global_landscape/seed0] improved J=-1.788539 candidates=80 14.41s
+[evaluation/beach_05__met_45434/cma_global_landscape/seed1] improved J=-1.787926 candidates=80 12.78s
+[evaluation/beach_05__met_45434/cma_global_landscape/seed2] improved J=-1.788482 candidates=80 13.05s
+Saved 42 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_05__met_45434/cma_global_landscape/seed0 dA=-0.0020 dU=-0.0608
+[EVALUATED] evaluation/beach_05__met_45434/cma_global_landscape/seed1 dA=-0.0018 dU=-0.0588
+[EVALUATED] evaluation/beach_05__met_45434/cma_global_landscape/seed2 dA=-0.0020 dU=-0.0606
+[GLOBAL] 42/216 searches; 14/72 pairs
+[evaluation/beach_05__met_437854/cma_global_landscape/seed0] improved J=-2.005958 candidates=80 14.54s
+[evaluation/beach_05__met_437854/cma_global_landscape/seed1] improved J=-2.005958 candidates=80 12.81s
+[evaluation/beach_05__met_437854/cma_global_landscape/seed2] improved J=-2.005959 candidates=80 12.81s
+Saved 45 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_05__met_437854/cma_global_landscape/seed0 dA=+0.1388 dU=-0.0470
+[EVALUATED] evaluation/beach_05__met_437854/cma_global_landscape/seed1 dA=+0.1388 dU=-0.0470
+[EVALUATED] evaluation/beach_05__met_437854/cma_global_landscape/seed2 dA=+0.1388 dU=-0.0470
+[GLOBAL] 45/216 searches; 15/72 pairs
+[evaluation/beach_05__met_436121/cma_global_landscape/seed0] improved J=-1.741002 candidates=80 14.47s
+[evaluation/beach_05__met_436121/cma_global_landscape/seed1] improved J=-1.717076 candidates=80 12.89s
+[evaluation/beach_05__met_436121/cma_global_landscape/seed2] improved J=-1.717077 candidates=80 13.06s
+Saved 48 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_05__met_436121/cma_global_landscape/seed0 dA=+0.0331 dU=-0.1262
+[EVALUATED] evaluation/beach_05__met_436121/cma_global_landscape/seed1 dA=+0.0632 dU=-0.0214
+[EVALUATED] evaluation/beach_05__met_436121/cma_global_landscape/seed2 dA=+0.0632 dU=-0.0214
+[GLOBAL] 48/216 searches; 16/72 pairs
+[evaluation/beach_06__met_436535/cma_global_landscape/seed0] improved J=-1.781555 candidates=80 23.16s
+[evaluation/beach_06__met_436535/cma_global_landscape/seed1] improved J=-1.783659 candidates=80 21.63s
+[evaluation/beach_06__met_436535/cma_global_landscape/seed2] improved J=-1.779432 candidates=80 21.81s
+Saved 51 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_06__met_436535/cma_global_landscape/seed0 dA=+0.1792 dU=-0.2978
+[EVALUATED] evaluation/beach_06__met_436535/cma_global_landscape/seed1 dA=+0.1819 dU=-0.3017
+[EVALUATED] evaluation/beach_06__met_436535/cma_global_landscape/seed2 dA=+0.1764 dU=-0.2939
+[GLOBAL] 51/216 searches; 17/72 pairs
+[evaluation/beach_06__met_45434/cma_global_landscape/seed0] improved J=-1.716412 candidates=80 23.46s
+[evaluation/beach_06__met_45434/cma_global_landscape/seed1] improved J=-1.716042 candidates=80 21.81s
+[evaluation/beach_06__met_45434/cma_global_landscape/seed2] improved J=-1.716076 candidates=80 21.69s
+Saved 54 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_06__met_45434/cma_global_landscape/seed0 dA=+0.0655 dU=-0.0773
+[EVALUATED] evaluation/beach_06__met_45434/cma_global_landscape/seed1 dA=+0.0650 dU=-0.0768
+[EVALUATED] evaluation/beach_06__met_45434/cma_global_landscape/seed2 dA=+0.0651 dU=-0.0769
+[GLOBAL] 54/216 searches; 18/72 pairs
+[evaluation/beach_06__met_437854/cma_global_landscape/seed0] improved J=-1.943835 candidates=80 23.80s
+[evaluation/beach_06__met_437854/cma_global_landscape/seed1] improved J=-1.943834 candidates=80 21.55s
+[evaluation/beach_06__met_437854/cma_global_landscape/seed2] improved J=-1.943834 candidates=80 21.86s
+Saved 57 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_06__met_437854/cma_global_landscape/seed0 dA=+0.2175 dU=+0.0300
+[EVALUATED] evaluation/beach_06__met_437854/cma_global_landscape/seed1 dA=+0.2175 dU=+0.0300
+[EVALUATED] evaluation/beach_06__met_437854/cma_global_landscape/seed2 dA=+0.2175 dU=+0.0300
+[GLOBAL] 57/216 searches; 19/72 pairs
+[evaluation/beach_06__met_436121/cma_global_landscape/seed0] no_improvement J=-1.978269 candidates=80 23.35s
+[evaluation/beach_06__met_436121/cma_global_landscape/seed1] no_improvement J=-1.978269 candidates=80 22.07s
+[evaluation/beach_06__met_436121/cma_global_landscape/seed2] no_improvement J=-1.978269 candidates=80 22.10s
+Saved 60 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_06__met_436121/cma_global_landscape/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_06__met_436121/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_06__met_436121/cma_global_landscape/seed2 dA=+0.0000 dU=+0.0000
+[GLOBAL] 60/216 searches; 20/72 pairs
+[evaluation/beach_07__met_436535/cma_global_landscape/seed0] improved J=-1.654395 candidates=80 17.42s
+[evaluation/beach_07__met_436535/cma_global_landscape/seed1] improved J=-1.654363 candidates=80 15.78s
+[evaluation/beach_07__met_436535/cma_global_landscape/seed2] improved J=-1.654429 candidates=80 15.80s
+Saved 63 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_07__met_436535/cma_global_landscape/seed0 dA=-0.0501 dU=-0.3224
+[EVALUATED] evaluation/beach_07__met_436535/cma_global_landscape/seed1 dA=-0.0500 dU=-0.3221
+[EVALUATED] evaluation/beach_07__met_436535/cma_global_landscape/seed2 dA=-0.0502 dU=-0.3227
+[GLOBAL] 63/216 searches; 21/72 pairs
+[evaluation/beach_07__met_45434/cma_global_landscape/seed0] improved J=-1.595735 candidates=80 17.52s
+[evaluation/beach_07__met_45434/cma_global_landscape/seed1] improved J=-1.595868 candidates=80 15.51s
+[evaluation/beach_07__met_45434/cma_global_landscape/seed2] improved J=-1.595668 candidates=80 15.59s
+Saved 66 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_07__met_45434/cma_global_landscape/seed0 dA=-0.0302 dU=-0.1519
+[EVALUATED] evaluation/beach_07__met_45434/cma_global_landscape/seed1 dA=-0.0303 dU=-0.1525
+[EVALUATED] evaluation/beach_07__met_45434/cma_global_landscape/seed2 dA=-0.0301 dU=-0.1515
+[GLOBAL] 66/216 searches; 22/72 pairs
+[evaluation/beach_07__met_437854/cma_global_landscape/seed0] no_improvement J=-1.800274 candidates=80 17.37s
+[evaluation/beach_07__met_437854/cma_global_landscape/seed1] no_improvement J=-1.800274 candidates=80 15.47s
+[evaluation/beach_07__met_437854/cma_global_landscape/seed2] no_improvement J=-1.800274 candidates=80 15.73s
+Saved 69 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_07__met_437854/cma_global_landscape/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_07__met_437854/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/beach_07__met_437854/cma_global_landscape/seed2 dA=+0.0000 dU=+0.0000
+[GLOBAL] 69/216 searches; 23/72 pairs
+[evaluation/beach_07__met_436121/cma_global_landscape/seed0] improved J=-1.599375 candidates=80 17.90s
+[evaluation/beach_07__met_436121/cma_global_landscape/seed1] improved J=-1.600563 candidates=80 17.30s
+[evaluation/beach_07__met_436121/cma_global_landscape/seed2] improved J=-1.600720 candidates=80 17.09s
+Saved 72 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/beach_07__met_436121/cma_global_landscape/seed0 dA=-0.0446 dU=-0.1118
+[EVALUATED] evaluation/beach_07__met_436121/cma_global_landscape/seed1 dA=-0.0480 dU=-0.1216
+[EVALUATED] evaluation/beach_07__met_436121/cma_global_landscape/seed2 dA=-0.0484 dU=-0.1229
+[GLOBAL] 72/216 searches; 24/72 pairs
+[evaluation/mountain_02__met_436535/cma_global_landscape/seed0] improved J=-1.513865 candidates=80 25.13s
+[evaluation/mountain_02__met_436535/cma_global_landscape/seed1] improved J=-1.512237 candidates=80 23.35s
+[evaluation/mountain_02__met_436535/cma_global_landscape/seed2] improved J=-1.509473 candidates=80 22.38s
+Saved 75 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_02__met_436535/cma_global_landscape/seed0 dA=+0.2058 dU=-0.3331
+[EVALUATED] evaluation/mountain_02__met_436535/cma_global_landscape/seed1 dA=+0.2040 dU=-0.3296
+[EVALUATED] evaluation/mountain_02__met_436535/cma_global_landscape/seed2 dA=+0.2007 dU=-0.3239
+[GLOBAL] 75/216 searches; 25/72 pairs
+[evaluation/mountain_02__met_45434/cma_global_landscape/seed0] improved J=-1.509072 candidates=80 24.23s
+[evaluation/mountain_02__met_45434/cma_global_landscape/seed1] improved J=-1.507816 candidates=80 22.70s
+[evaluation/mountain_02__met_45434/cma_global_landscape/seed2] improved J=-1.509576 candidates=80 22.74s
+Saved 78 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_02__met_45434/cma_global_landscape/seed0 dA=+0.0454 dU=-0.1758
+[EVALUATED] evaluation/mountain_02__met_45434/cma_global_landscape/seed1 dA=+0.0444 dU=-0.1727
+[EVALUATED] evaluation/mountain_02__met_45434/cma_global_landscape/seed2 dA=+0.0458 dU=-0.1770
+[GLOBAL] 78/216 searches; 26/72 pairs
+[evaluation/mountain_02__met_437854/cma_global_landscape/seed0] improved J=-1.774632 candidates=80 24.47s
+[evaluation/mountain_02__met_437854/cma_global_landscape/seed1] no_improvement J=-1.758680 candidates=80 23.09s
+[evaluation/mountain_02__met_437854/cma_global_landscape/seed2] improved J=-1.775920 candidates=80 22.80s
+Saved 81 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_02__met_437854/cma_global_landscape/seed0 dA=+0.0423 dU=+0.0044
+[EVALUATED] evaluation/mountain_02__met_437854/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_02__met_437854/cma_global_landscape/seed2 dA=+0.0457 dU=+0.0047
+[GLOBAL] 81/216 searches; 27/72 pairs
+[evaluation/mountain_02__met_436121/cma_global_landscape/seed0] improved J=-1.607558 candidates=80 24.29s
+[evaluation/mountain_02__met_436121/cma_global_landscape/seed1] improved J=-1.601830 candidates=80 22.54s
+[evaluation/mountain_02__met_436121/cma_global_landscape/seed2] improved J=-1.607963 candidates=80 22.30s
+Saved 84 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_02__met_436121/cma_global_landscape/seed0 dA=+0.0163 dU=-0.0469
+[EVALUATED] evaluation/mountain_02__met_436121/cma_global_landscape/seed1 dA=+0.0106 dU=-0.0335
+[EVALUATED] evaluation/mountain_02__met_436121/cma_global_landscape/seed2 dA=+0.0168 dU=-0.0477
+[GLOBAL] 84/216 searches; 28/72 pairs
+[evaluation/mountain_03__met_436535/cma_global_landscape/seed0] improved J=-1.950933 candidates=80 24.86s
+[evaluation/mountain_03__met_436535/cma_global_landscape/seed1] improved J=-1.950924 candidates=80 23.79s
+[evaluation/mountain_03__met_436535/cma_global_landscape/seed2] improved J=-1.950121 candidates=80 23.34s
+Saved 87 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_03__met_436535/cma_global_landscape/seed0 dA=+0.0243 dU=-0.1703
+[EVALUATED] evaluation/mountain_03__met_436535/cma_global_landscape/seed1 dA=+0.0243 dU=-0.1703
+[EVALUATED] evaluation/mountain_03__met_436535/cma_global_landscape/seed2 dA=+0.0240 dU=-0.1679
+[GLOBAL] 87/216 searches; 29/72 pairs
+[evaluation/mountain_03__met_45434/cma_global_landscape/seed0] improved J=-1.548097 candidates=80 24.61s
+[evaluation/mountain_03__met_45434/cma_global_landscape/seed1] improved J=-1.547419 candidates=80 23.30s
+[evaluation/mountain_03__met_45434/cma_global_landscape/seed2] improved J=-1.549216 candidates=80 23.09s
+Saved 90 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_03__met_45434/cma_global_landscape/seed0 dA=+0.0921 dU=-0.0548
+[EVALUATED] evaluation/mountain_03__met_45434/cma_global_landscape/seed1 dA=+0.0909 dU=-0.0543
+[EVALUATED] evaluation/mountain_03__met_45434/cma_global_landscape/seed2 dA=+0.0940 dU=-0.0557
+[GLOBAL] 90/216 searches; 30/72 pairs
+[evaluation/mountain_03__met_437854/cma_global_landscape/seed0] improved J=-2.015868 candidates=80 24.39s
+[evaluation/mountain_03__met_437854/cma_global_landscape/seed1] improved J=-2.015767 candidates=80 23.26s
+[evaluation/mountain_03__met_437854/cma_global_landscape/seed2] improved J=-2.015825 candidates=80 23.18s
+Saved 93 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_03__met_437854/cma_global_landscape/seed0 dA=+0.0459 dU=+0.0086
+[EVALUATED] evaluation/mountain_03__met_437854/cma_global_landscape/seed1 dA=+0.0456 dU=+0.0085
+[EVALUATED] evaluation/mountain_03__met_437854/cma_global_landscape/seed2 dA=+0.0458 dU=+0.0086
+[GLOBAL] 93/216 searches; 31/72 pairs
+[evaluation/mountain_03__met_436121/cma_global_landscape/seed0] improved J=-1.997490 candidates=80 24.66s
+[evaluation/mountain_03__met_436121/cma_global_landscape/seed1] improved J=-1.997448 candidates=80 23.29s
+[evaluation/mountain_03__met_436121/cma_global_landscape/seed2] improved J=-1.997584 candidates=80 23.26s
+Saved 96 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_03__met_436121/cma_global_landscape/seed0 dA=+0.0290 dU=-0.3307
+[EVALUATED] evaluation/mountain_03__met_436121/cma_global_landscape/seed1 dA=+0.0291 dU=-0.3304
+[EVALUATED] evaluation/mountain_03__met_436121/cma_global_landscape/seed2 dA=+0.0289 dU=-0.3312
+[GLOBAL] 96/216 searches; 32/72 pairs
+[evaluation/mountain_04__met_436535/cma_global_landscape/seed0] improved J=-1.806245 candidates=80 19.74s
+[evaluation/mountain_04__met_436535/cma_global_landscape/seed1] improved J=-1.806498 candidates=80 18.20s
+[evaluation/mountain_04__met_436535/cma_global_landscape/seed2] improved J=-1.806513 candidates=80 18.61s
+Saved 99 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_04__met_436535/cma_global_landscape/seed0 dA=-0.0819 dU=-0.3187
+[EVALUATED] evaluation/mountain_04__met_436535/cma_global_landscape/seed1 dA=-0.0854 dU=-0.3253
+[EVALUATED] evaluation/mountain_04__met_436535/cma_global_landscape/seed2 dA=-0.0856 dU=-0.3257
+[GLOBAL] 99/216 searches; 33/72 pairs
+[evaluation/mountain_04__met_45434/cma_global_landscape/seed0] improved J=-1.774104 candidates=80 19.91s
+[evaluation/mountain_04__met_45434/cma_global_landscape/seed1] improved J=-1.773862 candidates=80 18.18s
+[evaluation/mountain_04__met_45434/cma_global_landscape/seed2] improved J=-1.774164 candidates=80 18.27s
+Saved 102 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_04__met_45434/cma_global_landscape/seed0 dA=+0.0317 dU=-0.1042
+[EVALUATED] evaluation/mountain_04__met_45434/cma_global_landscape/seed1 dA=+0.0315 dU=-0.1035
+[EVALUATED] evaluation/mountain_04__met_45434/cma_global_landscape/seed2 dA=+0.0317 dU=-0.1043
+[GLOBAL] 102/216 searches; 34/72 pairs
+[evaluation/mountain_04__met_437854/cma_global_landscape/seed0] improved J=-1.997466 candidates=80 20.22s
+[evaluation/mountain_04__met_437854/cma_global_landscape/seed1] improved J=-1.997478 candidates=80 18.08s
+[evaluation/mountain_04__met_437854/cma_global_landscape/seed2] improved J=-1.997479 candidates=80 18.11s
+Saved 105 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_04__met_437854/cma_global_landscape/seed0 dA=+0.0805 dU=+0.0006
+[EVALUATED] evaluation/mountain_04__met_437854/cma_global_landscape/seed1 dA=+0.0807 dU=+0.0006
+[EVALUATED] evaluation/mountain_04__met_437854/cma_global_landscape/seed2 dA=+0.0807 dU=+0.0006
+[GLOBAL] 105/216 searches; 35/72 pairs
+[evaluation/mountain_04__met_436121/cma_global_landscape/seed0] improved J=-1.789806 candidates=80 19.96s
+[evaluation/mountain_04__met_436121/cma_global_landscape/seed1] improved J=-1.788512 candidates=80 18.28s
+[evaluation/mountain_04__met_436121/cma_global_landscape/seed2] improved J=-1.789870 candidates=80 18.26s
+Saved 108 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_04__met_436121/cma_global_landscape/seed0 dA=-0.0137 dU=-0.0851
+[EVALUATED] evaluation/mountain_04__met_436121/cma_global_landscape/seed1 dA=-0.0116 dU=-0.0766
+[EVALUATED] evaluation/mountain_04__met_436121/cma_global_landscape/seed2 dA=-0.0138 dU=-0.0855
+[GLOBAL] 108/216 searches; 36/72 pairs
+[evaluation/mountain_05__met_436535/cma_global_landscape/seed0] improved J=-1.692557 candidates=80 22.40s
+[evaluation/mountain_05__met_436535/cma_global_landscape/seed1] improved J=-1.694004 candidates=80 20.60s
+[evaluation/mountain_05__met_436535/cma_global_landscape/seed2] improved J=-1.694245 candidates=80 20.79s
+Saved 111 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_05__met_436535/cma_global_landscape/seed0 dA=+0.0183 dU=-0.2558
+[EVALUATED] evaluation/mountain_05__met_436535/cma_global_landscape/seed1 dA=+0.0190 dU=-0.2601
+[EVALUATED] evaluation/mountain_05__met_436535/cma_global_landscape/seed2 dA=+0.0191 dU=-0.2609
+[GLOBAL] 111/216 searches; 37/72 pairs
+[evaluation/mountain_05__met_45434/cma_global_landscape/seed0] improved J=-1.631173 candidates=80 22.00s
+[evaluation/mountain_05__met_45434/cma_global_landscape/seed1] improved J=-1.631071 candidates=80 20.40s
+[evaluation/mountain_05__met_45434/cma_global_landscape/seed2] improved J=-1.630934 candidates=80 20.76s
+Saved 114 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_05__met_45434/cma_global_landscape/seed0 dA=+0.0832 dU=-0.1370
+[EVALUATED] evaluation/mountain_05__met_45434/cma_global_landscape/seed1 dA=+0.0831 dU=-0.1368
+[EVALUATED] evaluation/mountain_05__met_45434/cma_global_landscape/seed2 dA=+0.0830 dU=-0.1365
+[GLOBAL] 114/216 searches; 38/72 pairs
+[evaluation/mountain_05__met_437854/cma_global_landscape/seed0] improved J=-1.897703 candidates=80 21.93s
+[evaluation/mountain_05__met_437854/cma_global_landscape/seed1] improved J=-1.884280 candidates=80 20.23s
+[evaluation/mountain_05__met_437854/cma_global_landscape/seed2] improved J=-1.885347 candidates=80 20.24s
+Saved 117 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_05__met_437854/cma_global_landscape/seed0 dA=+0.0405 dU=-0.0026
+[EVALUATED] evaluation/mountain_05__met_437854/cma_global_landscape/seed1 dA=-0.0200 dU=-0.1052
+[EVALUATED] evaluation/mountain_05__met_437854/cma_global_landscape/seed2 dA=+0.0118 dU=-0.0006
+[GLOBAL] 117/216 searches; 39/72 pairs
+[evaluation/mountain_05__met_436121/cma_global_landscape/seed0] improved J=-1.641918 candidates=80 21.72s
+[evaluation/mountain_05__met_436121/cma_global_landscape/seed1] no_improvement J=-1.613613 candidates=80 20.35s
+[evaluation/mountain_05__met_436121/cma_global_landscape/seed2] improved J=-1.641897 candidates=80 20.18s
+Saved 120 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_05__met_436121/cma_global_landscape/seed0 dA=+0.0165 dU=-0.0771
+[EVALUATED] evaluation/mountain_05__met_436121/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_05__met_436121/cma_global_landscape/seed2 dA=+0.0165 dU=-0.0770
+[GLOBAL] 120/216 searches; 40/72 pairs
+[evaluation/mountain_06__met_436535/cma_global_landscape/seed0] improved J=-1.938858 candidates=80 21.38s
+[evaluation/mountain_06__met_436535/cma_global_landscape/seed1] improved J=-1.940106 candidates=80 19.79s
+[evaluation/mountain_06__met_436535/cma_global_landscape/seed2] improved J=-1.940375 candidates=80 20.57s
+Saved 123 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_06__met_436535/cma_global_landscape/seed0 dA=+0.0575 dU=-0.2631
+[EVALUATED] evaluation/mountain_06__met_436535/cma_global_landscape/seed1 dA=+0.0580 dU=-0.2672
+[EVALUATED] evaluation/mountain_06__met_436535/cma_global_landscape/seed2 dA=+0.0581 dU=-0.2681
+[GLOBAL] 123/216 searches; 41/72 pairs
+[evaluation/mountain_06__met_45434/cma_global_landscape/seed0] improved J=-1.713294 candidates=80 21.88s
+[evaluation/mountain_06__met_45434/cma_global_landscape/seed1] improved J=-1.706584 candidates=80 19.78s
+[evaluation/mountain_06__met_45434/cma_global_landscape/seed2] improved J=-1.713306 candidates=80 20.30s
+Saved 126 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_06__met_45434/cma_global_landscape/seed0 dA=+0.1988 dU=-0.1723
+[EVALUATED] evaluation/mountain_06__met_45434/cma_global_landscape/seed1 dA=+0.1894 dU=-0.1613
+[EVALUATED] evaluation/mountain_06__met_45434/cma_global_landscape/seed2 dA=+0.1988 dU=-0.1723
+[GLOBAL] 126/216 searches; 42/72 pairs
+[evaluation/mountain_06__met_437854/cma_global_landscape/seed0] improved J=-2.195775 candidates=80 22.26s
+[evaluation/mountain_06__met_437854/cma_global_landscape/seed1] improved J=-2.195767 candidates=80 20.34s
+[evaluation/mountain_06__met_437854/cma_global_landscape/seed2] improved J=-2.195773 candidates=80 20.19s
+Saved 129 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_06__met_437854/cma_global_landscape/seed0 dA=+0.0660 dU=-0.0282
+[EVALUATED] evaluation/mountain_06__met_437854/cma_global_landscape/seed1 dA=+0.0660 dU=-0.0282
+[EVALUATED] evaluation/mountain_06__met_437854/cma_global_landscape/seed2 dA=+0.0660 dU=-0.0282
+[GLOBAL] 129/216 searches; 43/72 pairs
+[evaluation/mountain_06__met_436121/cma_global_landscape/seed0] no_improvement J=-2.214760 candidates=80 21.73s
+[evaluation/mountain_06__met_436121/cma_global_landscape/seed1] no_improvement J=-2.214760 candidates=80 20.13s
+[evaluation/mountain_06__met_436121/cma_global_landscape/seed2] no_improvement J=-2.214760 candidates=80 20.06s
+Saved 132 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_06__met_436121/cma_global_landscape/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_06__met_436121/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_06__met_436121/cma_global_landscape/seed2 dA=+0.0000 dU=+0.0000
+[GLOBAL] 132/216 searches; 44/72 pairs
+[evaluation/mountain_07__met_436535/cma_global_landscape/seed0] improved J=-1.362331 candidates=80 17.83s
+[evaluation/mountain_07__met_436535/cma_global_landscape/seed1] improved J=-1.356478 candidates=80 16.19s
+[evaluation/mountain_07__met_436535/cma_global_landscape/seed2] improved J=-1.360932 candidates=80 16.22s
+Saved 135 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_07__met_436535/cma_global_landscape/seed0 dA=+0.0016 dU=-0.4772
+[EVALUATED] evaluation/mountain_07__met_436535/cma_global_landscape/seed1 dA=+0.0008 dU=-0.4555
+[EVALUATED] evaluation/mountain_07__met_436535/cma_global_landscape/seed2 dA=+0.0014 dU=-0.4719
+[GLOBAL] 135/216 searches; 45/72 pairs
+[evaluation/mountain_07__met_45434/cma_global_landscape/seed0] improved J=-1.608025 candidates=80 17.84s
+[evaluation/mountain_07__met_45434/cma_global_landscape/seed1] improved J=-1.607100 candidates=80 16.20s
+[evaluation/mountain_07__met_45434/cma_global_landscape/seed2] improved J=-1.608038 candidates=80 16.63s
+Saved 138 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_07__met_45434/cma_global_landscape/seed0 dA=-0.0147 dU=-0.1329
+[EVALUATED] evaluation/mountain_07__met_45434/cma_global_landscape/seed1 dA=-0.0148 dU=-0.1299
+[EVALUATED] evaluation/mountain_07__met_45434/cma_global_landscape/seed2 dA=-0.0147 dU=-0.1330
+[GLOBAL] 138/216 searches; 46/72 pairs
+[evaluation/mountain_07__met_437854/cma_global_landscape/seed0] no_improvement J=-2.013334 candidates=80 17.75s
+[evaluation/mountain_07__met_437854/cma_global_landscape/seed1] no_improvement J=-2.013334 candidates=80 16.51s
+[evaluation/mountain_07__met_437854/cma_global_landscape/seed2] no_improvement J=-2.013334 candidates=80 16.32s
+Saved 141 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_07__met_437854/cma_global_landscape/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_437854/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_437854/cma_global_landscape/seed2 dA=+0.0000 dU=+0.0000
+[GLOBAL] 141/216 searches; 47/72 pairs
+[evaluation/mountain_07__met_436121/cma_global_landscape/seed0] no_improvement J=-1.234785 candidates=80 18.42s
+[evaluation/mountain_07__met_436121/cma_global_landscape/seed1] no_improvement J=-1.234785 candidates=80 16.41s
+[evaluation/mountain_07__met_436121/cma_global_landscape/seed2] improved J=-1.255441 candidates=80 16.03s
+Saved 144 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/mountain_07__met_436121/cma_global_landscape/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_436121/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/mountain_07__met_436121/cma_global_landscape/seed2 dA=+0.0081 dU=-0.0690
+[GLOBAL] 144/216 searches; 48/72 pairs
+[evaluation/downtown_02__met_436535/cma_global_landscape/seed0] improved J=-1.620687 candidates=80 17.55s
+[evaluation/downtown_02__met_436535/cma_global_landscape/seed1] improved J=-1.617675 candidates=80 15.99s
+[evaluation/downtown_02__met_436535/cma_global_landscape/seed2] improved J=-1.620883 candidates=80 15.88s
+Saved 147 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_02__met_436535/cma_global_landscape/seed0 dA=+0.1203 dU=-0.4405
+[EVALUATED] evaluation/downtown_02__met_436535/cma_global_landscape/seed1 dA=+0.1188 dU=-0.4309
+[EVALUATED] evaluation/downtown_02__met_436535/cma_global_landscape/seed2 dA=+0.1203 dU=-0.4412
+[GLOBAL] 147/216 searches; 49/72 pairs
+[evaluation/downtown_02__met_45434/cma_global_landscape/seed0] improved J=-1.500647 candidates=80 17.62s
+[evaluation/downtown_02__met_45434/cma_global_landscape/seed1] improved J=-1.498041 candidates=80 15.76s
+[evaluation/downtown_02__met_45434/cma_global_landscape/seed2] improved J=-1.501364 candidates=80 16.01s
+Saved 150 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_02__met_45434/cma_global_landscape/seed0 dA=+0.0633 dU=-0.1807
+[EVALUATED] evaluation/downtown_02__met_45434/cma_global_landscape/seed1 dA=+0.0602 dU=-0.1759
+[EVALUATED] evaluation/downtown_02__met_45434/cma_global_landscape/seed2 dA=+0.0642 dU=-0.1821
+[GLOBAL] 150/216 searches; 50/72 pairs
+[evaluation/downtown_02__met_437854/cma_global_landscape/seed0] improved J=-1.923539 candidates=80 17.46s
+[evaluation/downtown_02__met_437854/cma_global_landscape/seed1] improved J=-1.923538 candidates=80 16.39s
+[evaluation/downtown_02__met_437854/cma_global_landscape/seed2] improved J=-1.923540 candidates=80 16.16s
+Saved 153 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_02__met_437854/cma_global_landscape/seed0 dA=+0.0908 dU=-0.0399
+[EVALUATED] evaluation/downtown_02__met_437854/cma_global_landscape/seed1 dA=+0.0908 dU=-0.0399
+[EVALUATED] evaluation/downtown_02__met_437854/cma_global_landscape/seed2 dA=+0.0907 dU=-0.0401
+[GLOBAL] 153/216 searches; 51/72 pairs
+[evaluation/downtown_02__met_436121/cma_global_landscape/seed0] improved J=-1.801033 candidates=80 17.99s
+[evaluation/downtown_02__met_436121/cma_global_landscape/seed1] improved J=-1.791966 candidates=80 16.25s
+[evaluation/downtown_02__met_436121/cma_global_landscape/seed2] improved J=-1.802683 candidates=80 16.18s
+Saved 156 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_02__met_436121/cma_global_landscape/seed0 dA=+0.0341 dU=-0.1150
+[EVALUATED] evaluation/downtown_02__met_436121/cma_global_landscape/seed1 dA=+0.0276 dU=-0.0894
+[EVALUATED] evaluation/downtown_02__met_436121/cma_global_landscape/seed2 dA=+0.0352 dU=-0.1200
+[GLOBAL] 156/216 searches; 52/72 pairs
+[evaluation/downtown_03__met_436535/cma_global_landscape/seed0] improved J=-1.509630 candidates=80 21.75s
+[evaluation/downtown_03__met_436535/cma_global_landscape/seed1] improved J=-1.511368 candidates=80 20.05s
+[evaluation/downtown_03__met_436535/cma_global_landscape/seed2] improved J=-1.514369 candidates=80 19.49s
+Saved 159 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_03__met_436535/cma_global_landscape/seed0 dA=-0.0270 dU=-0.4036
+[EVALUATED] evaluation/downtown_03__met_436535/cma_global_landscape/seed1 dA=-0.0271 dU=-0.4101
+[EVALUATED] evaluation/downtown_03__met_436535/cma_global_landscape/seed2 dA=-0.0266 dU=-0.4202
+[GLOBAL] 159/216 searches; 53/72 pairs
+[evaluation/downtown_03__met_45434/cma_global_landscape/seed0] improved J=-1.075342 candidates=80 20.99s
+[evaluation/downtown_03__met_45434/cma_global_landscape/seed1] improved J=-1.071094 candidates=80 19.67s
+[evaluation/downtown_03__met_45434/cma_global_landscape/seed2] improved J=-1.074736 candidates=80 19.33s
+Saved 162 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_03__met_45434/cma_global_landscape/seed0 dA=-0.1006 dU=-0.6088
+[EVALUATED] evaluation/downtown_03__met_45434/cma_global_landscape/seed1 dA=-0.0995 dU=-0.5917
+[EVALUATED] evaluation/downtown_03__met_45434/cma_global_landscape/seed2 dA=-0.1005 dU=-0.6064
+[GLOBAL] 162/216 searches; 54/72 pairs
+[evaluation/downtown_03__met_437854/cma_global_landscape/seed0] improved J=-1.576926 candidates=80 20.98s
+[evaluation/downtown_03__met_437854/cma_global_landscape/seed1] improved J=-1.576921 candidates=80 19.29s
+[evaluation/downtown_03__met_437854/cma_global_landscape/seed2] improved J=-1.576931 candidates=80 19.30s
+Saved 165 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_03__met_437854/cma_global_landscape/seed0 dA=+0.1612 dU=-0.1404
+[EVALUATED] evaluation/downtown_03__met_437854/cma_global_landscape/seed1 dA=+0.1613 dU=-0.1402
+[EVALUATED] evaluation/downtown_03__met_437854/cma_global_landscape/seed2 dA=+0.1611 dU=-0.1405
+[GLOBAL] 165/216 searches; 55/72 pairs
+[evaluation/downtown_03__met_436121/cma_global_landscape/seed0] improved J=-1.753891 candidates=80 21.03s
+[evaluation/downtown_03__met_436121/cma_global_landscape/seed1] improved J=-1.754335 candidates=80 19.38s
+[evaluation/downtown_03__met_436121/cma_global_landscape/seed2] improved J=-1.753914 candidates=80 19.32s
+Saved 168 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_03__met_436121/cma_global_landscape/seed0 dA=+0.0547 dU=-0.1720
+[EVALUATED] evaluation/downtown_03__met_436121/cma_global_landscape/seed1 dA=+0.0552 dU=-0.1729
+[EVALUATED] evaluation/downtown_03__met_436121/cma_global_landscape/seed2 dA=+0.0548 dU=-0.1721
+[GLOBAL] 168/216 searches; 56/72 pairs
+[evaluation/downtown_04__met_436535/cma_global_landscape/seed0] improved J=-1.362475 candidates=80 20.48s
+[evaluation/downtown_04__met_436535/cma_global_landscape/seed1] improved J=-1.354951 candidates=80 18.80s
+[evaluation/downtown_04__met_436535/cma_global_landscape/seed2] improved J=-1.361436 candidates=80 18.94s
+Saved 171 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_04__met_436535/cma_global_landscape/seed0 dA=+0.2992 dU=-0.4470
+[EVALUATED] evaluation/downtown_04__met_436535/cma_global_landscape/seed1 dA=+0.2905 dU=-0.4311
+[EVALUATED] evaluation/downtown_04__met_436535/cma_global_landscape/seed2 dA=+0.2980 dU=-0.4448
+[GLOBAL] 171/216 searches; 57/72 pairs
+[evaluation/downtown_04__met_45434/cma_global_landscape/seed0] improved J=-0.319693 candidates=80 20.47s
+[evaluation/downtown_04__met_45434/cma_global_landscape/seed1] improved J=-0.319813 candidates=80 18.74s
+[evaluation/downtown_04__met_45434/cma_global_landscape/seed2] improved J=-0.319317 candidates=80 18.92s
+Saved 174 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_04__met_45434/cma_global_landscape/seed0 dA=+0.0826 dU=-0.0175
+[EVALUATED] evaluation/downtown_04__met_45434/cma_global_landscape/seed1 dA=+0.0829 dU=-0.0175
+[EVALUATED] evaluation/downtown_04__met_45434/cma_global_landscape/seed2 dA=+0.0817 dU=-0.0176
+[GLOBAL] 174/216 searches; 58/72 pairs
+[evaluation/downtown_04__met_437854/cma_global_landscape/seed0] improved J=-1.661617 candidates=80 20.75s
+[evaluation/downtown_04__met_437854/cma_global_landscape/seed1] improved J=-1.661617 candidates=80 19.30s
+[evaluation/downtown_04__met_437854/cma_global_landscape/seed2] improved J=-1.661616 candidates=80 19.13s
+Saved 177 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_04__met_437854/cma_global_landscape/seed0 dA=-0.1461 dU=-1.3124
+[EVALUATED] evaluation/downtown_04__met_437854/cma_global_landscape/seed1 dA=-0.1461 dU=-1.3124
+[EVALUATED] evaluation/downtown_04__met_437854/cma_global_landscape/seed2 dA=-0.1461 dU=-1.3124
+[GLOBAL] 177/216 searches; 59/72 pairs
+[evaluation/downtown_04__met_436121/cma_global_landscape/seed0] improved J=-1.974567 candidates=80 20.59s
+[evaluation/downtown_04__met_436121/cma_global_landscape/seed1] improved J=-1.973066 candidates=80 19.00s
+[evaluation/downtown_04__met_436121/cma_global_landscape/seed2] improved J=-1.974352 candidates=80 18.95s
+Saved 180 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_04__met_436121/cma_global_landscape/seed0 dA=+0.0141 dU=-0.1351
+[EVALUATED] evaluation/downtown_04__met_436121/cma_global_landscape/seed1 dA=+0.0135 dU=-0.1303
+[EVALUATED] evaluation/downtown_04__met_436121/cma_global_landscape/seed2 dA=+0.0140 dU=-0.1344
+[GLOBAL] 180/216 searches; 60/72 pairs
+[evaluation/downtown_05__met_436535/cma_global_landscape/seed0] improved J=-1.565000 candidates=80 20.67s
+[evaluation/downtown_05__met_436535/cma_global_landscape/seed1] improved J=-1.564573 candidates=80 18.96s
+[evaluation/downtown_05__met_436535/cma_global_landscape/seed2] improved J=-1.565076 candidates=80 18.93s
+Saved 183 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_05__met_436535/cma_global_landscape/seed0 dA=-0.0756 dU=-0.3433
+[EVALUATED] evaluation/downtown_05__met_436535/cma_global_landscape/seed1 dA=-0.0733 dU=-0.3382
+[EVALUATED] evaluation/downtown_05__met_436535/cma_global_landscape/seed2 dA=-0.0761 dU=-0.3444
+[GLOBAL] 183/216 searches; 61/72 pairs
+[evaluation/downtown_05__met_45434/cma_global_landscape/seed0] improved J=-1.846318 candidates=80 20.55s
+[evaluation/downtown_05__met_45434/cma_global_landscape/seed1] improved J=-1.844030 candidates=80 18.88s
+[evaluation/downtown_05__met_45434/cma_global_landscape/seed2] improved J=-1.845734 candidates=80 18.98s
+Saved 186 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_05__met_45434/cma_global_landscape/seed0 dA=+0.0102 dU=-0.0916
+[EVALUATED] evaluation/downtown_05__met_45434/cma_global_landscape/seed1 dA=+0.0077 dU=-0.0876
+[EVALUATED] evaluation/downtown_05__met_45434/cma_global_landscape/seed2 dA=+0.0095 dU=-0.0907
+[GLOBAL] 186/216 searches; 62/72 pairs
+[evaluation/downtown_05__met_437854/cma_global_landscape/seed0] improved J=-2.108886 candidates=80 20.69s
+[evaluation/downtown_05__met_437854/cma_global_landscape/seed1] improved J=-2.109036 candidates=80 19.00s
+[evaluation/downtown_05__met_437854/cma_global_landscape/seed2] improved J=-2.109038 candidates=80 18.87s
+Saved 189 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_05__met_437854/cma_global_landscape/seed0 dA=+0.6137 dU=+0.1652
+[EVALUATED] evaluation/downtown_05__met_437854/cma_global_landscape/seed1 dA=+0.6122 dU=+0.1631
+[EVALUATED] evaluation/downtown_05__met_437854/cma_global_landscape/seed2 dA=+0.6122 dU=+0.1631
+[GLOBAL] 189/216 searches; 63/72 pairs
+[evaluation/downtown_05__met_436121/cma_global_landscape/seed0] no_improvement J=-1.612938 candidates=80 20.59s
+[evaluation/downtown_05__met_436121/cma_global_landscape/seed1] no_improvement J=-1.612938 candidates=80 18.92s
+[evaluation/downtown_05__met_436121/cma_global_landscape/seed2] improved J=-1.629482 candidates=80 18.92s
+Saved 192 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_05__met_436121/cma_global_landscape/seed0 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_05__met_436121/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_05__met_436121/cma_global_landscape/seed2 dA=-0.0253 dU=-0.1033
+[GLOBAL] 192/216 searches; 64/72 pairs
+[evaluation/downtown_06__met_436535/cma_global_landscape/seed0] improved J=-1.302567 candidates=80 24.59s
+[evaluation/downtown_06__met_436535/cma_global_landscape/seed1] improved J=-1.299221 candidates=80 23.04s
+[evaluation/downtown_06__met_436535/cma_global_landscape/seed2] improved J=-1.302896 candidates=80 22.98s
+Saved 195 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_06__met_436535/cma_global_landscape/seed0 dA=+0.0100 dU=-0.5140
+[EVALUATED] evaluation/downtown_06__met_436535/cma_global_landscape/seed1 dA=+0.0105 dU=-0.5001
+[EVALUATED] evaluation/downtown_06__met_436535/cma_global_landscape/seed2 dA=+0.0100 dU=-0.5153
+[GLOBAL] 195/216 searches; 65/72 pairs
+[evaluation/downtown_06__met_45434/cma_global_landscape/seed0] improved J=-0.521299 candidates=80 24.59s
+[evaluation/downtown_06__met_45434/cma_global_landscape/seed1] improved J=-0.470618 candidates=80 22.88s
+[evaluation/downtown_06__met_45434/cma_global_landscape/seed2] improved J=-0.521579 candidates=80 23.02s
+Saved 198 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_06__met_45434/cma_global_landscape/seed0 dA=-0.0119 dU=-0.3480
+[EVALUATED] evaluation/downtown_06__met_45434/cma_global_landscape/seed1 dA=+0.1309 dU=+0.0363
+[EVALUATED] evaluation/downtown_06__met_45434/cma_global_landscape/seed2 dA=-0.0122 dU=-0.3496
+[GLOBAL] 198/216 searches; 66/72 pairs
+[evaluation/downtown_06__met_437854/cma_global_landscape/seed0] improved J=-1.686756 candidates=80 24.60s
+[evaluation/downtown_06__met_437854/cma_global_landscape/seed1] no_improvement J=-1.673385 candidates=80 22.88s
+[evaluation/downtown_06__met_437854/cma_global_landscape/seed2] improved J=-1.697191 candidates=80 22.94s
+Saved 201 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_06__met_437854/cma_global_landscape/seed0 dA=+0.0014 dU=-0.0507
+[EVALUATED] evaluation/downtown_06__met_437854/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_06__met_437854/cma_global_landscape/seed2 dA=+0.0086 dU=-0.0804
+[GLOBAL] 201/216 searches; 67/72 pairs
+[evaluation/downtown_06__met_436121/cma_global_landscape/seed0] improved J=-1.846712 candidates=80 24.48s
+[evaluation/downtown_06__met_436121/cma_global_landscape/seed1] improved J=-1.846503 candidates=80 22.92s
+[evaluation/downtown_06__met_436121/cma_global_landscape/seed2] improved J=-1.846696 candidates=80 22.88s
+Saved 204 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_06__met_436121/cma_global_landscape/seed0 dA=+0.0317 dU=-0.0806
+[EVALUATED] evaluation/downtown_06__met_436121/cma_global_landscape/seed1 dA=+0.0315 dU=-0.0801
+[EVALUATED] evaluation/downtown_06__met_436121/cma_global_landscape/seed2 dA=+0.0316 dU=-0.0805
+[GLOBAL] 204/216 searches; 68/72 pairs
+[evaluation/downtown_07__met_436535/cma_global_landscape/seed0] improved J=-1.350449 candidates=80 22.99s
+[evaluation/downtown_07__met_436535/cma_global_landscape/seed1] improved J=-1.348571 candidates=80 21.33s
+[evaluation/downtown_07__met_436535/cma_global_landscape/seed2] improved J=-1.350436 candidates=80 21.38s
+Saved 207 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_07__met_436535/cma_global_landscape/seed0 dA=-0.0404 dU=-0.3927
+[EVALUATED] evaluation/downtown_07__met_436535/cma_global_landscape/seed1 dA=-0.0401 dU=-0.3850
+[EVALUATED] evaluation/downtown_07__met_436535/cma_global_landscape/seed2 dA=-0.0404 dU=-0.3926
+[GLOBAL] 207/216 searches; 69/72 pairs
+[evaluation/downtown_07__met_45434/cma_global_landscape/seed0] improved J=-1.207597 candidates=80 23.61s
+[evaluation/downtown_07__met_45434/cma_global_landscape/seed1] improved J=-1.209203 candidates=80 21.78s
+[evaluation/downtown_07__met_45434/cma_global_landscape/seed2] improved J=-1.210730 candidates=80 21.66s
+Saved 210 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_07__met_45434/cma_global_landscape/seed0 dA=+0.0425 dU=-0.3032
+[EVALUATED] evaluation/downtown_07__met_45434/cma_global_landscape/seed1 dA=+0.0429 dU=-0.3085
+[EVALUATED] evaluation/downtown_07__met_45434/cma_global_landscape/seed2 dA=+0.0433 dU=-0.3134
+[GLOBAL] 210/216 searches; 70/72 pairs
+[evaluation/downtown_07__met_437854/cma_global_landscape/seed0] improved J=-2.039996 candidates=80 23.44s
+[evaluation/downtown_07__met_437854/cma_global_landscape/seed1] improved J=-2.038379 candidates=80 21.40s
+[evaluation/downtown_07__met_437854/cma_global_landscape/seed2] improved J=-2.040007 candidates=80 21.43s
+Saved 213 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_07__met_437854/cma_global_landscape/seed0 dA=+0.0005 dU=-0.0247
+[EVALUATED] evaluation/downtown_07__met_437854/cma_global_landscape/seed1 dA=+0.0002 dU=-0.0194
+[EVALUATED] evaluation/downtown_07__met_437854/cma_global_landscape/seed2 dA=+0.0005 dU=-0.0248
+[GLOBAL] 213/216 searches; 71/72 pairs
+[evaluation/downtown_07__met_436121/cma_global_landscape/seed0] improved J=-0.977671 candidates=80 23.19s
+[evaluation/downtown_07__met_436121/cma_global_landscape/seed1] no_improvement J=-0.887774 candidates=80 21.62s
+[evaluation/downtown_07__met_436121/cma_global_landscape/seed2] improved J=-0.976963 candidates=80 21.00s
+Saved 216 runs, 0 missing-image pairs: D:\AI\Intro to AI\project\outputs\experiments\report-global-20261205\evaluation
+[EVALUATED] evaluation/downtown_07__met_436121/cma_global_landscape/seed0 dA=+0.0379 dU=-0.2895
+[EVALUATED] evaluation/downtown_07__met_436121/cma_global_landscape/seed1 dA=+0.0000 dU=+0.0000
+[EVALUATED] evaluation/downtown_07__met_436121/cma_global_landscape/seed2 dA=+0.0381 dU=-0.2865
+[GLOBAL] 216/216 searches; 72/72 pairs
